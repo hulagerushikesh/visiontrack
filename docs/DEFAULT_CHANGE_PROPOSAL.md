@@ -29,7 +29,14 @@ with each variant run twice and giving byte-identical output.
 |---|---|---|---|---|---|
 | [GRAM-RTM](GRAM_RTM_TEST_PROTOCOL.md), 2 sequences, 502 crossings | Done 2026-11-21 | 30 → 24 | 2 → 1 | not measured | Supported, preferred |
 | [SVMOT](SVMOT_GATE_TEST_PROTOCOL.md), 9 sequences, 99 crossings | Done 2026-11-22 | 23 → 4 | 2 → 2 | 583 → 244 | Supported, preferred |
+| [GRAM-RTM Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30), 1 two-way street camera, 272 crossings | Done 2026-11-30 | 169 → 112 | 8 → 13 | 2,694 → 2,212 | Supported, preferred |
 | [UA-DETRAC](UA_DETRAC_TEST_PROTOCOL.md), 40 sequences | **Waiting on the authors' terms** | — | — | — | — |
+
+*Urban1 added 2026-11-30.* It was planned as a turning-traffic test, but the
+camera has no turning crossings, so it adds a dense two-way street venue, not
+a junction. It is extra evidence only: the decision table below was fixed
+before it and is not changed, and UA-DETRAC is still the partner venue. On
+Urban1 the aspect-free gate was "no harm", as on GRAM-RTM.
 
 **Pedestrians (guard).** MOT17 val-half, development run: HOTA 47.78 → 47.97,
 ID switches 190 → 185 ([record](ASPECT_GATE_DEVELOPMENT.md)). The guard allows
@@ -129,10 +136,12 @@ check 1 and a separate C++ milestone.
 
 ## What this proposal does not cover
 
-- **Turning traffic at busy junctions.** All three venues are elevated views of
+- **Turning traffic at busy junctions.** All four venues are elevated views of
   mostly straight roads. The gate was designed for crossing paths, so this is
-  the most likely place for the change to hurt, and it is untested.
-- **Other detectors.** GRAM-RTM and SVMOT used the pinned YOLOX-X; UA-DETRAC
+  the most likely place for the change to hurt, and it is untested. Urban1
+  (2026-11-30) did not close this gap: its camera has no turning crossings.
+- **Other detectors.** GRAM-RTM (including Urban1) and SVMOT used the pinned
+  YOLOX-X; UA-DETRAC
   uses its own supplied detections.
 - **Moving cameras.** Not tested by any venue.
 
