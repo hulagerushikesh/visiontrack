@@ -53,8 +53,9 @@ references.
 **Phase 1: development (January), on data already used.**
 
 - **Venues:** RoundaboutHD (4 cameras) and SVMOT (9 sequences), whose cached
-  detections are already on the laptop. RoundaboutHD's data licence is to be
-  confirmed first; the archive lists MIT for its software only.
+  detections are already on the laptop. RoundaboutHD's authors confirmed on
+  2026-11-20 that the MIT licence covers all its assets
+  ([record](REAL_TRAFFIC_EVIDENCE_GATE.md#roundabouthd-publisher-answers-2026-11-20)).
 - **Not used for development:** GRAM-RTM and Urban1. Their authors allowed
   test use, not tuning, so they are reported only after the settings are fixed.
 - **What is set here:** each candidate's one number (for example the pixel
@@ -101,8 +102,9 @@ write it up is the owner's.
 
 ## Order of work
 
-1. Confirm RoundaboutHD's data licence and check the claim that no vehicle
-   ablation exists (a deeper literature search).
+1. Check the claim that no vehicle ablation exists (a deeper literature
+   search). *Corrected 2026-11-30:* RoundaboutHD's licence was already
+   confirmed by its authors, so it needs no new request.
 2. Write the four candidates as experiment-only trackers, with tests on made-up
    data.
 3. Phase 1 development runs and the development record.
