@@ -70,7 +70,7 @@ significance.
 
 | | Question | Answer |
 |---|---|---|
-| **RQ1** | Does an appearance (re-ID) association cost improve tracking? | **Yes** — deep re-ID significantly cuts ID switches on both MOT17 and DanceTrack (p<0.05), including under **real YOLOX detections**. The predicted "appearance hurts on near-identical dancers" sign-flip does **not** occur. |
+| **RQ1** | Does an appearance (re-ID) association cost improve tracking? | **Helps or is neutral, never hurts; significance depends on the detector.** Deep re-ID cuts ID switches significantly on MOT17 with the three public detectors pooled and on DanceTrack with oracle-perturbed detections (p<0.05). With **real YOLOX-nano detections** on DanceTrack the effect is small and **not significant**. The predicted "appearance hurts on near-identical dancers" sign-flip does **not** occur. |
 | **RQ2** | Does a learned motion residual on top of constant-velocity help? | **Helps prediction only where motion is non-linear** (DanceTrack next-centre error −12.5%) — but that gain **hurts tracking** (train-on-GT / infer-on-noisy skew). An honest negative. |
 | **RQ3** | Does folding *calibrated* Kalman uncertainty into the cost reduce switches under noise? | **No** — null as a soft cost; *calibrating* the filter is actively harmful under detector noise. The filter's apparent under-confidence is a robustness feature. |
 | **RQ4** | Does global motion compensation help? | **Yes, iff the camera moves** — translation-only GMC recovers switches on moving-camera sequences, neutral otherwise. |
