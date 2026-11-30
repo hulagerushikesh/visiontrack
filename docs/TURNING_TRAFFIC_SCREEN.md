@@ -53,6 +53,8 @@ no video). AI City, CityFlow, UrbanTracker and the other sources in the
    cannot test the junction question. TUMTraf Intersection is now the only
    listed turning candidate. See the
    [label-only record](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#label-only-steps-recorded-2026-11-27).
+   *Update, 2026-11-30:* the Urban1 run finished as a two-way street harm
+   check; gate off was supported. Turning traffic remains untested.
 2. **TUMTraf Intersection is the second choice,** if its 2D boxes and IDs hold
    up and the owner accepts non-commercial terms that forbid sharing derived
    labels. Results could still be published as counts. Its pages confirm 3D

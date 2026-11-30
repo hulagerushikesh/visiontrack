@@ -166,3 +166,49 @@ turning traffic**. It can still act as a harm check on dense two-way street
 traffic with hand-labelled identities, which no earlier venue covers. The
 turning definition is not changed after seeing this split; doing so now
 would be choosing a rule from the data.
+
+## Result, recorded 2026-11-30
+
+Run with the owner's approval. The rules above are unchanged.
+
+- **Detector:** the pinned YOLOX-X over all **23,435 frames**, in 15
+  approved sessions with 5-minute rests (2026-11-27 and 2026-11-29 to 30).
+  Sessions were meant to stay under 40 minutes; one ran 41.9 minutes, after
+  which the per-session limit was lowered so the rest stayed near 32. **405,121 detections** kept; the saved detections hash is
+  `578968805730f213b0a255f1948c458cec461d1e31d9e2c05376fadafd2e5fb6`.
+- **Repeatability:** every variant ran twice inside the runner with
+  byte-identical output, and a second full comparison gave a byte-identical
+  result file.
+- **Reference:** 272 crossings at offset +1; 0 turning, 206 straight,
+  66 unclassified.
+
+| Variant | Correct | False | Missed | ID switches | Public IDs |
+| --- | --- | --- | --- | --- | --- |
+| Gate on (default) | 103 | 8 | 169 | 2,694 | 1,978 |
+| Gate off | 160 | 13 | 112 | 2,212 | 1,137 |
+| Aspect-free gate | 129 | 13 | 143 | 2,403 | 1,558 |
+
+Total errors (false plus missed) by block, gate on → gate off: 37 → 32,
+33 → 24, 35 → 24, 33 → 21, 39 → 24. Aspect-free gate: 33, 30, 33, 31, 29.
+
+**Verdicts under the frozen rule:**
+
+- **Gate off: supported.** Missed crossings fall by 57; false crossings rise
+  by 5, within the allowance of 5.7 (10% of the 57 extra correct crossings);
+  every block improves; ID switches fall by 18%.
+- **Aspect-free gate: no harm.** Missed crossings fall by 26, but false
+  crossings rise by 5, above its allowance of 2.6, so it is not supported.
+  Total errors fall by 21 and ID switches fall by 11%.
+- **Preferred: gate off.** It has 125 total errors against the aspect-free
+  gate's 156 (at least 10% fewer) and no more false crossings.
+
+**What this allows, per the section above:** the "turning traffic is
+untested" caveat is **not** narrowed, because this camera has no turning
+crossings. Urban1 adds one dense two-way street venue, new to every earlier
+comparison, where gate off helps and does not hurt identities. It does not
+replace UA-DETRAC as the partner venue for a default-change proposal.
+
+**Limits:** one camera; all three variants still miss many crossings (gate
+off finds 59% of them), and ID switch counts are high for every variant, so
+the detector, not the gate, limits the absolute numbers. Urban1 images stay
+owner-local under the authors' terms; only these counts are published.

@@ -18,6 +18,7 @@ no earlier comparison has touched, without hurting identities?
 | RoundaboutHD frozen test, c001/c003/c004 | 69 → 22 of 245 | Not supported: c003 got worse by one error |
 | GRAM-RTM frozen test, M-30 and M-30-HD | 30 → 24 of 502 | Gate off supported and preferred |
 | SVMOT frozen test, 9 sequences (2026-11-22) | 23 → 4 of 99; ID switches 583 → 244 | Gate off supported and preferred; aspect-free gate supported at its false-crossing limit |
+| GRAM-RTM Urban1 frozen test, two-way street (2026-11-30) | 169 → 112 of 272; ID switches 2,694 → 2,212 | Gate off supported and preferred; aspect-free gate no harm. No turning crossings, so turning stays untested ([record](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30)) |
 | MOT17 val-half, pedestrians | HOTA 47.78 → 47.97, ID switches 190 → 185 | Pedestrian guard passes for both candidates |
 
 The direction is consistent: the default gate, tuned for slow pedestrians,
@@ -49,7 +50,7 @@ on is **not supported**, whatever its counts.
 | --- | --- | --- | --- |
 | **A. Own recording** | None | One fixed phone video of a road from a window or bridge, 30 fps, 5 minutes (9,000 frames). Detector about 2.5 hours, in approved 40-minute sessions. About an hour of the owner's time confirming crossings, as in the c002 label audit. | One site; we make the reference ourselves. Faces or plates may be visible, so the video stays owner-local and only counts are published. |
 | B. SVMOT test scenes | None | 18.3 GB download, own detector run on 9 test sequences. | Non-commercial licence; mostly parked vehicles, so few line crossings; known label-quality concerns. |
-| C. GRAM-RTM Urban1 | Authors' reply on image rights | Detector run at 600×360. | Blocked until the authors answer. *2026-11-27: cleared; now the junction test in the [Urban1 protocol](GRAM_RTM_URBAN1_TEST_PROTOCOL.md). The detector run is about 6 hours, not light, because the input is 640 pixels whatever the frame size.* |
+| C. GRAM-RTM Urban1 | Authors' reply on image rights | Detector run at 600×360. | Blocked until the authors answer. *2026-11-27: cleared; now the junction test in the [Urban1 protocol](GRAM_RTM_URBAN1_TEST_PROTOCOL.md). The detector run is about 6 hours, not light, because the input is 640 pixels whatever the frame size.* *2026-11-30: done; gate off supported, see the [result](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30).* |
 
 **Owner's choice, 2026-11-22: option B, SVMOT test scenes.** Its rules are
 frozen in the [SVMOT protocol](SVMOT_GATE_TEST_PROTOCOL.md). Only the nine

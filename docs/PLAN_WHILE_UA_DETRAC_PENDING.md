@@ -119,3 +119,9 @@ open a turning-traffic test; neither changes the 2026-12-04 decision.*
 in the [Urban1 protocol](GRAM_RTM_URBAN1_TEST_PROTOCOL.md). Next, before any
 download: extend and test the runner. The image download and the detector
 run (about 6 hours in 40-minute sessions) each need the owner's approval.*
+
+*2026-11-30: Urban1 done. Gate off was supported and preferred (missed
+crossings 169 → 112 of 272, ID switches down 18%); the aspect-free gate was
+no harm. The camera has no turning crossings, so turning traffic is still
+untested and the 2026-12-04 decision is unchanged. See the
+[result](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30).*
