@@ -80,6 +80,10 @@ asks whether settings scaled for vehicles can keep the gate's protection and
 still recover the crossings it loses. It develops only on data already used and
 confirms on held-out video after that venue's own gate test. It replaces the
 item below as the way to look at the gate's settings.
+*Update 2026-11-30:* with the owner's go-ahead its steps 1 to 4 are already
+done: development picked the scaled ratio, and its confirmation protocol is
+frozen. The next research direction, [counts with honest error
+ranges](COUNT_RELIABILITY_STUDY_PLAN.md), is planned but not started.
 
 Not planned: a fix to the aspect-free gate for small vehicles, suggested by
 [B3](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30).
