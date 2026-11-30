@@ -41,7 +41,12 @@ From the [second source screen](SOURCE_SCREEN_2026_11_30.md):
   **cannot** be used for the crossing test, whatever the answer on access.
 - **A2 RPTU:** emailed to the head of the division, since the dataset page
   names no contact. The page says the tracks were made from video, but lists
-  only CSV files for download.
+  only CSV files for download. **Answered the same day:** the video cannot be
+  shared for privacy reasons, and the boxes and track IDs were made
+  automatically by a tracker, not by people. Research use of the files is
+  allowed if the website is cited. With no video and no human labels, RPTU
+  **cannot** be used for a crossing test, so it is closed as a venue; the
+  owner sends a short thank-you.
 - **A3 TrafficMOT:** no author email is published on the repository, the
   author's site or the paper, and arXiv shows the submitter's address only to
   signed-in users. The owner asked through a public issue on the dataset's
@@ -58,7 +63,7 @@ images are opened**, as Urban1 did.
 | Item | What | Done when |
 |---|---|---|
 | B1. Ready-made protocol for LoRFT | Write and freeze its test rules from the public label files alone, before any video: lines from the road maps, the same decision rule, the merge and diverge areas as the sub-group to watch. *On hold 2026-11-30* until the authors say whether every vehicle is labelled | Protocol merged before any video arrives |
-| B2. Ready-made protocol for a junction | A template for RPTU or TUMTraf, so turning traffic can be tested within days of access. *Written 2026-11-30:* the [junction test template](JUNCTION_TEST_TEMPLATE.md), with a label-only check that a venue has at least 30 turning crossings before any image or detector time | Template merged |
+| B2. Ready-made protocol for a junction | A template for a junction venue (RPTU was ruled out on 2026-11-30, see A2; TUMTraf or a new source remain), so turning traffic can be tested within days of access. *Written 2026-11-30:* the [junction test template](JUNCTION_TEST_TEMPLATE.md), with a label-only check that a venue has at least 30 turning crossings before any image or detector time | Template merged |
 | B3. Why the aspect-free gate lags on Urban1 | Development-only replay of the saved Urban1 detections (minutes of compute): which refused vehicles cost the aspect-free gate its 31 extra misses. Extends the [miss explanation](GATE_MISS_EXPLANATION.md); used data, so it cannot count as evidence. *Done 2026-11-30:* [record](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30); 23 of the 31 were refused mainly on left-right position, for small vehicles moving fast relative to their size | Short record merged |
 | B4. Evidence summary | Keep the [traffic preset page](TRAFFIC_PRESET.md), [test plan](TRAFFIC_GATE_TEST_PLAN.md) and [proposal draft](DEFAULT_CHANGE_PROPOSAL.md) in step with every result. Urban1 is in all three as of 2026-11-30 | Pages agree |
 

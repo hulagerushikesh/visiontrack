@@ -85,7 +85,7 @@ when it does.
 | Source | Likely weak points against the list | Asked |
 |---|---|---|
 | LoRFT | Item 3 (labels may cover only selected vehicles); access form wants a university affiliation | 2026-11-30 |
-| RPTU junctions | Item 1 (no licence stated) and whether video exists; 4 or 5 sites | 2026-11-30 |
+| RPTU junctions | **Ruled out 2026-11-30.** The authors answered the same day: no video can be shared (privacy), and the boxes and track IDs were made automatically by a tracker, so it fails items 2 and 3. Research use of the trajectory files is allowed, with a citation of the website | 2026-11-30 |
 | TrafficMOT | Item 1 (no licence stated) | 2026-11-30 |
 | TUMTraf Intersection | Item 4 (few clips and one junction); labels mainly 3D; terms forbid sharing derived labels | 2026-11-24 |
 | Bath (RoundaboutHD) | Already used in earlier tests, so it fails item 2 | earlier |

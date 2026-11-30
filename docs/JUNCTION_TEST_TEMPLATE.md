@@ -1,8 +1,9 @@
 # Junction turning-traffic test — template
 
 **Written 2026-11-30 (December plan item B2). A template, not a frozen
-protocol.** No junction venue is cleared yet. When one is (RPTU, TUMTraf
-Intersection or another), this page is copied to a venue protocol, the venue
+protocol.** No junction venue is cleared yet. When one is (TUMTraf
+Intersection or another; RPTU was ruled out on 2026-11-30 because its video
+cannot be shared and its boxes were made by a tracker), this page is copied to a venue protocol, the venue
 sheet at the end is filled in, and that protocol is merged **before** any image
 from the venue is downloaded or viewed, any detector runs on it, or any
 counting line touches its labels. Every rule below carries into the venue
