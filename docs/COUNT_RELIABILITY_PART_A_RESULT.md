@@ -5,7 +5,7 @@
 This is step 3 of the [count-reliability study plan](COUNT_RELIABILITY_STUDY_PLAN.md).
 It changes no rule, verdict, default or published number. The full per-unit
 table (counts, scores and output hashes for all 90 unit-setting pairs) is in
-[`experiments/count_reliability_part_a_v1_result.json`](../experiments/count_reliability_part_a_v1_result.json).
+[`experiments/count_reliability_part_a_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/count_reliability_part_a_v1_result.json).
 
 ## Verdicts
 
