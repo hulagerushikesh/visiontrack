@@ -1,6 +1,8 @@
 # Study plan: counts with honest error ranges
 
-**Plan written 2026-11-30. Not started, not frozen.** This is Direction 2 of
+**Plan written 2026-11-30. Part A's rules frozen 2026-11-30 in the
+[Part A protocol](COUNT_RELIABILITY_PART_A_PROTOCOL.md); nothing run yet.
+Part B not frozen.** This is Direction 2 of
 the 2026-11-30 research landscape review, after the
 [vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md). It
 changes no rule, verdict, default or published number. Each part becomes a
@@ -109,6 +111,7 @@ owner's.
    it.
 2. Write and freeze Part A's protocol: settings, cameras, scores, the
    correlation measure and its thresholds. No run before it is merged.
+   **Done 2026-11-30:** [Part A protocol](COUNT_RELIABILITY_PART_A_PROTOCOL.md).
 3. Run Part A and write its record.
 4. Write and freeze Part B's protocol: window length, the two methods,
    calibration and checking cameras (depending on step 1's answer) and the
