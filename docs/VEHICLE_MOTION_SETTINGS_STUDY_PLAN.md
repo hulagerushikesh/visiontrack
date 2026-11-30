@@ -26,9 +26,12 @@ that is a clean negative result, and it backs the default-change proposal.
 
 - The only published comparison of the two box descriptions (BoT-SORT, 2022)
   was on pedestrians, with a gain its authors could not fully explain.
-- The searches in the review found no vehicle test of the gate or the box
-  description. That rests on limited searches and must be re-checked before it
-  is claimed publicly.
+- A deeper [literature check](VEHICLE_GATE_LITERATURE_CHECK.md) (2026-11-30)
+  found no image-box vehicle test that separates gate on, gate off or the box
+  description. The closest precedent is the 2020 AI City counting winner,
+  which widened the gate for vehicles. It also found that the official
+  ByteTrack and BoT-SORT code never call the gate, so gate on is
+  VisionTrack's own deviation from the reference trackers.
 - A recent preprint (ARC-SORT, October 2026, not peer reviewed) found a hard
   gate hurts on sports video and that widening the tolerance helps.
 
@@ -40,9 +43,9 @@ code do not change.
 
 | Candidate | What changes | Why |
 |---|---|---|
-| W/H box | The filter tracks width and height instead of ratio and height, as BoT-SORT does, with the gate kept on | Removes the pedestrian-sized ratio allowance at its root |
+| W/H box | The filter tracks width and height instead of ratio and height, with BoT-SORT's allowances scaled by width and height, and the gate kept on | Removes the pedestrian-sized ratio allowance at its root. It changes two things at once, as BoT-SORT did, so a result says which pair helped, not which half |
 | Scaled ratio | The allowed ratio change is scaled to the vehicle's own ratio instead of a fixed 0.1 | The fixed 0.1 is about a quarter of a pedestrian's ratio but a twentieth of a car's |
-| Pixel floor | The allowed position change never falls below a fixed number of pixels | Small, fast vehicles get too narrow an allowance today |
+| Pixel floor | The allowed position change never falls below a fixed number of pixels | Small, fast vehicles get too narrow an allowance today. Close to the 2020 AI City winner's widened gate, which the write-up must cite |
 | Scaled ratio + pixel floor | Both of the above | The two causes found in the miss explanation together |
 
 Gate on (default), gate off and the aspect-free gate are run alongside as
@@ -103,7 +106,9 @@ write it up is the owner's.
 ## Order of work
 
 1. Check the claim that no vehicle ablation exists (a deeper literature
-   search). *Corrected 2026-11-30:* RoundaboutHD's licence was already
+   search). *Done 2026-11-30:* [record](VEHICLE_GATE_LITERATURE_CHECK.md);
+   none found, with two unverified vehicle tables noted. *Corrected
+   2026-11-30:* RoundaboutHD's licence was already
    confirmed by its authors, so it needs no new request.
 2. Write the four candidates as experiment-only trackers, with tests on made-up
    data.
