@@ -57,8 +57,8 @@ images are opened**, as Urban1 did.
 
 | Item | What | Done when |
 |---|---|---|
-| B1. Ready-made protocol for LoRFT | Write and freeze its test rules from the public label files alone, before any video: lines from the road maps, the same decision rule, the merge and diverge areas as the sub-group to watch | Protocol merged before any video arrives |
-| B2. Ready-made protocol for a junction | A template for RPTU or TUMTraf, so turning traffic can be tested within days of access | Template merged |
+| B1. Ready-made protocol for LoRFT | Write and freeze its test rules from the public label files alone, before any video: lines from the road maps, the same decision rule, the merge and diverge areas as the sub-group to watch. *On hold 2026-11-30* until the authors say whether every vehicle is labelled | Protocol merged before any video arrives |
+| B2. Ready-made protocol for a junction | A template for RPTU or TUMTraf, so turning traffic can be tested within days of access. *Written 2026-11-30:* the [junction test template](JUNCTION_TEST_TEMPLATE.md), with a label-only check that a venue has at least 30 turning crossings before any image or detector time | Template merged |
 | B3. Why the aspect-free gate lags on Urban1 | Development-only replay of the saved Urban1 detections (minutes of compute): which refused vehicles cost the aspect-free gate its 31 extra misses. Extends the [miss explanation](GATE_MISS_EXPLANATION.md); used data, so it cannot count as evidence | Short record merged |
 | B4. Evidence summary | Keep the [traffic preset page](TRAFFIC_PRESET.md), [test plan](TRAFFIC_GATE_TEST_PLAN.md) and [proposal draft](DEFAULT_CHANGE_PROPOSAL.md) in step with every result. Urban1 is in all three as of 2026-11-30 | Pages agree |
 

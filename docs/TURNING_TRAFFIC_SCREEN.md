@@ -60,6 +60,9 @@ no video). AI City, CityFlow, UrbanTracker and the other sources in the
    labels. Results could still be published as counts. Its pages confirm 3D
    boxes with track IDs but not 2D image boxes; a terms question covering
    this was sent by the owner to the dataset contacts on 2026-11-24.
+   *Update, 2026-11-30:* the [junction test template](JUNCTION_TEST_TEMPLATE.md)
+   fixes the rules for any cleared junction venue, including a label-only
+   check for enough turning traffic before any image is opened.
 3. The drone sets (SinD, Waterloo) and NGSIM cannot test the tracker as it is
    used: they have no image-box truth from a fixed camera. They could only
    support a motion-model study, which is a different question.
