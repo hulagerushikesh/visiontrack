@@ -69,6 +69,13 @@ images are opened**, as Urban1 did.
 | C1. Backup partner venue rule | Fix, before any reply, what a replacement for UA-DETRAC must have and how it is chosen and tested. *Written 2026-11-30:* [backup rule](PARTNER_VENUE_BACKUP_RULE.md): written terms, every vehicle labelled by people, at least 10 clips from 3 sites and 200 crossings, the UA-DETRAC decision rule with clips as sign-test units | Rule merged |
 | C2. Second detector (optional) | Rerun one finished venue with a second detector, to see whether gate off still helps when the detector changes, which no test covers. About 6 hours of laptop time; needs the owner's approval and a frozen note before it runs | Owner decides |
 
+**Planned for January 2027:** the
+[vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md), which
+asks whether settings scaled for vehicles can keep the gate's protection and
+still recover the crossings it loses. It develops only on data already used and
+confirms on held-out video after that venue's own gate test. It replaces the
+item below as the way to look at the gate's settings.
+
 Not planned: a fix to the aspect-free gate for small vehicles, suggested by
 [B3](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30).
 It would add new code to the tracker core, and gate off is already the
