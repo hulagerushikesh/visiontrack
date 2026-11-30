@@ -1,0 +1,2029 @@
+{
+ "protocol": "docs/COUNT_RELIABILITY_PART_B_PROTOCOL.md",
+ "run_date": "2026-12-01",
+ "stages_run": [
+  1,
+  2
+ ],
+ "results": {
+  "roundabouthd/c001": {
+   "c001": {
+    "frames": 9000,
+    "fps": 15,
+    "reference_total": 123,
+    "predicted_total": 120,
+    "output_sha256": "c0a7f15aedb6e2173f0c6d98dfe260c653a0e0a6dc1dc2acb525b15d4212f066",
+    "windows": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  },
+  "roundabouthd/c002": {
+   "c002": {
+    "frames": 9000,
+    "fps": 15,
+    "reference_total": 116,
+    "predicted_total": 113,
+    "output_sha256": "15c1f52c26428ed9ff473654bf38eb1e8621e7ceccfe3f3b5df56a426f1d4def",
+    "windows": [
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  },
+  "roundabouthd/c003": {
+   "c003": {
+    "frames": 9000,
+    "fps": 15,
+    "reference_total": 28,
+    "predicted_total": 30,
+    "output_sha256": "217ae017e32433e5cc1a5fa8b4f0c4c6cfb91be87b98f63e119f170dd6102da6",
+    "windows": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   }
+  },
+  "roundabouthd/c004": {
+   "c004": {
+    "frames": 9000,
+    "fps": 15,
+    "reference_total": 94,
+    "predicted_total": 79,
+    "output_sha256": "2651c015b05e1b9a131b147293109e7da318586c103a272cd7598d542c7483e7",
+    "windows": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "svmot/scene_05": {
+   "seq_22_morning": {
+    "frames": 1200,
+    "fps": 30,
+    "reference_total": 14,
+    "predicted_total": 14,
+    "output_sha256": "e61eb8e7d0e857d2571ef5615fcc46addd3e7793604776b804d6d366e552df5e",
+    "windows": [
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      7,
+      7
+     ]
+    ]
+   },
+   "seq_23_morning": {
+    "frames": 900,
+    "fps": 30,
+    "reference_total": 4,
+    "predicted_total": 4,
+    "output_sha256": "81252212e3bb246ba32211f9a24b640c6b9ba9dcf9e71cdd17ae3fb7f898f306",
+    "windows": [
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "seq_24_morning": {
+    "frames": 900,
+    "fps": 30,
+    "reference_total": 5,
+    "predicted_total": 4,
+    "output_sha256": "e890113febb268c6e57c636bd6a41145f345bfc301cfbc1b40c729d0b6fb1164",
+    "windows": [
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "seq_25_morning": {
+    "frames": 900,
+    "fps": 30,
+    "reference_total": 9,
+    "predicted_total": 9,
+    "output_sha256": "b1624da9b3ffa6b230014d298cfe7c99dd084e706d1bfce3efa51abbc445cc68",
+    "windows": [
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  },
+  "svmot/scene_06": {
+   "seq_26_evening": {
+    "frames": 870,
+    "fps": 30,
+    "reference_total": 15,
+    "predicted_total": 15,
+    "output_sha256": "cb14d72b41e22f152111d8ebf08bae46915c807bd135d5d3da80aafa932d39c8",
+    "windows": [
+     [
+      2,
+      2
+     ],
+     [
+      8,
+      8
+     ]
+    ]
+   },
+   "seq_27_evening": {
+    "frames": 870,
+    "fps": 30,
+    "reference_total": 21,
+    "predicted_total": 21,
+    "output_sha256": "42472a6b9e70d381d8a3a65eb9c4abb11f4920a5605002bd08c6218e3df9335e",
+    "windows": [
+     [
+      2,
+      2
+     ],
+     [
+      10,
+      10
+     ]
+    ]
+   },
+   "seq_28_evening": {
+    "frames": 870,
+    "fps": 30,
+    "reference_total": 16,
+    "predicted_total": 16,
+    "output_sha256": "dd3786149e349d482b66419355b1232f48650776293c026a94493e4f9c34d02e",
+    "windows": [
+     [
+      7,
+      7
+     ],
+     [
+      8,
+      8
+     ]
+    ]
+   },
+   "seq_29_evening": {
+    "frames": 870,
+    "fps": 30,
+    "reference_total": 9,
+    "predicted_total": 9,
+    "output_sha256": "51a22e4b63c3045c15e46f5fd5caa02b65f0279639125cc701ef285b2b1e837e",
+    "windows": [
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   "seq_30_evening": {
+    "frames": 870,
+    "fps": 30,
+    "reference_total": 6,
+    "predicted_total": 5,
+    "output_sha256": "8afa46396868b4c450fb9d370f18c00c6f14bf5dba31a8d3bc87025c6ee5bb5a",
+    "windows": [
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      3
+     ]
+    ]
+   }
+  },
+  "gram-rtm/M-30": {
+   "M-30": {
+    "frames": 7520,
+    "fps": 30,
+    "reference_total": 266,
+    "predicted_total": 255,
+    "output_sha256": "7ad1154a28383e0ce05e40eb2fd6da4eaffc200ac9eacec5df7f5d54678a8b15",
+    "windows": [
+     [
+      10,
+      10
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      13,
+      13
+     ],
+     [
+      14,
+      14
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      12,
+      11
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      15,
+      14
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      13,
+      13
+     ],
+     [
+      16,
+      14
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      12,
+      13
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      10,
+      9
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      12,
+      11
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      16,
+      15
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      14,
+      13
+     ]
+    ]
+   }
+  },
+  "gram-rtm/M-30-HD": {
+   "M-30-HD": {
+    "frames": 9390,
+    "fps": 30,
+    "reference_total": 236,
+    "predicted_total": 224,
+    "output_sha256": "439496f80c27fa4ec4847dbc1ec146a53cef89ae7740df59cfd9f770ebc87940",
+    "windows": [
+     [
+      6,
+      5
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      11,
+      11
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      11,
+      10
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      16,
+      15
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      16,
+      16
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      11,
+      11
+     ]
+    ]
+   }
+  },
+  "urban1/Urban1": {
+   "Urban1": {
+    "frames": 23435,
+    "fps": 30,
+    "reference_total": 272,
+    "predicted_total": 173,
+    "output_sha256": "a8a4527e041326cac99f1ebf840573233cd9db553031b467716e8fb792c66b8b",
+    "windows": [
+     [
+      9,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      9
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "reproduction": {
+  "reproduced": true,
+  "problems": []
+ },
+ "describe": {
+  "roundabouthd/c001": {
+   "windows": 60,
+   "reference_in_windows": 123,
+   "mean_error": -0.05,
+   "mean_abs_error": 0.0833,
+   "largest_abs_error": 1
+  },
+  "roundabouthd/c002": {
+   "windows": 60,
+   "reference_in_windows": 116,
+   "mean_error": -0.05,
+   "mean_abs_error": 0.1167,
+   "largest_abs_error": 2
+  },
+  "roundabouthd/c003": {
+   "windows": 60,
+   "reference_in_windows": 28,
+   "mean_error": 0.0333,
+   "mean_abs_error": 0.0667,
+   "largest_abs_error": 3
+  },
+  "roundabouthd/c004": {
+   "windows": 60,
+   "reference_in_windows": 94,
+   "mean_error": -0.25,
+   "mean_abs_error": 0.25,
+   "largest_abs_error": 2
+  },
+  "svmot/scene_05": {
+   "windows": 13,
+   "reference_in_windows": 32,
+   "mean_error": -0.0769,
+   "mean_abs_error": 0.0769,
+   "largest_abs_error": 1
+  },
+  "svmot/scene_06": {
+   "windows": 10,
+   "reference_in_windows": 48,
+   "mean_error": -0.1,
+   "mean_abs_error": 0.1,
+   "largest_abs_error": 1
+  },
+  "gram-rtm/M-30": {
+   "windows": 25,
+   "reference_in_windows": 266,
+   "mean_error": -0.44,
+   "mean_abs_error": 0.52,
+   "largest_abs_error": 2
+  },
+  "gram-rtm/M-30-HD": {
+   "windows": 31,
+   "reference_in_windows": 234,
+   "mean_error": -0.3871,
+   "mean_abs_error": 0.4516,
+   "largest_abs_error": 2
+  },
+  "urban1/Urban1": {
+   "windows": 78,
+   "reference_in_windows": 272,
+   "mean_error": -1.2692,
+   "mean_abs_error": 1.4487,
+   "largest_abs_error": 8
+  }
+ },
+ "leave_one_site_out": {
+  "conformal": {
+   "bands": {
+    "roundabouthd/c001": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "roundabouthd/c002": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "roundabouthd/c003": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "roundabouthd/c004": {
+     "low": -0.0,
+     "high": 0.0
+    },
+    "svmot/scene_05": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "svmot/scene_06": {
+     "low": -1.0,
+     "high": 1.0
+    }
+   },
+   "per_site": {
+    "roundabouthd/c001": {
+     "windows": 60,
+     "covered": 60,
+     "share": 1.0
+    },
+    "roundabouthd/c002": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c003": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c004": {
+     "windows": 60,
+     "covered": 46,
+     "share": 0.7667
+    },
+    "svmot/scene_05": {
+     "windows": 13,
+     "covered": 13,
+     "share": 1.0
+    },
+    "svmot/scene_06": {
+     "windows": 10,
+     "covered": 10,
+     "share": 1.0
+    }
+   },
+   "verdict": {
+    "pooled": 0.9392,
+    "windows": 263,
+    "sites_below_floor": [],
+    "outcome": "holds"
+   }
+  },
+  "bootstrap": {
+   "bands": {
+    "roundabouthd/c001": {
+     "low": -0.9904,
+     "high": 0.0
+    },
+    "roundabouthd/c002": {
+     "low": -0.9915,
+     "high": 0.0
+    },
+    "roundabouthd/c003": {
+     "low": -0.999,
+     "high": 0.0
+    },
+    "roundabouthd/c004": {
+     "low": -0.646,
+     "high": 0.0
+    },
+    "svmot/scene_05": {
+     "low": -0.993,
+     "high": 0.0
+    },
+    "svmot/scene_06": {
+     "low": -0.9915,
+     "high": 0.0
+    }
+   },
+   "per_site": {
+    "roundabouthd/c001": {
+     "windows": 60,
+     "covered": 55,
+     "share": 0.9167
+    },
+    "roundabouthd/c002": {
+     "windows": 60,
+     "covered": 54,
+     "share": 0.9
+    },
+    "roundabouthd/c003": {
+     "windows": 60,
+     "covered": 58,
+     "share": 0.9667
+    },
+    "roundabouthd/c004": {
+     "windows": 60,
+     "covered": 46,
+     "share": 0.7667
+    },
+    "svmot/scene_05": {
+     "windows": 13,
+     "covered": 12,
+     "share": 0.9231
+    },
+    "svmot/scene_06": {
+     "windows": 10,
+     "covered": 9,
+     "share": 0.9
+    }
+   },
+   "verdict": {
+    "pooled": 0.8897,
+    "windows": 263,
+    "sites_below_floor": [],
+    "outcome": "holds"
+   }
+  }
+ },
+ "check_sites": {
+  "conformal": {
+   "band": {
+    "low": -1.0,
+    "high": 1.0
+   },
+   "per_site": {
+    "gram-rtm/M-30": {
+     "windows": 25,
+     "covered": 23,
+     "share": 0.92
+    },
+    "gram-rtm/M-30-HD": {
+     "windows": 31,
+     "covered": 30,
+     "share": 0.9677
+    },
+    "urban1/Urban1": {
+     "windows": 78,
+     "covered": 51,
+     "share": 0.6538
+    }
+   },
+   "verdict": {
+    "pooled": 0.7761,
+    "windows": 134,
+    "sites_below_floor": [
+     "urban1/Urban1"
+    ],
+    "outcome": "breaks"
+   }
+  },
+  "bootstrap": {
+   "band": {
+    "low": -0.9941,
+    "high": 0.0
+   },
+   "per_site": {
+    "gram-rtm/M-30": {
+     "windows": 25,
+     "covered": 14,
+     "share": 0.56
+    },
+    "gram-rtm/M-30-HD": {
+     "windows": 31,
+     "covered": 18,
+     "share": 0.5806
+    },
+    "urban1/Urban1": {
+     "windows": 78,
+     "covered": 30,
+     "share": 0.3846
+    }
+   },
+   "verdict": {
+    "pooled": 0.4627,
+    "windows": 134,
+    "sites_below_floor": [
+     "gram-rtm/M-30",
+     "gram-rtm/M-30-HD",
+     "urban1/Urban1"
+    ],
+    "outcome": "breaks"
+   }
+  }
+ }
+}

@@ -4,7 +4,9 @@
 [Part A protocol](COUNT_RELIABILITY_PART_A_PROTOCOL.md); Part A run
 2026-12-01, [result](COUNT_RELIABILITY_PART_A_RESULT.md): HOTA and MOTA not a
 stand-in for count quality, IDF1 mixed. Part B's rules frozen 2026-12-01 in
-the [Part B protocol](COUNT_RELIABILITY_PART_B_PROTOCOL.md); nothing run yet.** This is Direction 2 of
+the [Part B protocol](COUNT_RELIABILITY_PART_B_PROTOCOL.md); stages 1 and 2 run
+2026-12-01, [result](COUNT_RELIABILITY_PART_B_RESULT.md): ranges held across
+the calibration cameras and broke on the GRAM-RTM check sites. Stage 3 not run.** This is Direction 2 of
 the 2026-11-30 research landscape review, after the
 [vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md). It
 changes no rule, verdict, default or published number. Each part becomes a
@@ -124,6 +126,7 @@ owner's.
    separate, labelled fit by amendment.
 5. Run Part B's calibration on the used venues, then its held-out check when
    the partner venue's earlier tests are done.
+   **Stages 1 and 2 done 2026-12-01:** [Part B result](COUNT_RELIABILITY_PART_B_RESULT.md).
 
 ## Owner decisions
 
