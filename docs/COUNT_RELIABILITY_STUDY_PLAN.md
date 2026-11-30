@@ -3,7 +3,8 @@
 **Plan written 2026-11-30. Part A's rules frozen 2026-11-30 in the
 [Part A protocol](COUNT_RELIABILITY_PART_A_PROTOCOL.md); Part A run
 2026-12-01, [result](COUNT_RELIABILITY_PART_A_RESULT.md): HOTA and MOTA not a
-stand-in for count quality, IDF1 mixed. Part B not frozen.** This is Direction 2 of
+stand-in for count quality, IDF1 mixed. Part B's rules frozen 2026-12-01 in
+the [Part B protocol](COUNT_RELIABILITY_PART_B_PROTOCOL.md); nothing run yet.** This is Direction 2 of
 the 2026-11-30 research landscape review, after the
 [vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md). It
 changes no rule, verdict, default or published number. Each part becomes a
@@ -118,6 +119,9 @@ owner's.
 4. Write and freeze Part B's protocol: window length, the two methods,
    calibration and checking cameras (depending on step 1's answer) and the
    coverage thresholds, before the held-out venue is opened.
+   **Done 2026-12-01:** [Part B protocol](COUNT_RELIABILITY_PART_B_PROTOCOL.md).
+   GRAM-RTM is check-only; a written yes from its authors would allow a
+   separate, labelled fit by amendment.
 5. Run Part B's calibration on the used venues, then its held-out check when
    the partner venue's earlier tests are done.
 
