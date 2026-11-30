@@ -61,7 +61,7 @@ Fixed now, before the UA-DETRAC result exists.
 | Gate off supported, aspect-free gate preferred | **Go ahead with gate off.** It is supported on all three venues, and the aspect-free gate was only "no harm" on GRAM-RTM. Record the preference in the release notes. |
 | Only the aspect-free gate supported | **Stop.** The two venues agree on no candidate. The default stays; a new frozen test would be needed. |
 | Neither supported | **Stop.** The default stays, and every number is published. |
-| Test stopped (terms refused, format check fails) | **Stop.** The plan needs another partner venue before this proposal can go forward. |
+| Test stopped (terms refused, format check fails) | **Stop.** The plan needs another partner venue before this proposal can go forward. *Added 2026-11-30:* the replacement is chosen and tested by the [backup partner venue rule](PARTNER_VENUE_BACKUP_RULE.md), fixed before any reply; this table then applies with its result. |
 
 ## Release checks, if it goes ahead
 

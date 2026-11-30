@@ -62,11 +62,23 @@ images are opened**, as Urban1 did.
 | B3. Why the aspect-free gate lags on Urban1 | Development-only replay of the saved Urban1 detections (minutes of compute): which refused vehicles cost the aspect-free gate its 31 extra misses. Extends the [miss explanation](GATE_MISS_EXPLANATION.md); used data, so it cannot count as evidence. *Done 2026-11-30:* [record](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30); 23 of the 31 were refused mainly on left-right position, for small vehicles moving fast relative to their size | Short record merged |
 | B4. Evidence summary | Keep the [traffic preset page](TRAFFIC_PRESET.md), [test plan](TRAFFIC_GATE_TEST_PLAN.md) and [proposal draft](DEFAULT_CHANGE_PROPOSAL.md) in step with every result. Urban1 is in all three as of 2026-11-30 | Pages agree |
 
+## Track C: ready for a "no" from UA-DETRAC (added 2026-11-30)
+
+| Item | What | Done when |
+|---|---|---|
+| C1. Backup partner venue rule | Fix, before any reply, what a replacement for UA-DETRAC must have and how it is chosen and tested. *Written 2026-11-30:* [backup rule](PARTNER_VENUE_BACKUP_RULE.md): written terms, every vehicle labelled by people, at least 10 clips from 3 sites and 200 crossings, the UA-DETRAC decision rule with clips as sign-test units | Rule merged |
+| C2. Second detector (optional) | Rerun one finished venue with a second detector, to see whether gate off still helps when the detector changes, which no test covers. About 6 hours of laptop time; needs the owner's approval and a frozen note before it runs | Owner decides |
+
+Not planned: a fix to the aspect-free gate for small vehicles, suggested by
+[B3](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30).
+It would add new code to the tracker core, and gate off is already the
+preferred candidate.
+
 ## Decision points
 
 | Date | Question | What follows |
 |---|---|---|
-| **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default |
+| **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default, and prepare the [backup partner venue](PARTNER_VENUE_BACKUP_RULE.md) |
 | **2026-12-11** | Which Track A sources answered? | Pick the next venue; freeze its protocol (B1 or B2) |
 | **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear |
 
