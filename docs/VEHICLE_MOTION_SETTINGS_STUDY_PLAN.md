@@ -111,7 +111,15 @@ write it up is the owner's.
    2026-11-30:* RoundaboutHD's licence was already
    confirmed by its authors, so it needs no new request.
 2. Write the four candidates as experiment-only trackers, with tests on made-up
-   data.
+   data. *Done 2026-11-30:* `experiments/vehicle_motion_settings.py`. On a
+   made-up turning car and a made-up small, fast car, each candidate keeps one
+   identity exactly where it was designed to (W/H box and the combination on
+   both; scaled ratio on the turn only; pixel floor on the small car only),
+   while the default gate breaks both. With its settings switched off the
+   filter matches the library filter to 12 digits. The proposed lists for each
+   candidate's one number (pixel floor 1.5, 2, 3 or 4 px; reference ratio
+   0.3, 0.4 or 0.5) are frozen in the development record before the first
+   run. No real data has been touched.
 3. Phase 1 development runs and the development record.
 4. Freeze the Phase 2 protocol before any held-out data is opened.
 5. Run Phase 2 when a held-out venue is cleared and its gate test is done.
