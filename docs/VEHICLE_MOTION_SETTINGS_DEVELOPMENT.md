@@ -74,3 +74,55 @@ stops and nothing is chosen.
 
 Runner: `experiments/vehicle_motion_settings_dev.py`. Results stay
 owner-local with the datasets; counts and hashes are copied here.
+
+## Results, 2026-11-30
+
+Run under the rules above, in one session of about 30 minutes plus a short
+second one. Every setting gave byte-identical output on its two replays, and
+the references reproduced the earlier records exactly. Pooled over the 13
+sequences (460 reference crossings):
+
+| Setting | Correct | False | Missed | Errors | SVMOT ID switches | MOT17 HOTA |
+|---|---:|---:|---:|---:|---:|---:|
+| Gate on (default) | 302 | 7 | 158 | 165 | 583 | 47.78 |
+| Gate off | 428 | 11 | 32 | 43 | 244 | 47.97 |
+| Aspect-free gate | 411 | 9 | 49 | 58 | 292 | 47.96 |
+| W/H box | 430 | 10 | 30 | 40 | 290 | **46.76** |
+| Scaled ratio 0.3 (chosen) | 411 | 8 | 49 | 57 | 294 | 47.74 |
+| Scaled ratio 0.4 | 404 | 8 | 56 | 64 | 319 | |
+| Scaled ratio 0.5 | 396 | 8 | 64 | 72 | 332 | |
+| Pixel floor 1.5 / 2 / 3 / 4 (4 chosen) | 302 | 7 | 158 | 165 | 583 to 579 | 47.70 |
+| Scaled ratio 0.3 + pixel floor 4 | 411 | 8 | 49 | 57 | 295 | 47.65 |
+
+**Carried forward: scaled ratio, reference ratio 0.3.** It recovers 109 of
+the 126 extra correct crossings that gate off gains (87%), with one more false
+crossing than gate on and half its SVMOT ID switches.
+
+- **W/H box** had the fewest errors of all, but **failed the pedestrian
+  guard**: MOT17 HOTA fell by 1.0 point, and on DanceTrack (information only)
+  from 35.3 to 23.8. It helps vehicles by loosening the filter in a way that
+  hurts people.
+- **Pixel floor** changed no crossing at any value. On this data the gate
+  refuses vehicles for changing shape, not for moving too far, so a position
+  floor has nothing to fix. (The small, fast vehicles seen on GRAM-RTM cannot
+  be used for tuning.)
+- **The combination** equals the scaled ratio alone except for one extra ID
+  switch, so the scaled ratio wins the tie-break. The floor adds nothing.
+- **Gate off still has fewer errors** (43 against 57), with three more false
+  crossings. Phase 2 compares the two under the existing preference rule.
+- 0.3 is the end of the frozen list, so a smaller value might do better on
+  this data. The list is not extended: that would be tuning after seeing the
+  results.
+- On DanceTrack (information only), the scaled ratio raised HOTA from 35.3
+  to 40.0. Dancers change shape quickly, so this fits the same explanation,
+  but it is not part of any rule.
+
+**One correction during the run.** The first decision step compared HOTA as
+a fraction (0.4676) with a guard written in points (0.5), so the W/H box
+passed by mistake. The guard was always meant in points, as in the
+[aspect-gate record](ASPECT_GATE_DEVELOPMENT.md); the code now converts and a
+test checks it. No rule or number changed. Only the decision step was rerun.
+
+**What this does not show.** All of this data had been used before, so the
+result is a hypothesis. The scaled ratio still has to pass a frozen test on
+video no comparison has touched (step 4 of the plan).

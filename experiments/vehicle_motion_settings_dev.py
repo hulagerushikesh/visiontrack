@@ -185,11 +185,18 @@ def combined_setting(results: list[dict]) -> dict:
                    ratio_ref=choose(results, "scaled_ratio")["setting"]["ratio_ref"])
 
 
+def hota_points(value: float) -> float:
+    """The evaluator reports HOTA as a fraction; the guard is in points."""
+    if not 0.0 <= value <= 1.0:
+        raise ValueError(f"expected HOTA as a fraction, got {value}")
+    return 100.0 * value
+
+
 def carry_forward(results: list[dict], hota: dict[str, float]) -> dict:
     """Apply the frozen carry-forward rule.
 
     ``hota`` maps each chosen setting's label (and ``gate_on``) to its MOT17
-    val-half mean HOTA.
+    val-half mean HOTA in points (0-100), the scale the 0.5 guard is written in.
     """
     ref = {r["setting"]["variant"]: r["pooled"] for r in results
            if r["setting"]["variant"] in REFERENCES}
@@ -330,8 +337,7 @@ def main() -> None:
     else:
         results = list(_load(args.out, "venues.json").values())
         guard = _load(args.out, "guard.json")
-        hota = {k: v["mean_over_videos"]["HOTA"] for k, v in guard.items()}
-        hota["gate_on"] = guard["gate_on"]["mean_over_videos"]["HOTA"]
+        hota = {k: hota_points(v["mean_over_videos"]["HOTA"]) for k, v in guard.items()}
         decision = carry_forward(results, hota)
         info = _load(args.out, "dancetrack.json")
         names = ["gate_on"] + ([decision["carried_forward"]] if decision["carried_forward"]

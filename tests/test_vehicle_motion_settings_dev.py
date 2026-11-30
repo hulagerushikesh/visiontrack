@@ -86,3 +86,18 @@ def test_id_switch_limit_blocks_a_candidate():
     rows = {r["setting"]["variant"]: r for r in decision["candidates"]}
     assert rows["scaled_ratio"]["checks"]["id_switches_within_10pct"] is False
     assert decision["carried_forward"] == "scaled_ratio_pixel_floor ratio_ref=0.4 pixel_floor=2.0"
+
+
+def test_hota_guard_is_in_points_not_fractions():
+    from experiments.vehicle_motion_settings_dev import hota_points
+
+    assert hota_points(0.4778) == pytest.approx(47.78)
+    with pytest.raises(ValueError):
+        hota_points(47.78)
+    # A one-point drop (0.4778 -> 0.4676) must fail the 0.5-point guard.
+    hota = {k: hota_points(0.4778) for k in (
+        "gate_on", "scaled_ratio ratio_ref=0.4", "pixel_floor pixel_floor=2.0",
+        "scaled_ratio_pixel_floor ratio_ref=0.4 pixel_floor=2.0")}
+    hota["wh_box"] = hota_points(0.4676)
+    rows = {r["setting"]["variant"]: r for r in carry_forward(_results(), hota)["candidates"]}
+    assert rows["wh_box"]["checks"]["pedestrian_guard"] is False
