@@ -124,7 +124,11 @@ write it up is the owner's.
    early, with the owner's go-ahead:* [record](VEHICLE_MOTION_SETTINGS_DEVELOPMENT.md).
    The scaled ratio (reference 0.3) is carried forward; the W/H box failed the
    pedestrian guard and the pixel floor changed nothing.
-4. Freeze the Phase 2 protocol before any held-out data is opened.
+4. Freeze the Phase 2 protocol before any held-out data is opened. *Done
+   2026-11-30, with the owner's go-ahead:*
+   [protocol](VEHICLE_MOTION_SETTINGS_CONFIRMATION_PROTOCOL.md). It runs on
+   the partner venue, after that venue's own gate test, on the same saved
+   detections. No held-out file has been opened.
 5. Run Phase 2 when a held-out venue is cleared and its gate test is done.
 
 ## Owner decisions
