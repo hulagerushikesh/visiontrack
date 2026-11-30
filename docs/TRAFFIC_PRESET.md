@@ -19,14 +19,15 @@ preset only sets it.
 
 The default gate is tuned for slow pedestrians. On fixed-camera vehicle video
 it stopped tracks from confirming on fast vehicles near the camera, so they
-were missed at the counting line. Two frozen tests on video that no earlier
-comparison had touched both supported switching it off:
+were missed at the counting line. Three frozen tests on video that no earlier
+comparison had touched all supported switching it off:
 
 | Frozen test | Reference crossings | Missed: gate on → off | False: gate on → off | ID switches: on → off |
 |---|---|---|---|---|
 | [GRAM-RTM](GRAM_RTM_TEST_PROTOCOL.md), 2 sequences | 502 | 30 → 24 | 2 → 1 | not measured |
 | [SVMOT](SVMOT_GATE_TEST_PROTOCOL.md), 9 sequences | 99 | 23 → 4 | 2 → 2 | 583 → 244 |
-| **Together** | **601** | **53 → 28** | **4 → 3** | |
+| [GRAM-RTM Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30), two-way street (added 2026-11-30) | 272 | 169 → 112 | 8 → 13 | 2,694 → 2,212 |
+| **Together** | **873** | **222 → 140** | **12 → 16** | |
 
 On pedestrians, MOT17 val-half moved from 47.78 to 47.97 HOTA with the gate
 off, and ID switches from 190 to 185, so the preset is not known to hurt
@@ -38,10 +39,10 @@ people tracking either.
   needs UA-DETRAC as the partner venue first. Its [protocol](UA_DETRAC_TEST_PROTOCOL.md)
   and runner are frozen, waiting on the authors' terms. A
   [draft proposal](DEFAULT_CHANGE_PROPOSAL.md) is ready for that point.
-- **Straight roads only.** Both venues are elevated views of mostly straight
-  roads. Turning traffic at busy junctions, which the gate was designed for, is
+- **Straight roads only.** All three venues are elevated views of mostly
+  straight roads; Urban1 was meant as a junction but has no turning crossings. Turning traffic at busy junctions, which the gate was designed for, is
   untested.
-- **One detector per venue.** GRAM-RTM and SVMOT used the pinned YOLOX-X.
+- **One detector per venue.** GRAM-RTM (including Urban1) and SVMOT used the pinned YOLOX-X.
   Other detectors were not tried.
 
 ## What stayed the same
