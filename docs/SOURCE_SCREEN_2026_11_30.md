@@ -37,6 +37,19 @@ from a tracker), [UrbanIng-V2X](https://github.com/thi-ad/UrbanIng-V2X)
 top-down view; YouTube webcams; no licence stated). A 2025 junction tracking
 paper in *Automation* could not be read here.
 
+## Update, later on 2026-11-30
+
+Reading the LoRFT README and request form closely raised two problems the
+table above does not show. The form requires a **university email and
+affiliation**. The labels are described as selected observed/reference
+trajectory pairs and average about **7 boxes per frame**, so not every
+vehicle may be labelled; a crossing test needs every vehicle labelled. The
+README also now gives the videos as 1920×1080, with labels made at 352×288
+and scaled up. The owner asked the authors about both problems before
+signing anything. Requests to all three sources went out on this date; the
+[December plan](PLAN_DECEMBER_2026.md#track-a-widen-the-data-window-owner-sends-every-request)
+records how each was sent.
+
 ## Recommendation
 
 1. **Ask all three in the first table now,** so several answers can arrive
