@@ -1,0 +1,55 @@
+{
+ "plan_item": "B3",
+ "explains": "docs/GRAM_RTM_URBAN1_TEST_PROTOCOL.md",
+ "lookback_frames": 30,
+ "vehicle_iou": 0.5,
+ "replay_matches_frozen_run": true,
+ "diagonal_error": 0.0,
+ "all_refusals": 11619,
+ "driver_of_all_refusals": {
+  "centre_x": 10000,
+  "centre_y": 77,
+  "height": 1542
+ },
+ "summary": {
+  "caught_by_gate_off_only": {
+   "crossings": 31,
+   "with_refusal": 27,
+   "driver": {
+    "centre_x": 23,
+    "centre_y": 0,
+    "height": 4
+   },
+   "median_driver_share": 0.9403921364029006,
+   "median_height_px": 36.0,
+   "median_speed_px_per_frame": 6.020797289396148,
+   "median_speed_heights_per_frame": 0.18789923482808435
+  },
+  "caught_by_aspect_free_only": {
+   "crossings": 0,
+   "with_refusal": 0,
+   "driver": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "height": 0
+   },
+   "median_driver_share": null,
+   "median_height_px": null,
+   "median_speed_px_per_frame": null,
+   "median_speed_heights_per_frame": null
+  },
+  "missed_by_both": {
+   "crossings": 112,
+   "with_refusal": 30,
+   "driver": {
+    "centre_x": 26,
+    "centre_y": 0,
+    "height": 4
+   },
+   "median_driver_share": 0.9377223543947582,
+   "median_height_px": 55.5,
+   "median_speed_px_per_frame": 8.573015716889618,
+   "median_speed_heights_per_frame": 0.20699124489358028
+  }
+ }
+}

@@ -74,3 +74,56 @@ python -m experiments.gate_miss_explanation \
 The run takes about two minutes and under 200 MB of memory. The datasets
 stay owner-local; the result file holds only counts, distances, speeds and
 sizes.
+
+## Urban1: why the aspect-free gate trails gate off (added 2026-11-30)
+
+December plan item B3. **This explains a result that already exists. It
+tests nothing and changes no verdict.** It reuses the saved Urban1 detections
+from the [frozen Urban1 test](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30),
+so it is not fresh evidence.
+
+On Urban1 the aspect-free gate missed **31 more crossings** than gate off (143
+against 112). The saved detections were replayed through the aspect-free-gate
+tracker, recording every pairing its gate refused although the overlap and
+class tests would have allowed it. Each refusal was split into the three
+parts that gate tests: left-right position, up-down position and height. The
+replay reproduced the frozen aspect-free and gate-off outputs exactly, and the
+same missed counts.
+
+**Findings.**
+
+- **Gate off caught everything the aspect-free gate caught, and 31 more.**
+  There was no crossing that only the aspect-free gate caught.
+- **For 27 of those 31, the aspect-free gate had refused that vehicle in the
+  second before its crossing.** In **23** the largest part of the refusal was
+  **left-right position** (a median of 94% of the gate distance); in 4 it was
+  height. The other 4 had no refusal on that vehicle, so the gate's effect on
+  them was indirect.
+- **Across all 11,619 refusals,** left-right position was the largest part in
+  86%, height in 13% and up-down position in under 1%. Traffic in this view
+  runs left and right.
+- **The vehicles involved were small and quick for their size:** a median of
+  36 pixels tall, moving 6 pixels per frame, about 0.19 box heights per frame.
+
+**What this suggests.** Removing the width-to-height test fixed the shape
+problem found on SVMOT, but the remaining position test still refuses small
+vehicles that move fast relative to their size. In this filter the allowed
+position change is set in proportion to box height, so a 36-pixel car gets a
+narrow allowance for a sideways jump. That fits the GRAM-RTM pattern above,
+where the recovered vehicles were also small and quick for their size. Gate
+off has no such test, which is why it catches them. It is a likely reason,
+not a proven one: a refusal shows the gate blocked a pairing, not that the
+pairing would have been chosen without it.
+
+**Limits.** One camera and one detector; the one-second look-back and the 0.5
+overlap were chosen for this explanation, not frozen beforehand; the 112
+crossings both variants missed are mostly detector-limited (only 30 had any
+aspect-free refusal nearby, and gate off has none). The replay took under a
+minute and about 360 MB of memory. Only aggregate counts are published; the
+per-crossing rows, which carry label frame numbers and IDs, stay owner-local
+under the Urban1 terms.
+
+```bash
+python -m experiments.urban1_aspect_lag --root <gram-rtm-intake folder> \
+  --output experiments/urban1_aspect_lag_v1_result.json
+```
