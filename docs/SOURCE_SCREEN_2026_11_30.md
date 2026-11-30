@@ -50,6 +50,13 @@ signing anything. Requests to all three sources went out on this date; the
 [December plan](PLAN_DECEMBER_2026.md#track-a-widen-the-data-window-owner-sends-every-request)
 records how each was sent.
 
+**RPTU answered the same day.** The video recordings cannot be shared for
+privacy reasons, and the boxes and track IDs were produced automatically by a
+tracker. Research use of the trajectory files is allowed with a citation of
+the website. Without video the tracker cannot be run, and tracker-made boxes
+cannot serve as the reference, so RPTU is closed as a test venue and item 3
+below no longer applies. Turning traffic still has no usable source.
+
 ## Recommendation
 
 1. **Ask all three in the first table now,** so several answers can arrive
