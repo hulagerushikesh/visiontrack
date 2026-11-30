@@ -27,6 +27,28 @@ From the [second source screen](SOURCE_SCREEN_2026_11_30.md):
 | A4. UA-DETRAC reminder | One short reminder if still silent | 2026-12-01 | Sent |
 | A5. Follow-ups | One polite follow-up to any request silent for 10 days | From 2026-12-10 | Sent or answered |
 
+**Sent 2026-11-30 by the owner:**
+
+- **A1 LoRFT:** the request form asks for a university email and an
+  affiliation, and its data-use agreement could not be read without signing
+  in, so the form was **not** filled in and nothing was signed. Instead the
+  owner emailed the contact address in the LoRFT README with two questions:
+  can an independent researcher apply, and is every vehicle labelled in the
+  annotated clips? The public labels hold about 7 boxes per frame on average
+  (2,694,888 boxes over 366,109 frames), described as selected
+  observed/reference trajectory pairs. If only selected vehicles are
+  labelled, unlabelled vehicles would count as false crossings, and LoRFT
+  **cannot** be used for the crossing test, whatever the answer on access.
+- **A2 RPTU:** emailed to the head of the division, since the dataset page
+  names no contact. The page says the tracks were made from video, but lists
+  only CSV files for download.
+- **A3 TrafficMOT:** no author email is published on the repository, the
+  author's site or the paper, and arXiv shows the submitter's address only to
+  signed-in users. The owner asked through a public issue on the dataset's
+  GitHub repository instead. An earlier issue there (March 2026) has no
+  answer, so a reply may be slow. If it is still silent on 2026-12-10, the
+  follow-up is an email through arXiv.
+
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its
 images are opened**, as Urban1 did.
@@ -59,6 +81,6 @@ images are opened**, as Urban1 did.
 ## Owner steps
 
 - Send the reminder to UA-DETRAC on 2026-12-01 if there is no reply.
-- Send the RPTU and TrafficMOT emails, and decide on the LoRFT form and
-  agreement.
+- ~~Send the RPTU and TrafficMOT requests, and ask LoRFT before its form~~
+  (done 2026-11-30). Sign the LoRFT agreement only if its answers allow use.
 - Approve any download, and any detector run.
