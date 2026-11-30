@@ -212,3 +212,6 @@ replace UA-DETRAC as the partner venue for a default-change proposal.
 off finds 59% of them), and ID switch counts are high for every variant, so
 the detector, not the gate, limits the absolute numbers. Urban1 images stay
 owner-local under the authors' terms; only these counts are published.
+
+*Shared 2026-11-30:* the owner sent this result to the dataset authors, as
+promised when permission was given.

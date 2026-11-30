@@ -1,0 +1,64 @@
+# Plan while data replies are pending, December 2026
+
+Written 2026-11-30. Window: **2026-12-01 to 2026-12-31.** It follows the
+[two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md), whose items are all done,
+and assumes replies take days or weeks.
+
+## Where things stand
+
+- **Four frozen traffic tests are done.** GRAM-RTM, SVMOT and Urban1 all
+  supported switching the gate off; RoundaboutHD did not. The library default
+  is unchanged and the opt-in traffic preset is published.
+- **Urban1 is closed.** Its result was shared with the dataset authors on
+  2026-11-30, as promised. Turning traffic is still untested.
+- **Waiting on:** UA-DETRAC (terms, asked 2026-11-20; the partner venue for
+  any default change), TUMTraf Intersection (terms, asked 2026-11-24) and
+  Bath (RoundaboutHD).
+
+## Track A: widen the data window (owner sends every request)
+
+From the [second source screen](SOURCE_SCREEN_2026_11_30.md):
+
+| Item | Ask | When | Done when |
+|---|---|---|---|
+| A1. LoRFT | Video access through its request form; the owner reads and decides whether to sign its data-use agreement | This week | Access granted, or terms judged unacceptable |
+| A2. RPTU junctions | Email: is video included, were boxes checked by people, what terms apply | This week | Written answer |
+| A3. TrafficMOT | Email: terms and file list | This week | Written answer |
+| A4. UA-DETRAC reminder | One short reminder if still silent | 2026-12-01 | Sent |
+| A5. Follow-ups | One polite follow-up to any request silent for 10 days | From 2026-12-10 | Sent or answered |
+
+No download happens without the owner's approval, with the file, source and
+size stated. Every source that is cleared gets a **frozen protocol before its
+images are opened**, as Urban1 did.
+
+## Track B: research that needs no new data (light, laptop-safe)
+
+| Item | What | Done when |
+|---|---|---|
+| B1. Ready-made protocol for LoRFT | Write and freeze its test rules from the public label files alone, before any video: lines from the road maps, the same decision rule, the merge and diverge areas as the sub-group to watch | Protocol merged before any video arrives |
+| B2. Ready-made protocol for a junction | A template for RPTU or TUMTraf, so turning traffic can be tested within days of access | Template merged |
+| B3. Why the aspect-free gate lags on Urban1 | Development-only replay of the saved Urban1 detections (minutes of compute): which refused vehicles cost the aspect-free gate its 31 extra misses. Extends the [miss explanation](GATE_MISS_EXPLANATION.md); used data, so it cannot count as evidence | Short record merged |
+| B4. Evidence summary | Keep the [traffic preset page](TRAFFIC_PRESET.md), [test plan](TRAFFIC_GATE_TEST_PLAN.md) and [proposal draft](DEFAULT_CHANGE_PROPOSAL.md) in step with every result. Urban1 is in all three as of 2026-11-30 | Pages agree |
+
+## Decision points
+
+| Date | Question | What follows |
+|---|---|---|
+| **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default |
+| **2026-12-11** | Which Track A sources answered? | Pick the next venue; freeze its protocol (B1 or B2) |
+| **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear |
+
+## Not in this window
+
+- Changing the library default (waits for UA-DETRAC and the owner).
+- The preprint (deferred by the owner).
+- New C++ features (maintenance only).
+- Heavy compute beyond one approved detector run at a time, in 40-minute
+  sessions.
+
+## Owner steps
+
+- Send the reminder to UA-DETRAC on 2026-12-01 if there is no reply.
+- Send the RPTU and TrafficMOT emails, and decide on the LoRFT form and
+  agreement.
+- Approve any download, and any detector run.
