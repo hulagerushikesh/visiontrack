@@ -1,0 +1,227 @@
+{
+ "amendment": "docs/COUNT_RELIABILITY_PART_B_PROTOCOL.md#amendment-2026-12-01-a-second-labelled-fit-that-includes-gram-rtm",
+ "sites": [
+  "roundabouthd/c001",
+  "roundabouthd/c002",
+  "roundabouthd/c003",
+  "roundabouthd/c004",
+  "svmot/scene_05",
+  "svmot/scene_06",
+  "gram-rtm/M-30",
+  "gram-rtm/M-30-HD",
+  "urban1/Urban1"
+ ],
+ "fit_a": {
+  "conformal": {
+   "low": -1.0,
+   "high": 1.0
+  },
+  "bootstrap": {
+   "low": -0.9941,
+   "high": 0.0
+  }
+ },
+ "fit_b": {
+  "conformal": {
+   "low": -1.0,
+   "high": 1.0
+  },
+  "bootstrap": {
+   "low": -2.0909,
+   "high": 0.0018
+  }
+ },
+ "fit_b_windows": 397,
+ "nine_site_leave_one_out_development_only": {
+  "conformal": {
+   "bands": {
+    "roundabouthd/c001": {
+     "low": -2.0,
+     "high": 2.0
+    },
+    "roundabouthd/c002": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "roundabouthd/c003": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "roundabouthd/c004": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "svmot/scene_05": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "svmot/scene_06": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "gram-rtm/M-30": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "gram-rtm/M-30-HD": {
+     "low": -1.0,
+     "high": 1.0
+    },
+    "urban1/Urban1": {
+     "low": -1.0,
+     "high": 1.0
+    }
+   },
+   "per_site": {
+    "roundabouthd/c001": {
+     "windows": 60,
+     "covered": 60,
+     "share": 1.0
+    },
+    "roundabouthd/c002": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c003": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c004": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "svmot/scene_05": {
+     "windows": 13,
+     "covered": 13,
+     "share": 1.0
+    },
+    "svmot/scene_06": {
+     "windows": 10,
+     "covered": 10,
+     "share": 1.0
+    },
+    "gram-rtm/M-30": {
+     "windows": 25,
+     "covered": 23,
+     "share": 0.92
+    },
+    "gram-rtm/M-30-HD": {
+     "windows": 31,
+     "covered": 30,
+     "share": 0.9677
+    },
+    "urban1/Urban1": {
+     "windows": 78,
+     "covered": 51,
+     "share": 0.6538
+    }
+   },
+   "verdict": {
+    "pooled": 0.9169,
+    "windows": 397,
+    "sites_below_floor": [
+     "urban1/Urban1"
+    ],
+    "outcome": "breaks"
+   }
+  },
+  "bootstrap": {
+   "bands": {
+    "roundabouthd/c001": {
+     "low": -2.3269,
+     "high": 0.0033
+    },
+    "roundabouthd/c002": {
+     "low": -2.3269,
+     "high": 0.0028
+    },
+    "roundabouthd/c003": {
+     "low": -2.3269,
+     "high": 0.0026
+    },
+    "roundabouthd/c004": {
+     "low": -2.3157,
+     "high": 0.0084
+    },
+    "svmot/scene_05": {
+     "low": -2.1257,
+     "high": 0.0047
+    },
+    "svmot/scene_06": {
+     "low": -2.114,
+     "high": 0.0022
+    },
+    "gram-rtm/M-30": {
+     "low": -2.1336,
+     "high": 0.0007
+    },
+    "gram-rtm/M-30-HD": {
+     "low": -2.1816,
+     "high": 0.0021
+    },
+    "urban1/Urban1": {
+     "low": -1.0,
+     "high": 0.0
+    }
+   },
+   "per_site": {
+    "roundabouthd/c001": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c002": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c003": {
+     "windows": 60,
+     "covered": 59,
+     "share": 0.9833
+    },
+    "roundabouthd/c004": {
+     "windows": 60,
+     "covered": 60,
+     "share": 1.0
+    },
+    "svmot/scene_05": {
+     "windows": 13,
+     "covered": 13,
+     "share": 1.0
+    },
+    "svmot/scene_06": {
+     "windows": 10,
+     "covered": 10,
+     "share": 1.0
+    },
+    "gram-rtm/M-30": {
+     "windows": 25,
+     "covered": 24,
+     "share": 0.96
+    },
+    "gram-rtm/M-30-HD": {
+     "windows": 31,
+     "covered": 30,
+     "share": 0.9677
+    },
+    "urban1/Urban1": {
+     "windows": 78,
+     "covered": 48,
+     "share": 0.6154
+    }
+   },
+   "verdict": {
+    "pooled": 0.9118,
+    "windows": 397,
+    "sites_below_floor": [
+     "urban1/Urban1"
+    ],
+    "outcome": "breaks"
+   }
+  }
+ }
+}

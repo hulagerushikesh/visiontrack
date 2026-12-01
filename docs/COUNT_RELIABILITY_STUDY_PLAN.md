@@ -6,7 +6,10 @@
 stand-in for count quality, IDF1 mixed. Part B's rules frozen 2026-12-01 in
 the [Part B protocol](COUNT_RELIABILITY_PART_B_PROTOCOL.md); stages 1 and 2 run
 2026-12-01, [result](COUNT_RELIABILITY_PART_B_RESULT.md): ranges held across
-the calibration cameras and broke on the GRAM-RTM check sites. Stage 3 not run.** This is Direction 2 of
+the calibration cameras and broke on the GRAM-RTM check sites. A second fit
+including GRAM-RTM, added by amendment after its authors agreed, was
+[computed and sealed](COUNT_RELIABILITY_PART_B_RESULT.md#fit-b-ranges-sealed-before-stage-3-added-2026-12-01)
+the same day. Stage 3 not run.** This is Direction 2 of
 the 2026-11-30 research landscape review, after the
 [vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md). It
 changes no rule, verdict, default or published number. Each part becomes a

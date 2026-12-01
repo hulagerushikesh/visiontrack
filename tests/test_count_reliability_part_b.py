@@ -87,3 +87,30 @@ def test_part_a_record_has_every_site_gate_off():
     import json
     saved = json.loads(b.PART_A_RESULT.read_text())["results"]
     assert all("gate_off" in saved[s] for s in b.SITES)
+
+
+def _made_up_results(big_error_site):
+    out = {}
+    for i, site in enumerate(b.FIT_B_SITES):
+        e = 4 if site == big_error_site else (i % 2)
+        out[site] = {"s": {"windows": [[2, 2 - e]] * 3 + [[1, 1]] * 9}}
+    return out
+
+
+def test_fit_b_uses_nine_sites_and_checks_fit_a():
+    results = _made_up_results("urban1/Urban1")
+    first = b.fit_b(results)
+    assert first == b.fit_b(results)  # repeatable
+    assert len(b.FIT_B_SITES) == 9 and first["fit_b_windows"] == 9 * 12
+    assert first["fit_a"] == b.fit(results, b.CALIBRATION_SITES)
+    assert first["fit_b"]["conformal"]["high"] >= first["fit_a"]["conformal"]["high"]
+    loso = first["nine_site_leave_one_out_development_only"]
+    assert set(loso["conformal"]["per_site"]) == set(b.FIT_B_SITES)
+    published = {m: {"band": first["fit_a"][m]} for m in b.METHODS}
+    b.fit_b(results, published)  # matches: no error
+    published["conformal"] = {"band": {"low": -9.0, "high": 9.0}}
+    with pytest.raises(ValueError):
+        b.fit_b(results, published)
+    del results["urban1/Urban1"]
+    with pytest.raises(ValueError):
+        b.fit_b(results)
