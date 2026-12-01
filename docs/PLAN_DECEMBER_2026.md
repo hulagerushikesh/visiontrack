@@ -84,6 +84,9 @@ item below as the way to look at the gate's settings.
 done: development picked the scaled ratio, and its confirmation protocol is
 frozen. The next research direction, [counts with honest error
 ranges](COUNT_RELIABILITY_STUDY_PLAN.md), is planned but not started.
+*Update 2026-12-01:* that study's Part A and Part B stages 1 and 2 are done
+([Part A](COUNT_RELIABILITY_PART_A_RESULT.md), [Part B](COUNT_RELIABILITY_PART_B_RESULT.md));
+its stage 3 waits on the same partner venue as the gate test.
 
 Not planned: a fix to the aspect-free gate for small vehicles, suggested by
 [B3](GATE_MISS_EXPLANATION.md#urban1-why-the-aspect-free-gate-trails-gate-off-added-2026-11-30).
