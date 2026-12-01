@@ -1,0 +1,315 @@
+{
+ "protocol": "docs/GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md",
+ "sequences": {
+  "M-30": {
+   "detections": {
+    "sequence": "M-30",
+    "status": "complete",
+    "frames": 7520,
+    "detections": 79687,
+    "parts": 16,
+    "chunk": 500,
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "input_size": 416,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "image_zip_sha256": "58b0c0a817b002138a6a22608f78e3701e0228c307a8f6bcc957e59290df3fb0",
+    "detections_sha256": "0ac8c622053b59e205dbf9ffce9093672ffe7ae493aad8c7d10e57ccfe436877"
+   },
+   "main": {
+    "cancel": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     },
+     "gate_off": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     },
+     "aspect_free_gate": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     }
+    },
+    "plain": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     },
+     "gate_off": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     },
+     "aspect_free_gate": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 20
+     }
+    }
+   },
+   "at_40": {
+    "cancel": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     },
+     "gate_off": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     },
+     "aspect_free_gate": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     }
+    },
+    "plain": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     },
+     "gate_off": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     },
+     "aspect_free_gate": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 16
+     }
+    }
+   },
+   "at_60": {
+    "cancel": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 234,
+      "fp": 0,
+      "fn": 32
+     },
+     "gate_off": {
+      "tp": 239,
+      "fp": 0,
+      "fn": 27
+     },
+     "aspect_free_gate": {
+      "tp": 236,
+      "fp": 0,
+      "fn": 30
+     }
+    },
+    "plain": {
+     "reference": 266,
+     "gate_on": {
+      "tp": 234,
+      "fp": 0,
+      "fn": 32
+     },
+     "gate_off": {
+      "tp": 239,
+      "fp": 0,
+      "fn": 27
+     },
+     "aspect_free_gate": {
+      "tp": 236,
+      "fp": 0,
+      "fn": 30
+     }
+    }
+   },
+   "public_ids": {
+    "gate_on": 674,
+    "gate_off": 555,
+    "aspect_free_gate": 554
+   },
+   "output_sha256": {
+    "gate_on": "008e7fd84e6e95eda624710338f19b52c4bb5f367717e2330f93eea0355b5853",
+    "gate_off": "9a70749838b5c7cfca75b74269ccb6b828dcb39a8fe42d2c982c0b5651c75ac2",
+    "aspect_free_gate": "ca346f0cba3d281237418e9f33ac7d5a16c4f6395f63b9ed2c16ee0a4cd14fd6"
+   }
+  },
+  "M-30-HD": {
+   "detections": {
+    "sequence": "M-30-HD",
+    "status": "complete",
+    "frames": 9390,
+    "detections": 77643,
+    "parts": 19,
+    "chunk": 500,
+    "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+    "input_size": 416,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "image_zip_sha256": "7819e26b5342c43fdf7a5ced1e01b099b859d5bd0cc01f204e4ab16528dbe547",
+    "detections_sha256": "9048892e56140e9065a6a52e0c6567bfcd9c174c2a36eceea362300c63aad130"
+   },
+   "main": {
+    "cancel": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 229,
+      "fp": 0,
+      "fn": 7
+     },
+     "gate_off": {
+      "tp": 230,
+      "fp": 0,
+      "fn": 6
+     },
+     "aspect_free_gate": {
+      "tp": 231,
+      "fp": 0,
+      "fn": 5
+     }
+    },
+    "plain": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 229,
+      "fp": 0,
+      "fn": 7
+     },
+     "gate_off": {
+      "tp": 230,
+      "fp": 0,
+      "fn": 6
+     },
+     "aspect_free_gate": {
+      "tp": 231,
+      "fp": 0,
+      "fn": 5
+     }
+    }
+   },
+   "at_40": {
+    "cancel": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     },
+     "gate_off": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     },
+     "aspect_free_gate": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     }
+    },
+    "plain": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     },
+     "gate_off": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     },
+     "aspect_free_gate": {
+      "tp": 232,
+      "fp": 0,
+      "fn": 4
+     }
+    }
+   },
+   "at_60": {
+    "cancel": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 227,
+      "fp": 0,
+      "fn": 9
+     },
+     "gate_off": {
+      "tp": 227,
+      "fp": 0,
+      "fn": 9
+     },
+     "aspect_free_gate": {
+      "tp": 226,
+      "fp": 0,
+      "fn": 10
+     }
+    },
+    "plain": {
+     "reference": 236,
+     "gate_on": {
+      "tp": 227,
+      "fp": 0,
+      "fn": 9
+     },
+     "gate_off": {
+      "tp": 227,
+      "fp": 0,
+      "fn": 9
+     },
+     "aspect_free_gate": {
+      "tp": 226,
+      "fp": 0,
+      "fn": 10
+     }
+    }
+   },
+   "public_ids": {
+    "gate_on": 632,
+    "gate_off": 557,
+    "aspect_free_gate": 492
+   },
+   "output_sha256": {
+    "gate_on": "2c244a3319f0f0fb8368413f60befd92a43a3bb9dfbdd09e995124cb4c9b57a5",
+    "gate_off": "5ce40ebfa61202fe995c137e7e34eee8569f3c298f0f9d30312aac47c3ca1d4e",
+    "aspect_free_gate": "602e24abfcb89dff3701407e1974ccc7d48cfb1494e75564a9b79531355f5329"
+   }
+  }
+ },
+ "verdicts": {
+  "aspect_free_gate": "supported",
+  "gate_off": "supported"
+ },
+ "detector": {
+  "model_sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+  "input_size": 416
+ },
+ "reading": {
+  "gate_off_replicates": true,
+  "aspect_free_gate_still_safe": true
+ },
+ "yolox_x_verdicts": {
+  "aspect_free_gate": "no harm",
+  "gate_off": "supported"
+ }
+}
