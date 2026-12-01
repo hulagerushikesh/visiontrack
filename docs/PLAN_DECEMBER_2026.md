@@ -72,7 +72,7 @@ images are opened**, as Urban1 did.
 | Item | What | Done when |
 |---|---|---|
 | C1. Backup partner venue rule | Fix, before any reply, what a replacement for UA-DETRAC must have and how it is chosen and tested. *Written 2026-11-30:* [backup rule](PARTNER_VENUE_BACKUP_RULE.md): written terms, every vehicle labelled by people, at least 10 clips from 3 sites and 200 crossings, the UA-DETRAC decision rule with clips as sign-test units | Rule merged |
-| C2. Second detector (optional) | Rerun one finished venue with a second detector, to see whether gate off still helps when the detector changes, which no test covers. About 6 hours of laptop time; needs the owner's approval and a frozen note before it runs | Owner decides |
+| C2. Second detector (optional) | Rerun one finished venue with a second detector, to see whether gate off still helps when the detector changes, which no test covers. About 6 hours of laptop time; needs the owner's approval and a frozen note before it runs. *Done 2026-12-01 on GRAM-RTM with YOLOX nano (6 minutes, not 6 hours):* [result](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01); both gate candidates do no harm, but gate off's gain shrank from six crossings to one | Owner decides |
 
 **Planned for January 2027:** the
 [vehicle motion-settings study](VEHICLE_MOTION_SETTINGS_STUDY_PLAN.md), which

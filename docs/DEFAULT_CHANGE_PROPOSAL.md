@@ -142,7 +142,12 @@ check 1 and a separate C++ milestone.
   (2026-11-30) did not close this gap: its camera has no turning crossings.
 - **Other detectors.** GRAM-RTM (including Urban1) and SVMOT used the pinned
   YOLOX-X; UA-DETRAC
-  uses its own supplied detections.
+  uses its own supplied detections. *2026-12-01:* a
+  [second-detector check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)
+  reran GRAM-RTM's motorway sequences with YOLOX nano. Gate off was again
+  supported, but its gain shrank from six crossings to one, and the
+  aspect-free gate edged ahead. Neither did harm. The size of the benefit
+  depends on the detector.
 - **Moving cameras.** Not tested by any venue.
 
 ## Owner decisions needed when the time comes
