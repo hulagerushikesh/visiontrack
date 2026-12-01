@@ -71,7 +71,11 @@ missed against human labels. This study asks two things:
 - **Calibration cameras:** RoundaboutHD and SVMOT. GRAM-RTM's authors allowed
   test use only. Fitting an error spread is not tuning the tracker, but it is
   still fitting, so GRAM-RTM is used for calibration only if its authors agree
-  in writing. Until then it serves only to check ranges.
+  in writing. Until then it serves only to check ranges. *2026-12-01:* the
+  authors agreed in writing ([record](GRAM_RTM_INTAKE.md#terms-as-the-kits-readme-states-them)).
+  Any fit that includes GRAM-RTM comes only through a dated amendment to the
+  Part B protocol, written before it runs, as a separate labelled fit; the
+  frozen stages and their results stay as they are.
 - **Held-out cameras:** the partner venue (UA-DETRAC or the
   [backup](PARTNER_VENUE_BACKUP_RULE.md)), and only after its own gate test
   and the vehicle study's confirmation have run, under a protocol frozen

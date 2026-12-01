@@ -40,6 +40,14 @@ and evaluation code under GPL v3.
   was run and nothing was scored.
 - **Labels:** no separate licence. The web page's research-use statement
   applies, with the 2013 IWINAC paper cited.
+- **Fitting error ranges (asked 2026-12-01):** the owner asked whether the
+  count-reliability study may measure how far counts are off on M-30,
+  M-30-HD and Urban1 and use that spread to help set error ranges for other
+  cameras, without tuning the tracker. *Answered 2026-12-01:* an author
+  replied in writing that this use is allowed. The other terms (data kept
+  local, work cited, only code and aggregate numbers published) are
+  unchanged. Tuning the tracker on GRAM-RTM was not asked about and stays
+  out of bounds.
 
 ## Completeness counts
 

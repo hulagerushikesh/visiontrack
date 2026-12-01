@@ -72,6 +72,9 @@ Sites are the same camera units as Part A.
   Checking a range on it fits nothing. If they agree in writing that fitting
   an error spread is allowed, a dated amendment may add a separate, labelled
   fit that includes GRAM-RTM; the stages above stay exactly as they are.
+  *Note 2026-12-01:* the authors agreed in writing on 2026-12-01
+  ([record](GRAM_RTM_INTAKE.md#terms-as-the-kits-readme-states-them)). No
+  amendment has been written yet, so nothing above changes.
 - **Stage 3 waits** until the partner venue's own gate test and the vehicle
   study's confirmation have run, and needs the owner's approval. Its sites are
   the venue's camera locations if the dataset records them at intake, and
