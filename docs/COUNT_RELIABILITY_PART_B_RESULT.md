@@ -79,3 +79,38 @@ of one window. GRAM-RTM was only checked, never fitted on.
 
 Nine replays of saved detections, no detector runs and no downloads, four
 sessions with 5-minute rests, one job at a time, peak memory about 395 MB.
+
+## Fit B ranges, sealed before stage 3 (added 2026-12-01)
+
+Computed under the
+[amendment of 2026-12-01](COUNT_RELIABILITY_PART_B_PROTOCOL.md#amendment-2026-12-01-a-second-labelled-fit-that-includes-gram-rtm),
+after the GRAM-RTM authors agreed in writing, from the window errors already
+saved above. No replay, detector run or download; run twice with
+byte-identical output, about 6 seconds, under 50 MB. Fit A was refitted from
+the same windows and matched the published bands exactly. Numbers are in
+[`experiments/count_reliability_part_b_fit_b_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/count_reliability_part_b_fit_b_v1_result.json).
+
+Window error is the tracker's count minus the true count, per ten seconds.
+
+| Method | Fit A (6 calibration sites, 263 windows) | Fit B (with GRAM-RTM, 9 sites, 397 windows) |
+|---|---|---|
+| Split conformal | −1 to +1 | **−1 to +1** (unchanged) |
+| Block bootstrap | −0.99 to 0 | **−2.09 to +0.002** |
+
+- **Conformal: adding GRAM-RTM did not change the range.** Urban1's large
+  errors are 78 of 397 windows, too few to move the 90th percentile of the
+  absolute errors past 1. At stage 3, Fit B's conformal verdict will
+  therefore equal Fit A's, which the amendment's reading calls "no better".
+- **Bootstrap: the range widened on the under-count side only.** A window now
+  counts as covered when the tracker is right or under-counts by one or two;
+  any over-count is still outside. This matches the counter's tendency to
+  miss vehicles rather than invent them.
+- These are predictions sealed before the partner venue is opened. They
+  decide nothing yet.
+
+**Nine-site leave-one-out, development only (decides nothing).** Both methods
+break, for one reason: with Urban1 left out, the other eight sites give
+±1 (conformal) or −1 to 0 (bootstrap), and Urban1 is covered only 65% and
+62% of the time. Every other site stays at 92% or above. Pooled coverage is
+91.7% (conformal) and 91.2% (bootstrap). Including one hard camera in a fit
+does not, on its own, make the range work for the next hard camera.

@@ -17,6 +17,7 @@ ranges and hashes are published.
   python -m experiments.count_reliability_part_b run --venue gram-rtm --root <gram-rtm root> ...
   python -m experiments.count_reliability_part_b run --venue urban1 --root <gram-rtm root> ...
   python -m experiments.count_reliability_part_b decide --out <dir>
+  python -m experiments.count_reliability_part_b fit-b --out <dir>   (amendment 2026-12-01)
 
 ``run`` is resumable: finished sites are kept in ``<dir>/part_b.json``.
 """
@@ -269,12 +270,12 @@ def stage_verdict(per_site: dict) -> dict:
             "sites_below_floor": below, "outcome": outcome}
 
 
-def leave_one_site_out(results: dict) -> dict:
+def leave_one_site_out(results: dict, sites=CALIBRATION_SITES) -> dict:
     out = {}
     for method in METHODS:
         per_site, bands = {}, {}
-        for held in CALIBRATION_SITES:
-            band = fit(results, [s for s in CALIBRATION_SITES if s != held])[method]
+        for held in sites:
+            band = fit(results, [s for s in sites if s != held])[method]
             bands[held] = band
             per_site[held] = coverage(errors_of(results[held]), band)
         out[method] = {"bands": bands, "per_site": per_site, "verdict": stage_verdict(per_site)}
@@ -315,6 +316,29 @@ def decide(results: dict, part_a: dict | None = None) -> dict:
             "check_sites": check_stage(results)}
 
 
+# --- amendment 2026-12-01: Fit B, "with GRAM-RTM" -------------------------------
+
+FIT_B_SITES = CALIBRATION_SITES + CHECK_SITES  # nine sites, windows pooled unweighted
+PART_B_RESULT = Path(__file__).parent / "count_reliability_part_b_v1_result.json"
+
+
+def fit_b(results: dict, published_check: dict | None = None) -> dict:
+    """Fit B's ranges from the saved window errors, and a nine-site leave-one-out
+    check that decides nothing. Fit A is refitted first and must equal the
+    published band, so both fits come from the same windows."""
+    missing = [s for s in FIT_B_SITES if s not in results]
+    if missing:
+        raise ValueError(f"{len(missing)} sites missing, e.g. {missing[0]}")
+    fit_a = fit(results, CALIBRATION_SITES)
+    if published_check is not None:
+        for method in METHODS:
+            if published_check[method]["band"] != fit_a[method]:
+                raise ValueError(f"Fit A {method} band differs from the published one")
+    return {"fit_a": fit_a, "fit_b": fit(results, FIT_B_SITES),
+            "fit_b_windows": sum(len(errors_of(results[s])) for s in FIT_B_SITES),
+            "nine_site_leave_one_out_development_only": leave_one_site_out(results, FIT_B_SITES)}
+
+
 # --- driver --------------------------------------------------------------------------
 
 def run(venue: str, root: Path, out: Path, max_minutes: float | None = None) -> dict:
@@ -337,13 +361,22 @@ def run(venue: str, root: Path, out: Path, max_minutes: float | None = None) -> 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("step", choices=("run", "decide"))
+    parser.add_argument("step", choices=("run", "decide", "fit-b"))
     parser.add_argument("--venue", choices=tuple(VENUES))
     parser.add_argument("--root", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--max-minutes", type=float)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
+    if args.step == "fit-b":
+        saved = json.loads(PART_B_RESULT.read_text())
+        result = {"amendment": "docs/COUNT_RELIABILITY_PART_B_PROTOCOL.md"
+                               "#amendment-2026-12-01-a-second-labelled-fit-that-includes-gram-rtm",
+                  "sites": list(FIT_B_SITES),
+                  **fit_b(saved["results"], saved["check_sites"])}
+        (args.out / "fit_b.json").write_text(json.dumps(result, indent=1))
+        print(json.dumps(result, indent=1))
+        return
     if args.step == "run":
         if args.venue is None or args.root is None:
             parser.error("run needs --venue and --root")
