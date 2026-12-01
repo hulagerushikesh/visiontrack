@@ -97,7 +97,7 @@ preferred candidate.
 
 | Date | Question | What follows |
 |---|---|---|
-| **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default, and prepare the [backup partner venue](PARTNER_VENUE_BACKUP_RULE.md) |
+| **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default, and prepare the [backup partner venue](PARTNER_VENUE_BACKUP_RULE.md). *Readings fixed in advance in the [decision note](DECISION_2026_12_04.md), prepared 2026-12-01* |
 | **2026-12-11** | Which Track A sources answered? | Pick the next venue; freeze its protocol (B1 or B2) |
 | **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear |
 
