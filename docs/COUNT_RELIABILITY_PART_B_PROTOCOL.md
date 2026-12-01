@@ -73,8 +73,9 @@ Sites are the same camera units as Part A.
   an error spread is allowed, a dated amendment may add a separate, labelled
   fit that includes GRAM-RTM; the stages above stay exactly as they are.
   *Note 2026-12-01:* the authors agreed in writing on 2026-12-01
-  ([record](GRAM_RTM_INTAKE.md#terms-as-the-kits-readme-states-them)). No
-  amendment has been written yet, so nothing above changes.
+  ([record](GRAM_RTM_INTAKE.md#terms-as-the-kits-readme-states-them)). The
+  [amendment of 2026-12-01](#amendment-2026-12-01-a-second-labelled-fit-that-includes-gram-rtm)
+  adds a separate fit; nothing above changes.
 - **Stage 3 waits** until the partner venue's own gate test and the vehicle
   study's confirmation have run, and needs the owner's approval. Its sites are
   the venue's camera locations if the dataset records them at intake, and
@@ -131,3 +132,70 @@ replays in all, one site in memory at a time, one job at a time, sessions of
 at most 40 minutes with the runner's time limit, resuming where the last
 session stopped. The datasets stay owner-local; only counts, ranges and hashes
 are published.
+
+## Amendment 2026-12-01: a second, labelled fit that includes GRAM-RTM
+
+**Written 2026-12-01, after stages 1 and 2 ran and before any range has been
+fitted on GRAM-RTM.** The GRAM-RTM authors agreed in writing on 2026-12-01
+that the spread of count errors on their sequences may be used to help set
+ranges for other cameras. This amendment adds one separate fit. Every rule
+above, both stages already run, their verdicts and the published result stay
+exactly as they are.
+
+### Why it is worth adding
+
+Stage 2 found that a range fitted on six cameras with few errors broke on
+Urban1, where the counter misses far more. The open question is whether a fit
+that already contains a hard camera carries over to new cameras better. That
+can only be judged on cameras outside the fit, so this fit is judged at stage
+3 only.
+
+### The two fits, named
+
+- **Fit A, "calibration cameras":** the six calibration sites, exactly as
+  frozen above. It stays the fit that decides the study plan's main claim at
+  stage 3.
+- **Fit B, "with GRAM-RTM":** the six calibration sites plus GRAM-RTM M-30,
+  M-30-HD and Urban1, nine sites in all. Its result is always reported as
+  Fit B, next to Fit A, and never replaces it.
+
+Fit B uses the same tracker setting, counting rules, ten-second windows,
+window error, both methods (split conformal and block bootstrap, seed
+20261201, 2,000 draws, blocks of three windows), and the same decision
+thresholds. Windows are pooled with no weighting, so Urban1's 78 windows count
+as 78 of Fit B's 397.
+
+### What is computed now, and what waits
+
+1. **Fit B's ranges are computed now** from the window errors already saved
+   by stages 1 and 2. No new replay, detector run or download. They are
+   recorded with the date and published before the partner venue's files are
+   opened, so they cannot be adjusted to that venue.
+2. **A leave-one-site-out check across the nine sites** is reported with them,
+   using the same thresholds. It uses only cameras already used, so it is a
+   development check: **it decides nothing** and cannot rescue or sink Fit B.
+3. **Fit B is judged only at stage 3**, on the partner venue, with the same
+   thresholds, and gets its own verdict per method.
+
+### Reading, fixed now
+
+- Fit A's stage 3 verdict decides the main claim, as frozen above.
+- **Fit B helps** only if, at stage 3, Fit B holds by a method for which Fit A
+  breaks. **Fit B is no better** if both get the same verdict by a method.
+  **Fit B hurts** if Fit A holds and Fit B breaks or is too wide by a method.
+  Each method is read on its own.
+- Expected before any fit: Fit B's ranges will be wider than Fit A's, because
+  Urban1's errors are larger. A wider range covers more but says less. If Fit
+  B is "too wide" at stage 3, that is reported as such, not as a success.
+
+### Known weak point
+
+Errors are whole numbers. The block bootstrap's averaged percentiles may again
+land just inside a whole number, as stage 1 and 2 found. That property of the
+frozen method is kept, not fixed, so both fits are judged by the same method.
+
+### Runner
+
+The Part B runner gains a step that fits ranges on a named list of sites from
+the saved window errors, tested on small made-up data first. It runs after
+this amendment is merged.
