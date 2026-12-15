@@ -61,6 +61,15 @@ them replied automatically that they are on sabbatical. A
 leads, I24-3D and SVMOT's unused training scenes; neither qualifies as the
 partner venue yet.
 
+**LoRFT replied on 2026-12-15:** a download link will follow within one or two
+days. The reply does not say whether every vehicle is labelled or confirm the
+terms, so nothing is downloaded until both are answered in writing and a
+protocol is frozen.
+
+**Added 2026-12-15:** an [SVMOT extra-scenes
+check](SVMOT_EXTRA_SCENES_PROTOCOL.md), frozen before any of its files are
+opened. Extra evidence only. If LoRFT qualifies, LoRFT goes first.
+
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its
 images are opened**, as Urban1 did.
