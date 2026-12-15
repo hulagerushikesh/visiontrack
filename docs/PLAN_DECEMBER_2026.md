@@ -54,6 +54,13 @@ From the [second source screen](SOURCE_SCREEN_2026_11_30.md):
   answer, so a reply may be slow. If it is still silent on 2026-12-10, the
   follow-up is an email through arXiv.
 
+**Follow-ups sent 2026-12-15 by the owner (A5):** LoRFT, TUMTraf (turning
+traffic only), and TrafficMOT by email to two of the paper's authors. One of
+them replied automatically that they are on sabbatical. A
+[third source screen](SOURCE_SCREEN_2026_12_15.md) the same day found two new
+leads, I24-3D and SVMOT's unused training scenes; neither qualifies as the
+partner venue yet.
+
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its
 images are opened**, as Urban1 did.
