@@ -109,3 +109,37 @@ The 16 sequences hold fewer than 18,650 frames, so the detector needs **at most
 committed with this protocol and tested on made-up data only. It calls the
 first SVMOT runner's code and adds only the sequence list, the stop rule and
 the per-scene report.
+
+## Label count, recorded 2026-12-15. No rule changes.
+
+With the owner's approval, the labels, settings files and road masks of the 16
+sequences were range-read from the publisher archive: **48 files, 1.2 MB, every
+ZIP CRC passed**. No image has been downloaded or viewed, and no detector or
+tracker has run. The count was run twice with identical output.
+
+| Scene | Sequences | Reference crossings |
+|---|---|---|
+| 1 | 2 | 50 |
+| 2 | 8 | 222 |
+| 3 | 3 | 20 |
+| 4 | 3 | 165 |
+| **Total** | **16** | **457** |
+
+- **The stop rule passes:** 457 crossings against the 30 needed, and all four
+  scenes have at least 5. The first SVMOT test had 99.
+- **Uneven spread:** scenes 2 and 4 hold 85% of the crossings, so they will
+  dominate the pooled numbers. Scene 3 has only 20, 5 to 10 per sequence, so it
+  can say little on its own. The per-scene report matters for this reason.
+- **Format:** every sequence is 1920×1080 at 30 frames per second, with labels
+  on every frame, and 14,450 frames in all. Most settings files again name a
+  different sequence than their folder; folder names are used, as before.
+- **Lines:** one mask per scene, all clearly elongated (axis ratios 1.60 to
+  2.02), so all four lines are the perpendicular kind, near the middle of the
+  frame.
+- **Exact sizes for the next steps:** the images are 10.3 GB, not the 9 GB
+  estimated above. At 1.3 seconds per frame the detector needs about 5.3 hours.
+
+Counts, lines and label hashes are in
+[`experiments/svmot_extra_scenes_crossing_count_v1.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_extra_scenes_crossing_count_v1.json).
+This count says the test is large enough to run. It says nothing about the
+gate.
