@@ -90,6 +90,10 @@ when it does.
 | TUMTraf Intersection | Item 4 (few clips and one junction); labels mainly 3D; terms forbid sharing derived labels | 2026-11-24 |
 | Bath (RoundaboutHD) | Already used in earlier tests, so it fails item 2 | earlier |
 
+*Checked 2026-12-15:* no candidate has replied and none qualifies yet. The
+item-by-item reading is in the [decision note](DECISION_2026_12_04.md). The
+rule itself is unchanged.
+
 ## If none qualifies by 2026-12-31
 
 The default stays as it is and the proposal is paused, not rejected. The
