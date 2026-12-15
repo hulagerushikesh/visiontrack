@@ -19,10 +19,12 @@ which is unchanged. Sources judged in the
 | 3. Every vehicle labelled, by or checked by people | in part: every visible vehicle, by hand or checked by hand, but as 3D boxes that must be projected into the image | unknown: the release does not say how labels were made |
 | 4. At least 10 clips, 3 sites, 200 crossings | unknown: about 50 camera clips of 60 to 90 seconds on 3 poles; crossings not counted | unknown: 16 clips from 4 scenes; crossings not counted |
 | 5. Frame rate | met: 30 | met: 30 |
-| 6. Laptop budget (10 hours) | not met whole: about 26 hours; a fixed sample of about 14 clips would fit | met: 18,650 frames in all 21 sequences, about 5 hours |
+| 6. Laptop budget (10 hours) | not met whole: about 26 hours; a fixed sample of about 14 clips would fit | met: 18,650 frames in all 21 sequences, at most 7 hours (*corrected:* first written as 5) |
 | **Qualifies today** | **no** | **no** |
 
 Compute uses the pace planned for Urban1 (23,435 frames in about 6 hours).
+*Corrected later on 2026-12-15:* the SVMOT figure now uses the pace measured on
+its own test scenes, 1.3 seconds per frame, which is slower.
 
 ### I24-3D: the stronger lead
 
@@ -83,5 +85,6 @@ No new source of turning traffic at a junction was found.
    it, and whether projected boxes are suitable for an image-space test.
 2. **Ask the SVMOT author** how the labels were made and checked.
 3. **If the owner agrees, freeze a protocol for the SVMOT training scenes** as
-   extra evidence. The first download would be the label and mask files only,
+   extra evidence. *Done 2026-12-15:*
+   [frozen protocol](SVMOT_EXTRA_SCENES_PROTOCOL.md). The first download would be the label and mask files only,
    to count crossings, and needs the owner's approval with its size stated.
