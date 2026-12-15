@@ -1,0 +1,336 @@
+{
+ "per_sequence": {
+  "seq_02_evening": 25,
+  "seq_03_evening": 25,
+  "seq_05_morning": 41,
+  "seq_06_morning": 26,
+  "seq_07_morning": 23,
+  "seq_08_morning": 25,
+  "seq_09_morning": 10,
+  "seq_10_morning": 34,
+  "seq_11_morning": 34,
+  "seq_12_morning": 29,
+  "seq_14_evening": 10,
+  "seq_15_evening": 5,
+  "seq_16_evening": 5,
+  "seq_18_evening": 59,
+  "seq_19_evening": 71,
+  "seq_21_evening": 35
+ },
+ "per_scene": {
+  "scene_01": 50,
+  "scene_02": 222,
+  "scene_03": 20,
+  "scene_04": 165
+ },
+ "total": 457,
+ "go": true,
+ "lines": {
+  "seq_02_evening": {
+   "line": [
+    [
+     1321.07,
+     1094.18
+    ],
+    [
+     1404.67,
+     346.35
+    ]
+   ],
+   "centroid": [
+    1364.64,
+    704.44
+   ],
+   "axis_ratio": 1.599,
+   "rule": "perpendicular"
+  },
+  "seq_03_evening": {
+   "line": [
+    [
+     1321.07,
+     1094.18
+    ],
+    [
+     1404.67,
+     346.35
+    ]
+   ],
+   "centroid": [
+    1364.64,
+    704.44
+   ],
+   "axis_ratio": 1.599,
+   "rule": "perpendicular"
+  },
+  "seq_05_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_06_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_07_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_08_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_09_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_10_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_11_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_12_morning": {
+   "line": [
+    [
+     1320.09,
+     1062.4
+    ],
+    [
+     1325.36,
+     425.78
+    ]
+   ],
+   "centroid": [
+    1322.64,
+    754.97
+   ],
+   "axis_ratio": 1.974,
+   "rule": "perpendicular"
+  },
+  "seq_14_evening": {
+   "line": [
+    [
+     1103.62,
+     1139.03
+    ],
+    [
+     1177.88,
+     331.52
+    ]
+   ],
+   "centroid": [
+    1141.56,
+    726.48
+   ],
+   "axis_ratio": 2.016,
+   "rule": "perpendicular"
+  },
+  "seq_15_evening": {
+   "line": [
+    [
+     1103.62,
+     1139.03
+    ],
+    [
+     1177.88,
+     331.52
+    ]
+   ],
+   "centroid": [
+    1141.56,
+    726.48
+   ],
+   "axis_ratio": 2.016,
+   "rule": "perpendicular"
+  },
+  "seq_16_evening": {
+   "line": [
+    [
+     1103.62,
+     1139.03
+    ],
+    [
+     1177.88,
+     331.52
+    ]
+   ],
+   "centroid": [
+    1141.56,
+    726.48
+   ],
+   "axis_ratio": 2.016,
+   "rule": "perpendicular"
+  },
+  "seq_18_evening": {
+   "line": [
+    [
+     1246.34,
+     1063.09
+    ],
+    [
+     1278.82,
+     384.0
+    ]
+   ],
+   "centroid": [
+    1262.71,
+    720.66
+   ],
+   "axis_ratio": 1.992,
+   "rule": "perpendicular"
+  },
+  "seq_19_evening": {
+   "line": [
+    [
+     1246.34,
+     1063.09
+    ],
+    [
+     1278.82,
+     384.0
+    ]
+   ],
+   "centroid": [
+    1262.71,
+    720.66
+   ],
+   "axis_ratio": 1.992,
+   "rule": "perpendicular"
+  },
+  "seq_21_evening": {
+   "line": [
+    [
+     1246.34,
+     1063.09
+    ],
+    [
+     1278.82,
+     384.0
+    ]
+   ],
+   "centroid": [
+    1262.71,
+    720.66
+   ],
+   "axis_ratio": 1.992,
+   "rule": "perpendicular"
+  }
+ },
+ "labels_sha256": {
+  "seq_02_evening": "ad799547d2d6205bb58ef2520a7e18842ec1923328cf3576b7c46209ad16f61b",
+  "seq_03_evening": "53c4dbb59c7e1d5fabc4ea6e6b9e07276479a25620daeb425910becdcca92920",
+  "seq_05_morning": "beedc6d8a90f9c2f4751e5157aadca530abfbc08ddf00fda5c5ceb104b71f72f",
+  "seq_06_morning": "8ec830fd589b8681fea1c8c389d9e97905a2b2f7fdb7f433df60170db0145d43",
+  "seq_07_morning": "f15951814db891a2bfc0a567feeef36f75bc140d23a534f92df4660b2a59422c",
+  "seq_08_morning": "3d8305db40080fafe876d8a190198b40449b99f1d1e19b1d3b2cb86dd114630b",
+  "seq_09_morning": "f2a6e6f7f43206e907f17b81d00d0f560cc06414dcf80f1e2e2da8dfb5929ac6",
+  "seq_10_morning": "27be69e57e9c15066e9e7c567ed1cbc9ec21e32d2ce499a975dae77c446b1c4d",
+  "seq_11_morning": "5c02cdaf0d51a2102a6c6acde0d5197524555e2907b80493926724d84e9c2fc7",
+  "seq_12_morning": "8e899ee5873e0946e0413bbc9e42198d1f6a755c1c911ae1824b472681ce2e84",
+  "seq_14_evening": "2f1c835eb5de101123fb5d82c229eda04d99530d31af33a868d94a83268d5e53",
+  "seq_15_evening": "dff52439dba6e62af36849e82db86a3b6bfe1d234fb543a25d0d3b6e3bbed85f",
+  "seq_16_evening": "4fc31cad37414c5ec93214e7d5466b201fbd16e6e3df6eaa54a8e2badae20171",
+  "seq_18_evening": "0bf76943aed42977db7c373fac84d870a0e1a69f6462dd7905246f78103fa0ad",
+  "seq_19_evening": "a02d92f8b7cec9fa5ecffcd2864bf76243d3175286e323005011630e49e682c8",
+  "seq_21_evening": "b3db25f81598ca9bc9fb777159ee6675eb408aba21e214d6a2e62d782c73ac6c"
+ }
+}
