@@ -12,7 +12,7 @@ Change one default: `TrackerConfig.use_mahalanobis_gating` from `True` to
 `False`. Every other setting stays as it is.
 
 The candidate is **gate off**, not the aspect-free gate. Gate off was the
-preferred variant in every venue in the table below, and it is a switch that already
+preferred variant in every finished venue in the table below, and it is a switch that already
 exists, while the aspect-free gate would add new code to the core. If
 UA-DETRAC prefers the aspect-free gate instead, see the decision table below.
 
