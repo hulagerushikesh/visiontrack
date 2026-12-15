@@ -115,7 +115,17 @@ preferred candidate.
 |---|---|---|
 | **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default, and prepare the [backup partner venue](PARTNER_VENUE_BACKUP_RULE.md). *Readings fixed in advance in the [decision note](DECISION_2026_12_04.md), prepared 2026-12-01.* **Answered 2026-12-15:** no reply, and no backup qualifies yet; the default stays |
 | **2026-12-11** | Which Track A sources answered? | Pick the next venue; freeze its protocol (B1 or B2). **Answered 2026-12-15:** only RPTU has answered (ruled out 2026-11-30), so there is no venue to pick |
-| **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear |
+| **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear. *Reading fixed below, 2026-12-15* |
+
+**Reading for 2026-12-18, fixed 2026-12-15 before any reply.** Turning traffic
+is **in reach** only if, by the end of that day, a source has confirmed in
+writing all five things the [junction template](JUNCTION_TEST_TEMPLATE.md#what-a-venue-must-have)
+asks for. A promise to answer, or a partial answer, counts as not in reach.
+TUMTraf Intersection is the only candidate asked; it has been silent since
+2026-11-24 and gets no further reminder. A "no" closes the search, not the
+question: a later full answer reopens it under the same template, and the
+[preset page](TRAFFIC_PRESET.md) and [proposal](DEFAULT_CHANGE_PROPOSAL.md)
+keep saying that turning traffic is untested.
 
 ## Not in this window
 
