@@ -19,6 +19,7 @@ no earlier comparison has touched, without hurting identities?
 | GRAM-RTM frozen test, M-30 and M-30-HD | 30 → 24 of 502 | Gate off supported and preferred |
 | GRAM-RTM second-detector check, YOLOX nano (2026-12-01) | 27 → 26 of 502 | Gate off supported again, but the gain shrank from six to one; aspect-free gate supported and preferred on this detector ([record](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)) |
 | SVMOT frozen test, 9 sequences (2026-11-22) | 23 → 4 of 99; ID switches 583 → 244 | Gate off supported and preferred; aspect-free gate supported at its false-crossing limit |
+| SVMOT extra scenes, 16 sequences (2026-12-16), extra evidence only | 82 → 19 of 457; ID switches 2,220 → 570 | Gate off supported and preferred; aspect-free gate supported ([record](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)) |
 | GRAM-RTM Urban1 frozen test, two-way street (2026-11-30) | 169 → 112 of 272; ID switches 2,694 → 2,212 | Gate off supported and preferred; aspect-free gate no harm. No turning crossings, so turning stays untested ([record](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30)) |
 | MOT17 val-half, pedestrians | HOTA 47.78 → 47.97, ID switches 190 → 185 | Pedestrian guard passes for both candidates |
 

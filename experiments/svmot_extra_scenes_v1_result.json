@@ -1,0 +1,1228 @@
+{
+ "protocol": "docs/SVMOT_EXTRA_SCENES_PROTOCOL.md",
+ "sequences": {
+  "seq_02_evening": {
+   "detections": {
+    "sequence": "seq_02_evening",
+    "status": "complete",
+    "frames": 900,
+    "detections": 17737,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "3ad576999a0a5bfa4ea62570fe5773219f09e79623bf308e6d51a7d7058f5328",
+    "detections_sha256": "83935309d6250fd1aca0bceff47d227fdfc801e0601d4f1165cdce54ee15fd32"
+   },
+   "line": {
+    "line": [
+     [
+      1321.07,
+      1094.18
+     ],
+     [
+      1404.67,
+      346.35
+     ]
+    ],
+    "centroid": [
+     1364.64,
+     704.44
+    ],
+    "axis_ratio": 1.599,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 25,
+    "gate_on": {
+     "tp": 21,
+     "fp": 4,
+     "fn": 4
+    },
+    "gate_off": {
+     "tp": 23,
+     "fp": 2,
+     "fn": 2
+    },
+    "aspect_free_gate": {
+     "tp": 23,
+     "fp": 3,
+     "fn": 2
+    }
+   },
+   "id_switches": {
+    "gate_on": 210,
+    "gate_off": 67,
+    "aspect_free_gate": 86
+   },
+   "public_ids": {
+    "gate_on": 165,
+    "gate_off": 60,
+    "aspect_free_gate": 79
+   },
+   "output_sha256": {
+    "gate_on": "29fbcca1c6bbb02147a7f527df6d361f02a85b1741171981bed38f7ce42e9920",
+    "gate_off": "f5b797f9a187caa2a465eb84b0aeb9f6de9c263a7bca9b75a8e7d804a93af69b",
+    "aspect_free_gate": "a6fc34be10c7100f0de50b10bba914c230cce51f0781d31d7ec77b993078e244"
+   }
+  },
+  "seq_03_evening": {
+   "detections": {
+    "sequence": "seq_03_evening",
+    "status": "complete",
+    "frames": 900,
+    "detections": 17492,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "af33def4a06cf03b008685f3c664befbd31a6e3fb84c81b4bed0d38c829453db",
+    "detections_sha256": "3791324fb971fe74b7b3b6075b9a2cd2553ebe8852e9556c0e1e20b82b2233c3"
+   },
+   "line": {
+    "line": [
+     [
+      1321.07,
+      1094.18
+     ],
+     [
+      1404.67,
+      346.35
+     ]
+    ],
+    "centroid": [
+     1364.64,
+     704.44
+    ],
+    "axis_ratio": 1.599,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 25,
+    "gate_on": {
+     "tp": 23,
+     "fp": 0,
+     "fn": 2
+    },
+    "gate_off": {
+     "tp": 23,
+     "fp": 0,
+     "fn": 2
+    },
+    "aspect_free_gate": {
+     "tp": 23,
+     "fp": 0,
+     "fn": 2
+    }
+   },
+   "id_switches": {
+    "gate_on": 154,
+    "gate_off": 41,
+    "aspect_free_gate": 44
+   },
+   "public_ids": {
+    "gate_on": 157,
+    "gate_off": 60,
+    "aspect_free_gate": 65
+   },
+   "output_sha256": {
+    "gate_on": "142f80c04b41452e437804755c72b631e20682cbdf885f1c7c8c4ef449f2d4d3",
+    "gate_off": "bd14085afa8845fb917efcab00c344b0bc7f04bdd898843503aa66ff1d082957",
+    "aspect_free_gate": "432dcf4b451ebd7e451b40e14045909e151ba46fd94328f9178b26bb76ce2f8d"
+   }
+  },
+  "seq_05_morning": {
+   "detections": {
+    "sequence": "seq_05_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 11003,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "ea2407f1a6de45a5253859487f833a1856a14621f0d98a077978c34d810b2d79",
+    "detections_sha256": "a43f19928f5e93063c0c0093c991d41af15bdc75b2a6c9fc78f30a4c7c8f374d"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 41,
+    "gate_on": {
+     "tp": 32,
+     "fp": 0,
+     "fn": 9
+    },
+    "gate_off": {
+     "tp": 36,
+     "fp": 0,
+     "fn": 5
+    },
+    "aspect_free_gate": {
+     "tp": 37,
+     "fp": 0,
+     "fn": 4
+    }
+   },
+   "id_switches": {
+    "gate_on": 169,
+    "gate_off": 47,
+    "aspect_free_gate": 60
+   },
+   "public_ids": {
+    "gate_on": 168,
+    "gate_off": 70,
+    "aspect_free_gate": 90
+   },
+   "output_sha256": {
+    "gate_on": "7e0fa2739c76156dadf49bb15be8757b7b44377027515fdeb687424229a1ad3a",
+    "gate_off": "adbbe421342c1d28ef0a694cdbfd1108d77034fe0e5c6f1dbc1469d68baa568a",
+    "aspect_free_gate": "9beec5cc4b58bf7ae17a49c8fac1a6cd73dfddab231fc3d0dc972d097a50f305"
+   }
+  },
+  "seq_06_morning": {
+   "detections": {
+    "sequence": "seq_06_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 13867,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "768f0223ba59356096fc3cc442a44dbd44debdc4488303d8fcf09b99212b59c2",
+    "detections_sha256": "a3329745ab86f10bf63800d20f9793a0e46193697a3f7bd2c905874f27678d68"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 26,
+    "gate_on": {
+     "tp": 17,
+     "fp": 0,
+     "fn": 9
+    },
+    "gate_off": {
+     "tp": 25,
+     "fp": 0,
+     "fn": 1
+    },
+    "aspect_free_gate": {
+     "tp": 25,
+     "fp": 0,
+     "fn": 1
+    }
+   },
+   "id_switches": {
+    "gate_on": 137,
+    "gate_off": 53,
+    "aspect_free_gate": 65
+   },
+   "public_ids": {
+    "gate_on": 130,
+    "gate_off": 55,
+    "aspect_free_gate": 63
+   },
+   "output_sha256": {
+    "gate_on": "cdac23fabdc116b8c77cba9407d3c38d10b3ebeb38064776b25423e7efb1bcff",
+    "gate_off": "bc6893b0da34c254712ab320236712d707cf813d0a96ee5048ec5fbecac7bd23",
+    "aspect_free_gate": "92393c7be13dc1f587baf4e106aaa8fcc124227fdc394b047b70dca54efbdfb7"
+   }
+  },
+  "seq_07_morning": {
+   "detections": {
+    "sequence": "seq_07_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 11252,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "75b08e07d32454a297a11f33c35995985f71ecf778ff42a60106e880d6ff4de3",
+    "detections_sha256": "605cc446ed277d795a3ca67954369c9483275016b4dbf3a1f6e63d3f990d157b"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 23,
+    "gate_on": {
+     "tp": 14,
+     "fp": 0,
+     "fn": 9
+    },
+    "gate_off": {
+     "tp": 22,
+     "fp": 0,
+     "fn": 1
+    },
+    "aspect_free_gate": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 7
+    }
+   },
+   "id_switches": {
+    "gate_on": 70,
+    "gate_off": 13,
+    "aspect_free_gate": 23
+   },
+   "public_ids": {
+    "gate_on": 90,
+    "gate_off": 47,
+    "aspect_free_gate": 58
+   },
+   "output_sha256": {
+    "gate_on": "996be31c6b8bb681a2802f004296c4e1a89e0f758249bb32acaecbc1f61dcde2",
+    "gate_off": "e2a97556d917c59d7efb6f4345968b568901fc8b2f3ca2bfc6412d354ddca87e",
+    "aspect_free_gate": "244cfab32efd7dcb3658bb96ea0234eafac164de8c374d74cb41420f32af7d91"
+   }
+  },
+  "seq_08_morning": {
+   "detections": {
+    "sequence": "seq_08_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 13779,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "81234654ae5e70242757a157005885ff04ad2b997cef5e40407df6dab754455e",
+    "detections_sha256": "5dc981d26ea88589a39565d1e9293ab20adeb4085e74d3971128a89c5f42c608"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 25,
+    "gate_on": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 9
+    },
+    "gate_off": {
+     "tp": 24,
+     "fp": 0,
+     "fn": 1
+    },
+    "aspect_free_gate": {
+     "tp": 23,
+     "fp": 0,
+     "fn": 2
+    }
+   },
+   "id_switches": {
+    "gate_on": 126,
+    "gate_off": 21,
+    "aspect_free_gate": 40
+   },
+   "public_ids": {
+    "gate_on": 146,
+    "gate_off": 52,
+    "aspect_free_gate": 64
+   },
+   "output_sha256": {
+    "gate_on": "880c62b69be9b01e0c155e6f5a3beea6de67045c6a8316751c67b1918e003fc8",
+    "gate_off": "36e028bfdbfca216e709ec82de131807d01b962b10c6cc9df9a92ae520c59df5",
+    "aspect_free_gate": "714b8a0c3a9edcb106fb631af15bf6a0fab79c7eee7321b50f28814b30be5f7a"
+   }
+  },
+  "seq_09_morning": {
+   "detections": {
+    "sequence": "seq_09_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 9171,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "9d77e0fb8b0c706e91b4ecf400de4f1338f09f33f2e448ea0e9f6d422b36c7b7",
+    "detections_sha256": "dca0cc00e8a45dc7510dd4604fc4e8d31516f931010b4ff2681f71c452e497e9"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 10,
+    "gate_on": {
+     "tp": 9,
+     "fp": 0,
+     "fn": 1
+    },
+    "gate_off": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "id_switches": {
+    "gate_on": 30,
+    "gate_off": 15,
+    "aspect_free_gate": 19
+   },
+   "public_ids": {
+    "gate_on": 43,
+    "gate_off": 24,
+    "aspect_free_gate": 30
+   },
+   "output_sha256": {
+    "gate_on": "583943aa1f253bf5b648500e0f8f70fc79b15f673023e83edef30a167b85b8e3",
+    "gate_off": "98d9cd6c8effbecd185a49a881cbac056506c1bd680688cd06d10f47ee044c08",
+    "aspect_free_gate": "18427fa2ba94a310564f26ed22eaedc2fd076960d77c1911696d6f35f2542e8c"
+   }
+  },
+  "seq_10_morning": {
+   "detections": {
+    "sequence": "seq_10_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 11065,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "f5c339ddcbd735e0db711d97065d47ff8184985f5dd5bbef3ef5cf2efc500bba",
+    "detections_sha256": "67d6d0683c54384e50a591eed467a4930b252ca98f2797614a36aa194317aa8e"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 34,
+    "gate_on": {
+     "tp": 28,
+     "fp": 0,
+     "fn": 6
+    },
+    "gate_off": {
+     "tp": 34,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 32,
+     "fp": 0,
+     "fn": 2
+    }
+   },
+   "id_switches": {
+    "gate_on": 195,
+    "gate_off": 91,
+    "aspect_free_gate": 107
+   },
+   "public_ids": {
+    "gate_on": 153,
+    "gate_off": 76,
+    "aspect_free_gate": 91
+   },
+   "output_sha256": {
+    "gate_on": "be74e2ba5a5984a78a82cd178a6a113bdbdb837503702f5448b97fee5019aec5",
+    "gate_off": "7c33194ebc3bd1d0ba7b7e107d70ece8143d7a980fb4c158fe0214c4d770c368",
+    "aspect_free_gate": "a8f9f85e80dd257e77607fa1f13055d2459ddfd20318d2a0b381bb56add38284"
+   }
+  },
+  "seq_11_morning": {
+   "detections": {
+    "sequence": "seq_11_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 12777,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "fb39cd1ba74f14cd280f951558e92eb044f51216cb77fbe0843a33d560d0c751",
+    "detections_sha256": "eac02d41b8f520bc3ea2b9d635321fc80256b92dd3d3795ab808c0b472078c2d"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 34,
+    "gate_on": {
+     "tp": 23,
+     "fp": 0,
+     "fn": 11
+    },
+    "gate_off": {
+     "tp": 33,
+     "fp": 0,
+     "fn": 1
+    },
+    "aspect_free_gate": {
+     "tp": 30,
+     "fp": 0,
+     "fn": 4
+    }
+   },
+   "id_switches": {
+    "gate_on": 154,
+    "gate_off": 48,
+    "aspect_free_gate": 60
+   },
+   "public_ids": {
+    "gate_on": 158,
+    "gate_off": 65,
+    "aspect_free_gate": 78
+   },
+   "output_sha256": {
+    "gate_on": "c0dd0ef8fde8ce3d67401b6f17c95689ef9036e7cee46702db07003f2d98e1fe",
+    "gate_off": "c95667bc374a9b4828fe7a6a753e8a42eb977542c6272481a866238de835ced5",
+    "aspect_free_gate": "b1f8d48cb9740b502d659058c7c69598591fee16c860f76107cc0b638f15e16a"
+   }
+  },
+  "seq_12_morning": {
+   "detections": {
+    "sequence": "seq_12_morning",
+    "status": "complete",
+    "frames": 900,
+    "detections": 11902,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "7520e81c731bc156e5719e359fd4c8214c34ac352be64654cb1de8169c638d8d",
+    "detections_sha256": "63c977ff8e5109d282476f31b8e98ebb61fe50ea57dbfd3d569a884df4b71d48"
+   },
+   "line": {
+    "line": [
+     [
+      1320.09,
+      1062.4
+     ],
+     [
+      1325.36,
+      425.78
+     ]
+    ],
+    "centroid": [
+     1322.64,
+     754.97
+    ],
+    "axis_ratio": 1.974,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 29,
+    "gate_on": {
+     "tp": 26,
+     "fp": 0,
+     "fn": 3
+    },
+    "gate_off": {
+     "tp": 27,
+     "fp": 0,
+     "fn": 2
+    },
+    "aspect_free_gate": {
+     "tp": 26,
+     "fp": 0,
+     "fn": 3
+    }
+   },
+   "id_switches": {
+    "gate_on": 101,
+    "gate_off": 23,
+    "aspect_free_gate": 40
+   },
+   "public_ids": {
+    "gate_on": 108,
+    "gate_off": 53,
+    "aspect_free_gate": 71
+   },
+   "output_sha256": {
+    "gate_on": "da5d47760d2da40cbf48a24637115b8b88135ce58c2fcbc66e0f9d36c7d4d530",
+    "gate_off": "36a8ec1d032bdf1b23889aa881b6f171bb1fda1f7b250eeecb47ea45482746e6",
+    "aspect_free_gate": "e2167fb10441a7dd9fb888fae910eaef627131e37ec4a3ed818f9b238db93560"
+   }
+  },
+  "seq_14_evening": {
+   "detections": {
+    "sequence": "seq_14_evening",
+    "status": "complete",
+    "frames": 900,
+    "detections": 11399,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "b3e4c7bafa8a999784e6f684de1bc5ae51e4e9702537eb0e64d0c3a5663227c3",
+    "detections_sha256": "b224414d0bde55ea5860ff9675fa221a3b23f604a177d33865d5b4d2496c7485"
+   },
+   "line": {
+    "line": [
+     [
+      1103.62,
+      1139.03
+     ],
+     [
+      1177.88,
+      331.52
+     ]
+    ],
+    "centroid": [
+     1141.56,
+     726.48
+    ],
+    "axis_ratio": 2.016,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 10,
+    "gate_on": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    },
+    "gate_off": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "id_switches": {
+    "gate_on": 62,
+    "gate_off": 15,
+    "aspect_free_gate": 18
+   },
+   "public_ids": {
+    "gate_on": 78,
+    "gate_off": 31,
+    "aspect_free_gate": 35
+   },
+   "output_sha256": {
+    "gate_on": "e99f51e24aaa4d958006a5fa62304e752d88d042bb0f64ff44c18b44face853a",
+    "gate_off": "5adab463a60935ef4eaf6f484743c9eddb498f5ab77c18e3d3c6be7d79dd4b92",
+    "aspect_free_gate": "d3b0feaa9d234a52ba3c09903d50724407655d90f97eaefc03d479a817221ced"
+   }
+  },
+  "seq_15_evening": {
+   "detections": {
+    "sequence": "seq_15_evening",
+    "status": "complete",
+    "frames": 900,
+    "detections": 10974,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "ee59027a1799a7d0c31118ad7437d2ec3ec2a7adc348511d417f223f5c180fdc",
+    "detections_sha256": "1e312925a0e601b3b8d3c53855893222127919161f336adf0bb99902502064d1"
+   },
+   "line": {
+    "line": [
+     [
+      1103.62,
+      1139.03
+     ],
+     [
+      1177.88,
+      331.52
+     ]
+    ],
+    "centroid": [
+     1141.56,
+     726.48
+    ],
+    "axis_ratio": 2.016,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 5,
+    "gate_on": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    },
+    "gate_off": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "id_switches": {
+    "gate_on": 44,
+    "gate_off": 20,
+    "aspect_free_gate": 27
+   },
+   "public_ids": {
+    "gate_on": 50,
+    "gate_off": 34,
+    "aspect_free_gate": 38
+   },
+   "output_sha256": {
+    "gate_on": "8cf6068c5aaf323d16eebfa4b8d44546f0f7eb7e273a1cba87214232e7962c6b",
+    "gate_off": "3c302ede3a42333ba386f3c0cb3034cc1058dd2f1dcf3182594b6ed4c698a0df",
+    "aspect_free_gate": "9c706d108546c009a17b4b5f0bb79c6cec15bdd17149501c40091082acd9e394"
+   }
+  },
+  "seq_16_evening": {
+   "detections": {
+    "sequence": "seq_16_evening",
+    "status": "complete",
+    "frames": 900,
+    "detections": 10657,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "357c50bc672be4ecc5e262022fe87facc8becf3b37cb428e19288934f31fcfd9",
+    "detections_sha256": "a5a668d766ca3861f8c551b6f828067a5e52e83ac4be3f3070467565e494cd6e"
+   },
+   "line": {
+    "line": [
+     [
+      1103.62,
+      1139.03
+     ],
+     [
+      1177.88,
+      331.52
+     ]
+    ],
+    "centroid": [
+     1141.56,
+     726.48
+    ],
+    "axis_ratio": 2.016,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 5,
+    "gate_on": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 1
+    },
+    "gate_off": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "id_switches": {
+    "gate_on": 31,
+    "gate_off": 10,
+    "aspect_free_gate": 12
+   },
+   "public_ids": {
+    "gate_on": 46,
+    "gate_off": 27,
+    "aspect_free_gate": 30
+   },
+   "output_sha256": {
+    "gate_on": "a8b54ec773a224f039c8aa4a16a0e92cd7cd504ff752cec90892736295714328",
+    "gate_off": "f3ea0a058f670bb9fccb2ccccfee6a372285c174ae84d5b3264bbeb5e1bb04cd",
+    "aspect_free_gate": "7eff455c78620602215150ecae8130d0a5913a520d82b20ed5e072934b07190e"
+   }
+  },
+  "seq_18_evening": {
+   "detections": {
+    "sequence": "seq_18_evening",
+    "status": "complete",
+    "frames": 750,
+    "detections": 11595,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "f3fbfed653ba5e13997de136af4ef6ae5f220cefb6af9c0527ff0f297c434914",
+    "detections_sha256": "9f3f09b935719a6a1e662a6a4df4fd7fd2a3fc43bc0c2541a58bd3dd1518e7b3"
+   },
+   "line": {
+    "line": [
+     [
+      1246.34,
+      1063.09
+     ],
+     [
+      1278.82,
+      384.0
+     ]
+    ],
+    "centroid": [
+     1262.71,
+     720.66
+    ],
+    "axis_ratio": 1.992,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 59,
+    "gate_on": {
+     "tp": 54,
+     "fp": 0,
+     "fn": 5
+    },
+    "gate_off": {
+     "tp": 56,
+     "fp": 0,
+     "fn": 3
+    },
+    "aspect_free_gate": {
+     "tp": 55,
+     "fp": 0,
+     "fn": 4
+    }
+   },
+   "id_switches": {
+    "gate_on": 227,
+    "gate_off": 18,
+    "aspect_free_gate": 43
+   },
+   "public_ids": {
+    "gate_on": 227,
+    "gate_off": 78,
+    "aspect_free_gate": 105
+   },
+   "output_sha256": {
+    "gate_on": "7b1eb83f50cdb939ec1ff6f5d9dd69d174b5fe83779fbbdb062dd6aa3c3266b0",
+    "gate_off": "ac2a8e4bbe5b3585db5cf6c85bf299dc283b4c6e79d6aa80ed133219b28e09c8",
+    "aspect_free_gate": "0103f8a5a69599de50888f8703fda77f5ee2c88fbfb66006c5ed15bd62e55a9c"
+   }
+  },
+  "seq_19_evening": {
+   "detections": {
+    "sequence": "seq_19_evening",
+    "status": "complete",
+    "frames": 1000,
+    "detections": 13936,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "5dc921dc7d50f9b671d3ec31aa834620adca1839581f9007d108923593fad551",
+    "detections_sha256": "6d88cd48133b0e4eec0912b92b88c80330b9a62d550862ba5f892879f09fd43e"
+   },
+   "line": {
+    "line": [
+     [
+      1246.34,
+      1063.09
+     ],
+     [
+      1278.82,
+      384.0
+     ]
+    ],
+    "centroid": [
+     1262.71,
+     720.66
+    ],
+    "axis_ratio": 1.992,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 71,
+    "gate_on": {
+     "tp": 64,
+     "fp": 1,
+     "fn": 7
+    },
+    "gate_off": {
+     "tp": 71,
+     "fp": 0,
+     "fn": 0
+    },
+    "aspect_free_gate": {
+     "tp": 71,
+     "fp": 0,
+     "fn": 0
+    }
+   },
+   "id_switches": {
+    "gate_on": 247,
+    "gate_off": 23,
+    "aspect_free_gate": 42
+   },
+   "public_ids": {
+    "gate_on": 256,
+    "gate_off": 99,
+    "aspect_free_gate": 121
+   },
+   "output_sha256": {
+    "gate_on": "923fc18a0df333289a92d65cc767665a58c906e1b413a53aa06ed9c96005454e",
+    "gate_off": "6fba2598986cc401e8416f9974908c2ff17eb565c1c04b10cd815b1820c976ca",
+    "aspect_free_gate": "4baa881be2751159ea7c1b9da9c61e09a832a9efd605b02a9d3d5a22b1bfeab6"
+   }
+  },
+  "seq_21_evening": {
+   "detections": {
+    "sequence": "seq_21_evening",
+    "status": "complete",
+    "frames": 1000,
+    "detections": 14675,
+    "parts": 2,
+    "chunk": 500,
+    "model_sha256": "c892d7aaf1c4746d8a4d675bec669a4db4f434b4ee1efb654bc9b353379c7c55",
+    "input_size": 640,
+    "conf": 0.1,
+    "nms": 0.45,
+    "classes": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "preprocessing": "legacy, BGR",
+    "images_sha256": "36c97fc19618cfc645dd43ded772e4280df9aff5d7ac409f9359d5eaa3250cd3",
+    "detections_sha256": "f0c469d20ff8f29b7b33bb9784e730a38646f618fbc2d6e66858785f0d6530bf"
+   },
+   "line": {
+    "line": [
+     [
+      1246.34,
+      1063.09
+     ],
+     [
+      1278.82,
+      384.0
+     ]
+    ],
+    "centroid": [
+     1262.71,
+     720.66
+    ],
+    "axis_ratio": 1.992,
+    "rule": "perpendicular"
+   },
+   "crossings": {
+    "reference": 35,
+    "gate_on": {
+     "tp": 29,
+     "fp": 0,
+     "fn": 6
+    },
+    "gate_off": {
+     "tp": 34,
+     "fp": 0,
+     "fn": 1
+    },
+    "aspect_free_gate": {
+     "tp": 33,
+     "fp": 0,
+     "fn": 2
+    }
+   },
+   "id_switches": {
+    "gate_on": 263,
+    "gate_off": 65,
+    "aspect_free_gate": 95
+   },
+   "public_ids": {
+    "gate_on": 280,
+    "gate_off": 134,
+    "aspect_free_gate": 155
+   },
+   "output_sha256": {
+    "gate_on": "cc9ea665063cf1edca36a6a8734014a798b6a2897fdfbb4dbc4f42715791a4dc",
+    "gate_off": "92e12c4022d812fae04cd8a2f71e521189bd175eda1cdb6a81b476eb2c909181",
+    "aspect_free_gate": "9505af29a977980bace075a83d328614e33bece38ec079d0bd0acb23251e3b01"
+   }
+  }
+ },
+ "verdicts": {
+  "aspect_free_gate": "supported",
+  "gate_off": "supported"
+ },
+ "preferred": "gate_off",
+ "status": "extra evidence only, not the partner venue",
+ "reading": {
+  "svmot_result_repeats": true,
+  "scenes_worse_by_more_than_2": [],
+  "blocks_gate_off_as_default": false
+ },
+ "reported_only": {
+  "scene_error_changes": {
+   "aspect_free_gate": {
+    "scene_01": -3,
+    "scene_02": -34,
+    "scene_03": -1,
+    "scene_04": -13
+   },
+   "gate_off": {
+    "scene_01": -4,
+    "scene_02": -46,
+    "scene_03": -1,
+    "scene_04": -15
+   }
+  },
+  "sign_test": {
+   "aspect_free_gate": {
+    "better": 12,
+    "worse": 0,
+    "p": 0.000244
+   },
+   "gate_off": {
+    "better": 13,
+    "worse": 0,
+    "p": 0.000122
+   }
+  }
+ }
+}

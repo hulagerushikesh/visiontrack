@@ -40,6 +40,13 @@ and one did, by a single error (5 to 6). The verdict was **not supported**. It
 is left out of the total above because it used its own rule and supplied
 detections.
 
+**A repeat inside SVMOT** (*added 2026-12-16*): on 16 more sequences from four
+other SVMOT scenes, with 457 crossings, missed crossings fell from 82 to 19,
+false ones from 5 to 2 and ID switches from 2,220 to 570
+([result](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)). It is left out of the total above
+because it repeats a dataset already known to favour the preset, so it is not a
+fifth independent test.
+
 On pedestrians, MOT17 val-half moved from 47.78 to 47.97 HOTA with the gate
 off, and ID switches from 190 to 185, so the preset is not known to hurt
 people tracking either.
