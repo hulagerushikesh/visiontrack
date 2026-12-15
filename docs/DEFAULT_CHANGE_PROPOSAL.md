@@ -12,7 +12,7 @@ Change one default: `TrackerConfig.use_mahalanobis_gating` from `True` to
 `False`. Every other setting stays as it is.
 
 The candidate is **gate off**, not the aspect-free gate. Gate off was the
-preferred variant in both completed venues, and it is a switch that already
+preferred variant in every venue in the table below, and it is a switch that already
 exists, while the aspect-free gate would add new code to the core. If
 UA-DETRAC prefers the aspect-free gate instead, see the decision table below.
 
@@ -31,6 +31,15 @@ with each variant run twice and giving byte-identical output.
 | [SVMOT](SVMOT_GATE_TEST_PROTOCOL.md), 9 sequences, 99 crossings | Done 2026-11-22 | 23 → 4 | 2 → 2 | 583 → 244 | Supported, preferred |
 | [GRAM-RTM Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30), 1 two-way street camera, 272 crossings | Done 2026-11-30 | 169 → 112 | 8 → 13 | 2,694 → 2,212 | Supported, preferred |
 | [UA-DETRAC](UA_DETRAC_TEST_PROTOCOL.md), 40 sequences | **Waiting on the authors' terms** | — | — | — | — |
+
+**One frozen test did not support gate off** (*added here 2026-12-15; this
+section had left it out*). On [RoundaboutHD](REAL_TRAFFIC_EVIDENCE_GATE.md),
+2026-11-20, 3 cameras and 245 crossings, missed crossings went 69 → 22 and
+false ones 3 → 6, but one camera got worse by one error (5 → 6), which its rule
+did not allow. It ran before this proposal's plan, on supplied detections, and
+did not test the aspect-free gate. It is not one of the two venues the decision
+table counts, so that table is unchanged, but the owner should weigh it: the
+record is **three supported, one not**.
 
 *Urban1 added 2026-11-30.* It was planned as a turning-traffic test, but the
 camera has no turning crossings, so it adds a dense two-way street venue, not
@@ -136,7 +145,7 @@ check 1 and a separate C++ milestone.
 
 ## What this proposal does not cover
 
-- **Turning traffic at busy junctions.** All four venues are elevated views of
+- **Turning traffic at busy junctions.** All four venues in the table are elevated views of
   mostly straight roads. The gate was designed for crossing paths, so this is
   the most likely place for the change to hurt, and it is untested. Urban1
   (2026-11-30) did not close this gap: its camera has no turning crossings.

@@ -19,8 +19,9 @@ preset only sets it.
 
 The default gate is tuned for slow pedestrians. On fixed-camera vehicle video
 it stopped tracks from confirming on fast vehicles near the camera, so they
-were missed at the counting line. Three frozen tests on video that no earlier
-comparison had touched all supported switching it off:
+were missed at the counting line. Four frozen tests on video that no earlier
+comparison had touched have judged switching it off. **Three supported it and
+one did not.** The three that did:
 
 | Frozen test | Reference crossings | Missed: gate on → off | False: gate on → off | ID switches: on → off |
 |---|---|---|---|---|
@@ -29,6 +30,16 @@ comparison had touched all supported switching it off:
 | [GRAM-RTM Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30), two-way street (added 2026-11-30) | 272 | 169 → 112 | 8 → 13 | 2,694 → 2,212 |
 | **Together** | **873** | **222 → 140** | **12 → 16** | |
 
+**The one that did not** (*added to this page 2026-12-15; it was missing
+here, though the [release notes](RELEASE_NOTES_0.6.0.md) and the
+[test plan](TRAFFIC_GATE_TEST_PLAN.md) list it*): on
+[RoundaboutHD](REAL_TRAFFIC_EVIDENCE_GATE.md), three near-camera roundabout
+views with 245 crossings, missed crossings fell from 69 to 22 and false ones
+rose from 3 to 6. But its rule, fixed in advance, said no camera may get worse,
+and one did, by a single error (5 to 6). The verdict was **not supported**. It
+is left out of the total above because it used its own rule and supplied
+detections.
+
 On pedestrians, MOT17 val-half moved from 47.78 to 47.97 HOTA with the gate
 off, and ID switches from 190 to 185, so the preset is not known to hurt
 people tracking either.
@@ -36,10 +47,12 @@ people tracking either.
 ## What it does not show
 
 - **Not a default change.** The [traffic gate test plan](TRAFFIC_GATE_TEST_PLAN.md)
-  needs UA-DETRAC as the partner venue first. Its [protocol](UA_DETRAC_TEST_PROTOCOL.md)
-  and runner are frozen, waiting on the authors' terms. A
-  [draft proposal](DEFAULT_CHANGE_PROPOSAL.md) is ready for that point.
-- **Straight roads only.** All three venues are elevated views of mostly
+  needs a partner venue first. UA-DETRAC was the choice, but its authors have not
+  answered, so since 2026-12-15 that counts as a no and no
+  [backup venue](PARTNER_VENUE_BACKUP_RULE.md) qualifies yet
+  ([decision note](DECISION_2026_12_04.md)). The
+  [draft proposal](DEFAULT_CHANGE_PROPOSAL.md) waits for one.
+- **Straight roads only.** The three supporting venues are elevated views of mostly
   straight roads; Urban1 was meant as a junction but has no turning crossings. Turning traffic at busy junctions, which the gate was designed for, is
   untested.
 - **One detector per venue.** GRAM-RTM (including Urban1) and SVMOT used the pinned YOLOX-X.
