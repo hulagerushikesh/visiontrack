@@ -1,0 +1,142 @@
+# LoRFT gate test — draft protocol
+
+**Draft, 2026-12-16. Not frozen, and nothing may run under it.** No LoRFT
+video, label or map file was opened to write it. It uses only the dataset's
+public description and file listing, while a download link is awaited, so
+that a qualifying answer can be acted on quickly. It is frozen by a dated note
+here, after the [conditions](#before-it-can-be-frozen) are met and before any
+video is opened.
+
+LoRFT is a candidate under the
+[backup partner venue rule](PARTNER_VENUE_BACKUP_RULE.md). It **does not
+qualify today**. That rule is unchanged, and it wins wherever this page
+differs from it.
+
+## The question
+
+Does switching the motion gate off make the tracker count fast expressway
+traffic better than the default, at many separate camera sites?
+
+## What the dataset says about itself
+
+From the [LoRFT repository](https://github.com/YvfanZhu/LoRFT), read
+2026-12-16:
+
+- 22 expressway scenes, 60 clips, 366,109 frames, fixed cameras, 25 frames per
+  second, 1920×1080.
+- 6,600 trajectories and 2,694,888 boxes, described as manually verified.
+- The labels were made at 352×288 and scaled up, so each box edge is only known
+  to about 5 pixels across and 4 down.
+- Each scene has one map file with road centrelines and boundaries.
+- **Videos, labels and map files are all under the controlled-access terms**,
+  not the code's MIT licence. So the label files also stay closed until the
+  terms are agreed, although they can be seen publicly.
+
+## The main doubt
+
+The release describes selected pairs of "observed" and "reference" track
+segments, and averages only about 7 boxes per frame. Both suggest that some
+vehicles have no label. Each unlabelled vehicle that crosses the line would be
+scored as a false crossing. That could make the better tracker look worse, so
+two checks below can stop the test, whatever the authors answer.
+
+## Before it can be frozen
+
+All of these, in writing:
+
+1. The authors say that **every vehicle** in the labelled clips is labelled.
+2. The terms allow local, non-commercial research use and publishing aggregate
+   counts. If an agreement must be signed, the owner reads it and decides.
+3. The download size is known, and the owner has approved the file, source and
+   size.
+4. The map format has been read, and the line rule below written as tested code.
+
+If the answer to item 1 or 2 is no, LoRFT is ruled out and this draft is closed.
+
+## Which frames: a fixed sample
+
+All 366,109 frames would need about 130 hours of detector time, against the
+10-hour limit in the backup rule. So the sample is set by rule, from file names
+alone:
+
+- **One clip per scene: the clip whose name ends in `_1`.** Every one of the 22
+  scenes has one.
+- From it, the **middle 1,250 consecutive frames** (50 seconds). A shorter clip
+  is used whole.
+
+That is at most **27,500 frames**, about **9.9 hours** at 1.3 seconds each.
+Every site counts once, so each gives one unit of the sign test. No clip is
+swapped or added after any label is read.
+
+## Order of work
+
+1. **Labels and maps only**, for the 22 sampled clips. Set the lines from the
+   maps, then count the reference crossings.
+2. **Size check.** The backup rule needs at least **200 reference crossings**,
+   10 clips and 3 sites. Below that, LoRFT does not qualify, the count is
+   published, and no video is downloaded.
+3. **Gap check.** The observed and reference segments of one vehicle may have a
+   gap between them. A crossing is *unclear* if the vehicle has no label for
+   more than 0.2 seconds around the moment it passes the line. If more than
+   **5%** of reference crossings are unclear, the test stops.
+4. **Video**, with a per-file SHA-256 receipt.
+5. **Label check by eye, before any detector run.** In each sampled clip, at
+   the first, middle and last sampled frame, count the vehicles within one
+   vehicle length of the line and how many of them have no label. If more than
+   **5%** of them have none, the test stops and LoRFT is ruled out.
+6. **Detector**, in sessions of at most 40 minutes with 5-minute rests, then
+   one **run** of the comparison.
+
+Steps 1, 4 and 6 each need the owner's approval.
+
+## Counting line
+
+One line per scene, from its map file alone and never from where labelled
+vehicles go: across the road, at right angles to the centreline, at half the
+road's length in the image, reaching from boundary to boundary. Where a map has
+several roads, as at a merge, the longest centreline sets the place and the
+line spans every road there. The exact construction is fixed when the map
+format is read, before any label is.
+
+## What is unchanged
+
+The pinned YOLOX-X file and settings, the cancel-reversals counter, the three
+variants (gate on, gate off, aspect-free gate) and two byte-identical runs of
+each, as in the [SVMOT test](SVMOT_GATE_TEST_PROTOCOL.md). Time windows are set
+in seconds, as in the [junction template](JUNCTION_TEST_TEMPLATE.md). At 25
+frames per second they are:
+
+| Setting | Value here |
+|---|---|
+| Cancel-reversals window | 1.0 second, 25 frames |
+| Matching, time | 0.2 seconds, 5 frames |
+| Matching, distance | 3.9% of the frame width, 75 pixels |
+| ID switches | TrackEval's CLEAR metric at IoU 0.5 |
+
+Coarse labels can lower the box overlap for small, distant vehicles. That
+affects ID switches in all three variants alike, and is reported as a limit.
+
+## Decision rule
+
+The [UA-DETRAC rule](UA_DETRAC_TEST_PROTOCOL.md#decision-rule), unchanged, with
+each clip as one unit. A candidate is **supported** against gate on only if all
+four hold:
+
+1. pooled missed crossings fall;
+2. pooled false crossings rise by no more than 2, or 10% of the gain in correct
+   crossings, whichever is larger;
+3. a one-sided sign test at 5%, across clips whose total errors differ, favours
+   it;
+4. pooled ID switches rise by no more than 10%.
+
+Otherwise it is **not supported**. The preference rule between the two
+candidates is the same too.
+
+## What a result would allow
+
+If LoRFT qualifies, its result fills the partner-venue row of the
+[default-change proposal](DEFAULT_CHANGE_PROPOSAL.md), and that page's decision
+table applies. The owner still decides. It would say nothing about turning
+traffic: these are expressways, with merges at most.
+
+Only code, counts and hashes would be published.
