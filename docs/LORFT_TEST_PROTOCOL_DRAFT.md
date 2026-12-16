@@ -60,14 +60,14 @@ Received by email. No rule on this page changes, and it is still not frozen.
 | Condition | Status |
 |---|---|
 | 1. Every vehicle labelled | **Answered yes:** "all vehicles that can be visually identified in each frame" are annotated, not only selected trajectories. The label check by eye below still applies, because small, distant vehicles may have been left out |
-| 2. Terms | **Partly open.** The one-page agreement allows scientific or academic research only, and forbids commercial or promotional use and redistribution. It does not mention publishing aggregate counts, so that is being asked. Not signed |
+| 2. Terms | **Partly open.** The one-page agreement allows scientific or academic research only, and forbids commercial or promotional use and redistribution. It does not mention publishing aggregate counts. *Later on 2026-12-16* the owner signed it and wrote that the signature rests on being allowed to publish code, aggregate results and checksums, and that nothing is downloaded until the authors confirm this. No answer yet |
 | 3. Download size and approval | **Open.** Size not stated |
-| 4. Map format and line rule | **Open.** The map files stay closed until the terms are agreed |
+| 4. Map format and line rule | **Code ready, not yet tried on a real map.** See [the label-stage code](#the-label-stage-code-2026-12-16). The map files stay closed until the terms are confirmed |
 
 An independent researcher may apply. The video link is sent only after the
 request form and the signed agreement. The agreement also says that access can
 end at any time without notice and that disputes fall under the jurisdiction of
-the People's Republic of China. Signing is the owner's decision.
+the People's Republic of China. Signing was the owner's decision.
 
 ## Which frames: a fixed sample
 
@@ -113,6 +113,33 @@ road's length in the image, reaching from boundary to boundary. Where a map has
 several roads, as at a merge, the longest centreline sets the place and the
 line spans every road there. The exact construction is fixed when the map
 format is read, before any label is.
+
+## The label-stage code, 2026-12-16
+
+Steps 1 to 3 above are written as
+[`experiments/lorft_gate.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/lorft_gate.py)
+and tested on made-up maps and labels only. The map layout was taken from the
+MIT-licensed code in the LoRFT repository, not from a map file. Writing it
+settled these details, before any LoRFT file was opened:
+
+- **Road length** counts only the part of a centreline inside the image.
+- **Road direction** at the line is the straight line between the points 5% of
+  the road's length before and after its middle, so one uneven map point cannot
+  tilt it.
+- **Line ends** are the outermost places where a boundary meets the line. If
+  one side has no boundary, the code stops and the case is settled by a dated
+  note, not by guessing.
+- **Short label gaps are filled.** The counter compares neighbouring frames, so
+  a vehicle with even one unlabelled frame at the line would silently vanish
+  from the reference, and a correct count would be scored as false. Gaps of up
+  to 0.2 seconds (5 frames) are filled in a straight line. Only longer ones are
+  *unclear*. Unclear crossings are left out of the reference, and never count
+  towards the 200.
+- **Order is enforced:** lines before labels, lines fixed once counted, and no
+  counting once a video folder exists.
+
+If a real map file turns out different, the code is adjusted and the change
+noted here before the freeze.
 
 ## What is unchanged
 

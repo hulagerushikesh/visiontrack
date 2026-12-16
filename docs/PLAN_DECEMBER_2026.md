@@ -73,7 +73,9 @@ below can no longer start from the label files before the terms are agreed.
 identified is labelled in each frame, and an independent researcher may apply.
 The video link comes only after the request form and a signed agreement. Still
 open: whether the agreement allows publishing aggregate counts, and the
-download size. Nothing is signed or downloaded. The
+download size. *Later that day* the owner signed the agreement, submitted the
+form and asked both questions by email. Nothing is downloaded. The code for the
+label-only checks is ready. The
 [draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md#the-authors-answers-2026-12-16)
 has the details.
 
