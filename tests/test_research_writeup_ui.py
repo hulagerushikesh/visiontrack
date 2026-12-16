@@ -67,6 +67,19 @@ def test_writeup_reports_the_svmot_traffic_result_with_its_limits() -> None:
         assert phrase in page
 
 
+def test_site_extra_svmot_numbers_match_the_committed_result() -> None:
+    import json
+
+    result = json.loads((ROOT / "experiments/svmot_extra_scenes_v1_result.json").read_text())
+    crossings = [s["crossings"] for s in result["sequences"].values()]
+    on, off = (sum(c[v]["fn"] for c in crossings) for v in ("gate_on", "gate_off"))
+    total = sum(c["reference"] for c in crossings)
+    for page in ("research-writeup/ResearchWriteup.tsx", "benchmark-hub/BenchmarkHub.tsx"):
+        text = (ROOT / "src/features" / page).read_text()
+        assert f"{on} → {off} of {total}" in text
+        assert "extra evidence" in text
+
+
 def test_writeup_closing_names_the_traffic_follow_up_and_its_limits() -> None:
     page = (ROOT / "src/features/research-writeup/ResearchWriteup.tsx").read_text()
     closing = page.split('<section aria-labelledby="takeaway">', 1)[1].split("</section>", 1)[0]

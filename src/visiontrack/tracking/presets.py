@@ -41,9 +41,10 @@ a kind of video. They never change the library default and are not part of
 ``traffic``  ByteTrack with the Mahalanobis motion gate switched off, for
 fixed-camera vehicle counting. The default gate is tuned for slow pedestrians
 and stopped tracks from confirming on fast near-camera vehicles. Gate off was
-supported in two frozen tests on unused video (GRAM-RTM and SVMOT): pooled
-missed crossings fell from 53 to 28 of 601, false crossings from 4 to 3, and
-SVMOT ID switches from 583 to 244. It is untested on turning traffic at busy
+supported in three of four frozen tests on unused video (GRAM-RTM, SVMOT and
+Urban1): pooled missed crossings fell from 222 to 140 of 873, while false
+crossings rose from 12 to 16. The fourth, RoundaboutHD, did not support it: one
+camera got worse by one error. It is untested on turning traffic at busy
 junctions and is not a default change. See ``docs/TRAFFIC_PRESET.md``.
 
 Usage::
