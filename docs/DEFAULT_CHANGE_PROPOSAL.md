@@ -52,8 +52,10 @@ dataset, in four other scenes with 457 crossings: missed 82 → 19, false
 5 → 2, ID switches 2,220 → 570, verdict supported and preferred
 ([result](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)). It is extra evidence only and not a
 new venue: SVMOT was chosen again knowing its first result, so the record above
-still counts three supported and one not. Its labels' origin is unconfirmed,
-and it is withdrawn if the author says people did not check them.
+still counts three supported and one not. The author confirmed on 2026-12-16
+that a detector and tracker made the first labels and people then checked and
+corrected every frame, so it stands
+([answer and its limit](SVMOT_EXTRA_SCENES_PROTOCOL.md#authors-answer-on-the-labels-2026-12-16)).
 
 **Pedestrians (guard).** MOT17 val-half, development run: HOTA 47.78 → 47.97,
 ID switches 190 → 185 ([record](ASPECT_GATE_DEVELOPMENT.md)). The guard allows

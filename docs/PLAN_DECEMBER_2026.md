@@ -69,6 +69,18 @@ is ready, written without opening any LoRFT file. The repository puts the
 label and map files under the same controlled-access terms as the videos, so B1
 below can no longer start from the label files before the terms are agreed.
 
+**LoRFT's second reply, 2026-12-16:** every vehicle that can be visually
+identified is labelled in each frame, and an independent researcher may apply.
+The video link comes only after the request form and a signed agreement. Still
+open: whether the agreement allows publishing aggregate counts, and the
+download size. Nothing is signed or downloaded. The
+[draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md#the-authors-answers-2026-12-16)
+has the details.
+
+**SVMOT's author replied, 2026-12-16:** people checked every frame of the
+labels, so the extra-scenes result below
+[stands](SVMOT_EXTRA_SCENES_PROTOCOL.md#authors-answer-on-the-labels-2026-12-16).
+
 **Added 2026-12-15:** an [SVMOT extra-scenes
 check](SVMOT_EXTRA_SCENES_PROTOCOL.md), frozen before any of its files are
 opened. Extra evidence only. If LoRFT qualifies, LoRFT goes first.

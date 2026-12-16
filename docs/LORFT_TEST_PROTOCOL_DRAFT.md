@@ -53,6 +53,22 @@ All of these, in writing:
 
 If the answer to item 1 or 2 is no, LoRFT is ruled out and this draft is closed.
 
+### The authors' answers, 2026-12-16
+
+Received by email. No rule on this page changes, and it is still not frozen.
+
+| Condition | Status |
+|---|---|
+| 1. Every vehicle labelled | **Answered yes:** "all vehicles that can be visually identified in each frame" are annotated, not only selected trajectories. The label check by eye below still applies, because small, distant vehicles may have been left out |
+| 2. Terms | **Partly open.** The one-page agreement allows scientific or academic research only, and forbids commercial or promotional use and redistribution. It does not mention publishing aggregate counts, so that is being asked. Not signed |
+| 3. Download size and approval | **Open.** Size not stated |
+| 4. Map format and line rule | **Open.** The map files stay closed until the terms are agreed |
+
+An independent researcher may apply. The video link is sent only after the
+request form and the signed agreement. The agreement also says that access can
+end at any time without notice and that disputes fall under the jurisdiction of
+the People's Republic of China. Signing is the owner's decision.
+
 ## Which frames: a fixed sample
 
 All 366,109 frames would need about 130 hours of detector time, against the
