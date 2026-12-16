@@ -64,7 +64,10 @@ partner venue yet.
 **LoRFT replied on 2026-12-15:** a download link will follow within one or two
 days. The reply does not say whether every vehicle is labelled or confirm the
 terms, so nothing is downloaded until both are answered in writing and a
-protocol is frozen.
+protocol is frozen. *2026-12-16:* a [draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md)
+is ready, written without opening any LoRFT file. The repository puts the
+label and map files under the same controlled-access terms as the videos, so B1
+below can no longer start from the label files before the terms are agreed.
 
 **Added 2026-12-15:** an [SVMOT extra-scenes
 check](SVMOT_EXTRA_SCENES_PROTOCOL.md), frozen before any of its files are
