@@ -94,6 +94,14 @@ when it does.
 item-by-item reading is in the [decision note](DECISION_2026_12_04.md). The
 rule itself is unchanged.
 
+*Checked 2026-12-16:* **LoRFT has answered; it does not qualify yet.** Its
+authors say every visually identifiable vehicle is labelled and an independent
+researcher may apply, which answers both weak points in the table. Items 1
+(publishing counts) and 4 (reference crossings) are still open, and item 6
+depends on the fixed sample in its
+[draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md#the-authors-answers-2026-12-16).
+The rule itself is unchanged.
+
 ## If none qualifies by 2026-12-31
 
 The default stays as it is and the proposal is paused, not rejected. The

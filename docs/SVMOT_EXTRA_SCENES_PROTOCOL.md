@@ -215,3 +215,24 @@ venue.
 still missing, the default keeps the gate on, and turning traffic is still
 untested. If the author answers that people did not check the labels, this
 result is withdrawn as evidence.
+
+## Author's answer on the labels, 2026-12-16
+
+The author replied by email after the result above was published:
+
+- The boxes were first made by a fine-tuned detector (CO-DETR) and the track
+  IDs by a tracker (BoT-SORT).
+- People then reviewed **every frame** for box accuracy, missing labels and
+  consistent IDs, added what was missing and corrected the errors they found.
+- Every visible vehicle inside the road mask is labelled in every frame,
+  including stopped and parked ones.
+
+So the withdrawal condition is **not met, and the result stands** as extra
+evidence. No number or verdict changes. The answer describes the whole
+dataset, so it also covers the [first SVMOT test](SVMOT_GATE_TEST_PROTOCOL.md).
+
+**A limit that stays.** The labels started from a tracker, and a reviewer can
+accept a small error that looks plausible. Any such leftover could favour one
+variant over another, and its size and direction are unknown. This rests on the
+author's statement; the annotation guidelines and the dataset paper are not
+public yet.
