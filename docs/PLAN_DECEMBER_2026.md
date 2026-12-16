@@ -69,6 +69,9 @@ protocol is frozen.
 **Added 2026-12-15:** an [SVMOT extra-scenes
 check](SVMOT_EXTRA_SCENES_PROTOCOL.md), frozen before any of its files are
 opened. Extra evidence only. If LoRFT qualifies, LoRFT goes first.
+**Done 2026-12-16:** gate off was supported again, missed crossings 82 → 19
+of 457 ([result](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)). The default and the partner-venue rule
+are unchanged.
 
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its

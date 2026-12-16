@@ -143,3 +143,75 @@ Counts, lines and label hashes are in
 [`experiments/svmot_extra_scenes_crossing_count_v1.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_extra_scenes_crossing_count_v1.json).
 This count says the test is large enough to run. It says nothing about the
 gate.
+
+## Images and detector, recorded 2026-12-16. No rule changes.
+
+With the owner's approval, the images of the 16 sequences were range-read from
+the publisher archive on 2026-12-15: **14,450 images, 10.3 GB, every ZIP CRC
+passed**. All were checked again against the receipt before the detector
+started. It ran in nine sessions of about 30 minutes with 5-minute rests, from
+22:49 to 03:57, and found **203,281 detections**. Every sequence is complete.
+
+The SVMOT author had not answered the question about the labels when the
+comparison ran.
+
+## Result, 2026-12-16
+
+Run once, with the owner's approval, under the rules above. Each variant ran
+twice on each sequence, and both runs gave byte-identical output. Full numbers
+are in [`experiments/svmot_extra_scenes_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_extra_scenes_v1_result.json).
+
+Correct / false / missed crossings, and ID switches:
+
+| Sequence (reference) | Gate on | Gate off | Aspect-free gate |
+|---|---|---|---|
+| seq_02_evening (25) | 21 / 4 / 4, 210 | 23 / 2 / 2, 67 | 23 / 3 / 2, 86 |
+| seq_03_evening (25) | 23 / 0 / 2, 154 | 23 / 0 / 2, 41 | 23 / 0 / 2, 44 |
+| seq_05_morning (41) | 32 / 0 / 9, 169 | 36 / 0 / 5, 47 | 37 / 0 / 4, 60 |
+| seq_06_morning (26) | 17 / 0 / 9, 137 | 25 / 0 / 1, 53 | 25 / 0 / 1, 65 |
+| seq_07_morning (23) | 14 / 0 / 9, 70 | 22 / 0 / 1, 13 | 16 / 0 / 7, 23 |
+| seq_08_morning (25) | 16 / 0 / 9, 126 | 24 / 0 / 1, 21 | 23 / 0 / 2, 40 |
+| seq_09_morning (10) | 9 / 0 / 1, 30 | 10 / 0 / 0, 15 | 10 / 0 / 0, 19 |
+| seq_10_morning (34) | 28 / 0 / 6, 195 | 34 / 0 / 0, 91 | 32 / 0 / 2, 107 |
+| seq_11_morning (34) | 23 / 0 / 11, 154 | 33 / 0 / 1, 48 | 30 / 0 / 4, 60 |
+| seq_12_morning (29) | 26 / 0 / 3, 101 | 27 / 0 / 2, 23 | 26 / 0 / 3, 40 |
+| seq_14_evening (10) | 10 / 0 / 0, 62 | 10 / 0 / 0, 15 | 10 / 0 / 0, 18 |
+| seq_15_evening (5) | 5 / 0 / 0, 44 | 5 / 0 / 0, 20 | 5 / 0 / 0, 27 |
+| seq_16_evening (5) | 4 / 0 / 1, 31 | 5 / 0 / 0, 10 | 5 / 0 / 0, 12 |
+| seq_18_evening (59) | 54 / 0 / 5, 227 | 56 / 0 / 3, 18 | 55 / 0 / 4, 43 |
+| seq_19_evening (71) | 64 / 1 / 7, 247 | 71 / 0 / 0, 23 | 71 / 0 / 0, 42 |
+| seq_21_evening (35) | 29 / 0 / 6, 263 | 34 / 0 / 1, 65 | 33 / 0 / 2, 95 |
+| **Pooled (457)** | **375 / 5 / 82, 2,220** | **438 / 2 / 19, 570** | **424 / 3 / 33, 781** |
+
+Change in total errors (false plus missed) against gate on:
+
+| Scene (reference) | Gate off | Aspect-free gate |
+|---|---|---|
+| 1 (50) | −4 | −3 |
+| 2 (222) | −46 | −34 |
+| 3 (20) | −1 | −1 |
+| 4 (165) | −15 | −13 |
+
+- **Gate off versus gate on: supported, so the SVMOT result repeats.** Missed
+  crossings fell from 82 to 19, false crossings from 5 to 2, and ID switches
+  from 2,220 to 570. No sequence got worse.
+- **No uneven scene:** none has more errors with the gate off.
+- **Aspect-free gate versus gate on: supported.** Missed crossings fell from
+  82 to 33, false crossings from 5 to 3, and ID switches from 2,220 to 781.
+- **Preference:** gate off, with 21 pooled total errors against 36.
+- **Sign test, deciding nothing:** gate off had fewer errors in 13 sequences
+  and more in none (p = 0.0001), and the aspect-free gate 12 and none
+  (p = 0.0002). Sequences from one scene are not independent, so these look
+  stronger than they are.
+
+**How to read it.** The first SVMOT result was not a property of its two
+scenes. Most of the gain comes from one camera: scene 2 supplies 46 of the 66
+errors removed. Scene 3 changed by a single error, so it says almost nothing
+on its own. These scenes come from the same publisher, with the same kind of
+view, labels and detector, so this is a repeat within one dataset, not a new
+venue.
+
+**What it does not change.** It is extra evidence only. The partner venue is
+still missing, the default keeps the gate on, and turning traffic is still
+untested. If the author answers that people did not check the labels, this
+result is withdrawn as evidence.
