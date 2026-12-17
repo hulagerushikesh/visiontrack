@@ -141,6 +141,28 @@ settled these details, before any LoRFT file was opened:
 If a real map file turns out different, the code is adjusted and the change
 noted here before the freeze.
 
+### The lines on the real maps, 2026-12-17
+
+The authors confirmed in writing that code, aggregate results and checksums may
+be published if the paper is cited and no dataset material is shared. The owner
+then approved downloading the 22 map files (9.5 MB) and the 22 sampled label
+files (26.5 MB) from the LoRFT repository, commit `fd281552ae6f`. **This section
+was committed after the maps were read and before any label file was
+downloaded.**
+
+- The map layout matched the code. Every scene got a line and none needed a
+  decision by hand.
+- **One rule changed: a ramp no longer sets the line's place.** In 3 of the 22
+  scenes (G0512-K82, G5013-K141, S8-K75) the longest centreline was a ramp. In
+  two of them the line covered only that ramp, and in the third it ran almost
+  along the main road instead of across it. The longest of the two *main-road*
+  centrelines is now used. Ramp boundaries still count, so the line still spans
+  a ramp beside the road. The other 19 lines did not move.
+- **Most lines cover one direction of travel.** The two carriageways spread
+  apart in the picture, so a line at right angles to one usually ends where the
+  other begins. This follows from the rule and is kept.
+- SHA-256 of the lines file: `17a45d82825290a09c4c6c2660627a8a677c517bd12960d6f8cd1447240e118f`.
+
 ## What is unchanged
 
 The pinned YOLOX-X file and settings, the cancel-reversals counter, the three

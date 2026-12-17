@@ -56,6 +56,18 @@ def test_a_boundary_that_leaves_the_image_makes_no_false_edge():
     assert sorted(info["line"]) == [[800.0, 540.0], [1000.0, 540.0]]
 
 
+def test_a_longer_ramp_never_sets_the_place(tmp_path):
+    path = tmp_path / "map.json"
+    path.write_text(json.dumps({
+        "image_size": [1920, 1080],
+        "centerlines": {"upstream": {"points": [[900, 200], [900, 1000]]},
+                        "ramp_upstream": {"points": [[1200, 0], [1200, 1080]]}},
+        "boundaries": {str(x): {"points": [[x, 0], [x, 1080]]} for x in (800, 1000, 1100, 1300)}}))
+    info = g.line_from_map(g.load_map(path))
+    assert info["middle"] == [900.0, 600.0]
+    assert sorted(info["line"]) == [[800.0, 600.0], [1300.0, 600.0]]  # the ramp is still spanned
+
+
 def test_missing_boundary_stops_instead_of_guessing():
     with pytest.raises(ValueError, match="dated decision"):
         g.line_from_map(_straight(x_edges=(1000,)))
@@ -106,8 +118,9 @@ def _make_dataset(root, fps=25, vehicles=10):
         road = _straight()
         (root / "map_files" / f"{scene}.json").write_text(json.dumps({
             "image_size": [1920, 1080], "zone_meta": {},
-            **{kind: {f"{kind}-{i}": {"points": p.tolist()} for i, p in enumerate(lines)}
-               for kind, lines in road.items()}}))
+            "centerlines": {"upstream": {"points": road["centerlines"][0].tolist()}},
+            "boundaries": {str(i): {"points": p.tolist()}
+                           for i, p in enumerate(road["boundaries"])}}))
         clip = g.clip_dir(root, scene)
         (clip / "gt").mkdir(parents=True)
         (clip / "seqinfo.ini").write_text(

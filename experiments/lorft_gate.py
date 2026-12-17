@@ -42,6 +42,7 @@ WINDOW = 25  # cancel-reversals window: one second
 MAX_MISSING = 5  # 0.2 s: more unlabelled frames than this at the line is "unclear"
 TANGENT_SPAN = 0.05  # road direction: chord over this share of the length, either side
 MAX_STEP = 1.5  # pixels: a longer step means the polyline left the image and came back
+MAIN_ROADS = ("upstream", "downstream")  # the two carriageways; every other name is a ramp
 MIN_CROSSINGS = 200
 MAX_UNCLEAR = 0.05
 LINES_FILE = "lines.json"
@@ -53,14 +54,20 @@ def clip_dir(root: Path, scene: str) -> Path:
 
 
 def load_map(path: Path) -> dict:
-    """{"centerlines": [Nx2, ...], "boundaries": [Nx2, ...]} in 1920x1080 pixels."""
+    """{"centerlines": [Nx2, ...], "boundaries": [Nx2, ...]} in 1920x1080 pixels.
+
+    Ramp centrelines are left out, so a ramp never sets the line's place. Ramp boundaries
+    stay, so the line still spans a ramp that runs beside the main road.
+    """
     raw = json.loads(path.read_text())
     if "image_size" in raw and tuple(raw["image_size"]) != SIZE:
         raise ValueError(f"{path.name}: map is not in {SIZE[0]}x{SIZE[1]} coordinates")
     out = {}
     for kind in ("centerlines", "boundaries"):
         lines = []
-        for entry in raw[kind].values():
+        for name, entry in raw[kind].items():
+            if kind == "centerlines" and name not in MAIN_ROADS:
+                continue
             points = np.asarray(entry["points"], dtype=np.float64)
             if len(points) < 2:
                 continue
