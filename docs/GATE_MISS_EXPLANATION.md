@@ -140,3 +140,7 @@ So on SVMOT, poor detector boxes are not needed to explain most of the loss:
 the gate loses vehicles on clean boxes too. That fits the finding above that
 the gate allows less change of box shape than these vehicles show, but the
 check did not measure why each box was refused, so it does not prove it.
+
+Every box was given a score of 1.0, so the tracker's low-score stage was never
+used. The effect of the original scores
+[has not been tested](SVMOT_LABEL_BOXES_PROTOCOL.md#limit-added-after-the-run-2026-12-17-every-box-had-the-same-score).
