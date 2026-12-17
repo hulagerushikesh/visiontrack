@@ -96,6 +96,11 @@ opened. Extra evidence only. If LoRFT qualifies, LoRFT goes first.
 of 457 ([result](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)). The default and the partner-venue rule
 are unchanged.
 
+**Added 2026-12-17:** an [SVMOT label-boxes check](SVMOT_LABEL_BOXES_PROTOCOL.md),
+suggested by the dataset's author. It reruns the same comparison on the labelled
+boxes, to see whether the gate still loses vehicles without detector errors. It
+explains existing results and is not a new test. Not run yet.
+
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its
 images are opened**, as Urban1 did.
