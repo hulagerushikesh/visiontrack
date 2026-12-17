@@ -99,7 +99,9 @@ are unchanged.
 **Added 2026-12-17:** an [SVMOT label-boxes check](SVMOT_LABEL_BOXES_PROTOCOL.md),
 suggested by the dataset's author. It reruns the same comparison on the labelled
 boxes, to see whether the gate still loses vehicles without detector errors. It
-explains existing results and is not a new test. Not run yet.
+explains existing results and is not a new test. **Done 2026-12-17:** the loss
+stays. With perfect boxes the gate-on tracker still missed 76 of 556 crossings
+and gate off 5 ([result](SVMOT_LABEL_BOXES_PROTOCOL.md#result-2026-12-17)).
 
 No download happens without the owner's approval, with the file, source and
 size stated. Every source that is cleared gets a **frozen protocol before its
