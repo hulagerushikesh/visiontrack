@@ -137,3 +137,49 @@ before anything is tracked. It has not read a real label file.
 
 No detector, image or paid service is needed. The run is tracking only and is
 expected to take minutes on the laptop, one job at a time.
+
+## Result, 2026-12-17
+
+Run once, with the owner's approval, under the rules above. All three checks
+passed on all 25 sequences, and both runs of each variant gave byte-identical
+output. It took 2 minutes 13 seconds and about 380 MB of memory. Full numbers
+are in [`experiments/svmot_label_boxes_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_label_boxes_v1_result.json).
+
+Pooled over 556 reference crossings, with our detector's boxes first and the
+label boxes second:
+
+| | Gate on | Gate off | Aspect-free gate |
+|---|---|---|---|
+| Missed crossings | 105 → 76 | 23 → 5 | 37 → 12 |
+| False crossings | 7 → 4 | 4 → 1 | 7 → 1 |
+| ID switches | 2,803 → 3,575 | 814 → 301 | 1,073 → 464 |
+
+**Reading: the loss stays.** The gap is **71** missed crossings, against 82
+with our detector and a cut-off of 41. For the aspect-free gate it is **64**,
+against 68 and a cut-off of 34, so the reading is the same.
+
+Missed crossings per scene with the label boxes:
+
+| Scene (reference) | Gate on | Gate off | Aspect-free gate |
+|---|---|---|---|
+| 1 (50) | 5 | 1 | 1 |
+| 2 (222) | 36 | 0 | 6 |
+| 3 (20) | 2 | 0 | 0 |
+| 4 (165) | 12 | 2 | 3 |
+| 5 (32) | 5 | 2 | 2 |
+| 6 (67) | 16 | 0 | 0 |
+
+- **Detector errors are not needed to explain most of the loss.** Given every
+  labelled box, the gate-on tracker still missed 76 crossings. Gate off missed
+  5 from the same boxes.
+- **No scene reverses.** Gate off missed fewer crossings in all six. Scene 2
+  supplies 36 of the 71.
+- **ID switches with the gate on rose** with the label boxes, from 2,803 to
+  3,575, while the other two variants fell. The tracker was given
+  different boxes in the two runs, and why the count rose was not measured.
+- **Decision rule, deciding nothing:** it would call both candidates
+  "supported". The one-way caution does not apply.
+
+**What it does not show.** It does not say why the gate refused these boxes,
+and label boxes are easier than real use. The limits above still stand. The
+tally stays at three supported and one not, and the default keeps the gate on.

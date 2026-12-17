@@ -127,3 +127,16 @@ under the Urban1 terms.
 python -m experiments.urban1_aspect_lag --root <gram-rtm-intake folder> \
   --output experiments/urban1_aspect_lag_v1_result.json
 ```
+
+## SVMOT with the label boxes (added 2026-12-17)
+
+**This explains a result that already exists and changes no verdict.** The
+[label-boxes check](SVMOT_LABEL_BOXES_PROTOCOL.md#result-2026-12-17) reran the
+SVMOT comparison with the labelled boxes in place of our detector's, on all 25
+sequences. The gate-on tracker still missed 76 of 556 crossings, and gate off
+missed 5. The gap was 71, against 82 with our detector.
+
+So on SVMOT, poor detector boxes are not needed to explain most of the loss:
+the gate loses vehicles on clean boxes too. That fits the finding above that
+the gate allows less change of box shape than these vehicles show, but the
+check did not measure why each box was refused, so it does not prove it.
