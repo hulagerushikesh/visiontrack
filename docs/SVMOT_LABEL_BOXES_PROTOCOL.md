@@ -183,3 +183,22 @@ Missed crossings per scene with the label boxes:
 **What it does not show.** It does not say why the gate refused these boxes,
 and label boxes are easier than real use. The limits above still stand. The
 tally stays at three supported and one not, and the default keeps the gate on.
+
+### Limit added after the run, 2026-12-17: every box had the same score
+
+No rule, number or reading above changes. The SVMOT author pointed out by email
+that the publisher's `det.txt` files hold the same boxes with their original
+confidence scores, and recommended them for a tracker that uses scores. Ours
+does: boxes scoring 0.5 or more are matched first, boxes from 0.1 up to 0.5 can
+only continue a confirmed track in a second stage, and a new track needs 0.6.
+The motion gate is not applied in that second stage.
+
+This check gave every box a score of 1.0, as fixed before the run. So the
+second stage was never used, and any box could start a track. **The result
+describes the gate on clean, fully trusted boxes, not the tracker's normal use
+of scores.**
+
+In the four training sequences checked at intake, 174 of 30,762 supplied boxes
+(0.6%) score below 0.5, and 343 (1.1%) score below 0.6. Those are not the 25
+sequences used here, whose `det.txt` files we have not downloaded. A small
+effect is likely on these numbers, but it has not been tested.
