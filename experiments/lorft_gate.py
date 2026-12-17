@@ -1,9 +1,11 @@
 """LoRFT gate test, label stage only (docs/LORFT_TEST_PROTOCOL_DRAFT.md).
 
-Written before any LoRFT map, label or video file was opened. The layout below
-comes from the repository's README, file listing and MIT-licensed code. If a real
-file differs, the parser is adjusted and the change noted in the protocol before
-it is frozen.
+Written before any LoRFT map, label or video file was opened. Two changes since,
+both noted in the protocol: ramps no longer set the line (before any label was
+read), and a clip file may omit its frame rate.
+
+Result 2026-12-17: 187 reference crossings against the 200 required, so LoRFT does
+not qualify and no detector or tracker step was written.
 
 The dataset stays owner-local. Expected layout under <root>:
   map_files/<scene>.json               (centerlines, boundaries, image_size)
@@ -165,7 +167,8 @@ def clip_frames(root: Path, scene: str) -> int:
     parser = configparser.ConfigParser()
     parser.read(clip_dir(root, scene) / "seqinfo.ini")
     info = parser["Sequence"]
-    if float(info["framerate"]) != FPS:
+    # The real files give no frame rate; the README states 25 for every clip.
+    if float(info.get("framerate", FPS)) != FPS:
         raise ValueError(f"{scene}: not {FPS} frames per second")
     if (int(info["imwidth"]), int(info["imheight"])) != SIZE:
         raise ValueError(f"{scene}: not {SIZE[0]}x{SIZE[1]}")

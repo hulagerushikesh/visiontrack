@@ -1,5 +1,10 @@
 # LoRFT gate test — draft protocol
 
+**Closed 2026-12-17: LoRFT does not qualify.** The label check found **187
+reference crossings, and the rule needs 200**
+([result](#result-of-the-label-check-2026-12-17)). No video was downloaded and
+no tracker was run. The rest of this page is kept as it was written.
+
 **Draft, 2026-12-16. Not frozen, and nothing may run under it.** No LoRFT
 video, label or map file was opened to write it. It uses only the dataset's
 public description and file listing, while a download link is awaited, so
@@ -162,6 +167,35 @@ downloaded.**
   apart in the picture, so a line at right angles to one usually ends where the
   other begins. This follows from the rule and is kept.
 - SHA-256 of the lines file: `17a45d82825290a09c4c6c2660627a8a677c517bd12960d6f8cd1447240e118f`.
+
+### Result of the label check, 2026-12-17
+
+| Check | Needed | Found | Met |
+|---|---|---|---|
+| Camera sites and clips | 3 sites, 10 clips | 22 sites, 22 clips | Yes |
+| Reference crossings | at least 200 | **187** | **No** |
+| Unclear crossings | at most 5% | 0 | Yes |
+
+By [step 2](#order-of-work), LoRFT does not qualify as the partner venue and no
+video is downloaded. A separate recount, sharing no code with the first, also
+gave 187.
+
+- **Why so few:** each scene gives 50 seconds and, in most, one direction of
+  travel. The 22 samples hold 622 labelled vehicles, and 187 of them cross the
+  line.
+- **The ramp change did not decide this.** The first lines, with a ramp setting
+  the place in three scenes, give 161, which is also too few.
+- **One fix after the labels arrived:** the clip description files give no frame
+  rate, so the code now relies on the 25 stated in the README. It still stops if
+  a file states another rate. Nothing had been counted at that point.
+- **The sample is not widened now.** A longer sample would probably pass 200,
+  but the size was fixed before the labels were read, and changing it after
+  seeing a near miss is what the rule exists to prevent.
+- SHA-256 of the count file:
+  `1105e29831d22d284ad0958c826aaa466f1951b05a117af41cf8618c5b6373a0`.
+
+This says nothing about the motion gate, and it is no criticism of the dataset,
+which was made for a different task. The test was never run.
 
 ## What is unchanged
 

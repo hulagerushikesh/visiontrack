@@ -79,6 +79,12 @@ label-only checks is ready. The
 [draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md#the-authors-answers-2026-12-16)
 has the details.
 
+**LoRFT closed, 2026-12-17:** the authors allowed publishing aggregate counts.
+With the owner's approval the maps and sampled labels were downloaded, and the
+label check found 187 reference crossings against the 200 required. LoRFT
+[does not qualify](LORFT_TEST_PROTOCOL_DRAFT.md#result-of-the-label-check-2026-12-17)
+as the partner venue, and no video was downloaded.
+
 **SVMOT's author replied, 2026-12-16:** people checked every frame of the
 labels, so the extra-scenes result below
 [stands](SVMOT_EXTRA_SCENES_PROTOCOL.md#authors-answer-on-the-labels-2026-12-16).

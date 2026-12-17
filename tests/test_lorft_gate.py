@@ -153,6 +153,13 @@ def test_lines_step_never_reads_labels(tmp_path):
     assert set(g.set_lines(tmp_path)) == set(g.SCENES)
 
 
+def test_a_clip_file_without_a_frame_rate_is_accepted(tmp_path):
+    _make_dataset(tmp_path)
+    path = g.clip_dir(tmp_path, g.SCENES[0]) / "seqinfo.ini"
+    path.write_text(path.read_text().replace("frameRate=25\n", ""))
+    assert g.clip_frames(tmp_path, g.SCENES[0]) == 20
+
+
 def test_wrong_frame_rate_map_size_and_double_labels_stop(tmp_path):
     _make_dataset(tmp_path, fps=30)
     g.set_lines(tmp_path)
