@@ -102,6 +102,12 @@ depends on the fixed sample in its
 [draft protocol](LORFT_TEST_PROTOCOL_DRAFT.md#the-authors-answers-2026-12-16).
 The rule itself is unchanged.
 
+*Checked 2026-12-17:* **LoRFT is ruled out on item 4.** Its authors allowed
+publishing aggregate counts, so items 1 to 3 are met, but its fixed sample holds
+187 reference crossings against the 200 required
+([result](LORFT_TEST_PROTOCOL_DRAFT.md#result-of-the-label-check-2026-12-17)).
+No candidate qualifies today. The rule itself is unchanged.
+
 ## If none qualifies by 2026-12-31
 
 The default stays as it is and the proposal is paused, not rejected. The
