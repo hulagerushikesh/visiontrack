@@ -130,5 +130,10 @@ per scene and per set, and the verdict the first test's
    runner. Merge it before it reads a real label.
 3. Run once, with the owner's approval, then publish the result here.
 
+**Runner, 2026-12-17. No rule changes.**
+[`experiments/svmot_label_boxes.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_label_boxes.py),
+tested on made-up data only. All three checks must pass on all 25 sequences
+before anything is tracked. It has not read a real label file.
+
 No detector, image or paid service is needed. The run is tracking only and is
 expected to take minutes on the laptop, one job at a time.
