@@ -144,3 +144,7 @@ check did not measure why each box was refused, so it does not prove it.
 Every box was given a score of 1.0, so the tracker's low-score stage was never
 used. The effect of the original scores
 [has not been tested](SVMOT_LABEL_BOXES_PROTOCOL.md#limit-added-after-the-run-2026-12-17-every-box-had-the-same-score).
+
+*Added 2026-12-18:* rerunning it with the boxes' original scores gave the same
+missed crossings (76, 5 and 12) and the same gap of 71
+([result](SVMOT_SCORES_PROTOCOL.md#result-2026-12-18)).
