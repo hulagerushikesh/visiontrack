@@ -1,0 +1,31 @@
+{
+ "source": "https://zenodo.org/records/19468203 (svmot_data_v1.0.zip, det/det.txt only)",
+ "downloaded": "2026-12-18",
+ "det_sha256": {
+  "seq_02_evening": "8240bf7f23c0aa6f256a3a1a341c257cd4cb4e7c15185fedcb19300364642f42",
+  "seq_03_evening": "83978f9ed30ba14d70f7b983c7f69adc3da6f7bb48db258e8e2ece701a842a66",
+  "seq_05_morning": "da7a2a2c19b65a9c5bd8aec3c464cfd4bbb7424e4c7c4cecf18d9236ac9a4e91",
+  "seq_06_morning": "3e713f6939f8ec3643c56de0a2b4d9d53aa913242ee73a2fc7de77a86dc39265",
+  "seq_07_morning": "b0809860d47ebf044b6b1d76ce52e556a07c3b5cfb139772cfc7124d972e69e1",
+  "seq_08_morning": "d2446fda7a830bf06520233780d3e0105f77e9613294d517b1b25a5b8edcc9a7",
+  "seq_09_morning": "4203ac69cca6015e608e9db3b76464f5c530add5dbc9e1c47eebb48b382e0328",
+  "seq_10_morning": "80c1a3229face7347f78ba0b0daaaca335e4e9e073ebbf7cc1eb7247642759fe",
+  "seq_11_morning": "ef7e6ac27685001cfe130b72775a4ec2ec592875b0bc926b6c8660880f81a706",
+  "seq_12_morning": "5f9636d3d095d045fffc239970c2f077e7bd75ae867ebe783921bf7a9f3cb829",
+  "seq_14_evening": "58110006662b1813aca0d9aaa5e1156923b7c44a9c477b2fb256333a940dbcab",
+  "seq_15_evening": "a196a0df54c09c0a2c941be912bc4376f037537153cb77bf92225636397c0aa3",
+  "seq_16_evening": "7006870c14b614b67eddabcef8eda0b3f2fd6ca2e4b430066765807e1b671a65",
+  "seq_18_evening": "dca4ca4b38cfdd172db5e05bb7f03ba20bc9da6c753ec6b4007785fa42425061",
+  "seq_19_evening": "52d13703eeb276af26a09b794a4ee7a8ae6bad3ba57bf2ab633f2fc00690447b",
+  "seq_21_evening": "74a5381a70fba7a8c2908c086cdd08b602fc964929cc2fd75fb2e1fb8acb6fbe",
+  "seq_22_morning": "f040579da84b371562d899274a6f3ad68a6f0d900a0f32a9360d705961e7e080",
+  "seq_23_morning": "b518aea464b6a35ba35efbab04de67f419828f8e608fc94be05fa24236eb2eae",
+  "seq_24_morning": "9ce42d97ee9cc6178b50a34058264c701b741d3d54e3ba128b84bbf0147acd05",
+  "seq_25_morning": "5b30e66176527e2963f484ad462a538cae4a821e493f81a63889240fd07c15ee",
+  "seq_26_evening": "976f5e81062a1f7e2c8462dfbd1705abe94596cf1f5940aa55be25aae27b0072",
+  "seq_27_evening": "b386f9bd9f7e96d4300674b5433441d5aa62970fb2625c22e084f9d8f5ab4b43",
+  "seq_28_evening": "222440c760b11b3aa01a37d040e8fe8d43cd81f3695d6f1cc18e555b420d1504",
+  "seq_29_evening": "e1c7ad805874d7e70fc25ae80578ce6b0e73c16d694ee4b199a5d3ac620eb3a0",
+  "seq_30_evening": "f21a9366ba15f4d9ca059c36dec1d1db431486615ff914c6fceb72e743dcb591"
+ }
+}
