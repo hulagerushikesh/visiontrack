@@ -57,9 +57,10 @@ Extra evidence, reported but not counted in the three-of-four tally:
   benefit.
 - **L2.** Turning traffic at busy junctions is untested. That is where the
   gate is most likely to help, and no source has met our terms.
-- **L3.** The label-boxes check gave every box a score of 1.0. Rerunning it
-  with SVMOT's own detection scores should come before submission, as
-  Mikhail Parshikov pointed out.
+- **L3.** The label-boxes check gave every box a score of 1.0. *Resolved
+  2026-12-18:* rerun with SVMOT's own detection scores, as Mikhail Parshikov
+  suggested, the missed crossings were identical
+  ([result](SVMOT_SCORES_PROTOCOL.md#result-2026-12-18)).
 - **L4.** Fixed cameras over mostly straight roads, with no moving cameras.
 - **L5.** C4 explains results that already existed. It is not an independent
   test.
@@ -76,7 +77,6 @@ Extra evidence, reported but not counted in the three-of-four tally:
 ## Before a full draft
 
 1. The owner approves this outline.
-2. The SVMOT rerun with original scores (L3), under a frozen amendment, after
-   the owner approves the small download.
+2. ~~The SVMOT rerun with original scores (L3).~~ Done 2026-12-18.
 3. Draft about six pages from the existing records, with no new runs.
 4. The owner chooses where it goes and sends it to the SVMOT author.

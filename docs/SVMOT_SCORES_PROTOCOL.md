@@ -133,3 +133,36 @@ on all 25 sequences before anything is tracked. It has not read a real file.
 
 The run is tracking only, with no detector, image or paid service, and is
 expected to take about two minutes on the laptop and under 500 MB of memory.
+
+## Result, 2026-12-18
+
+Run once, with the owner's approval, under the rules above. All checks passed
+on all 25 sequences, and both runs of each variant gave byte-identical output.
+It took 3 minutes 20 seconds and about 320 MB of memory. Full numbers are in
+[`experiments/svmot_scores_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_scores_v1_result.json).
+
+Pooled over 556 reference crossings, with every box scored 1.0 first and the
+original scores second:
+
+| | Gate on | Gate off | Aspect-free gate |
+|---|---|---|---|
+| Missed crossings | 76 → 76 | 5 → 5 | 12 → 12 |
+| False crossings | 4 → 5 | 1 → 1 | 1 → 1 |
+| ID switches | 3,575 → 3,457 | 301 → 299 | 464 → 444 |
+
+**Reading: the loss stays, and scores change little.** The gap is **71** for
+gate off and **64** for the aspect-free gate, exactly as with every box scored
+1.0. Missed crossings per scene are also unchanged. The expected outcome,
+written before the run, held.
+
+- **The second stage was used, but changed no count.** It made about 1,100 to
+  1,150 matches with low-score boxes in each variant, out of 1,395 such boxes.
+  Those matches kept some tracks alive, which lowered ID switches a little,
+  but no missed crossing was recovered or lost.
+- **False crossings:** gate on gained one (4 → 5). The other two did not change.
+- **Decision rule, deciding nothing:** both candidates "supported", as before.
+  The one-way caution does not apply.
+
+**What it does not show.** The scores came from the publisher's detector, not
+ours, and label boxes are easier than real use. The tally stays at three
+supported and one not, and the default keeps the gate on.

@@ -202,3 +202,7 @@ In the four training sequences checked at intake, 174 of 30,762 supplied boxes
 (0.6%) score below 0.5, and 343 (1.1%) score below 0.6. Those are not the 25
 sequences used here, whose `det.txt` files we have not downloaded. A small
 effect is likely on these numbers, but it has not been tested.
+
+*Tested 2026-12-18.* The [rerun with the original scores](SVMOT_SCORES_PROTOCOL.md#result-2026-12-18)
+gave the same missed crossings for all three variants (76, 5 and 12) and the
+same gaps. The uniform score did not change this result.
