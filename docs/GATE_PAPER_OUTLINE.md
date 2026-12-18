@@ -80,3 +80,21 @@ Extra evidence, reported but not counted in the three-of-four tally:
 2. ~~The SVMOT rerun with original scores (L3).~~ Done 2026-12-18.
 3. Draft about six pages from the existing records, with no new runs.
 4. The owner chooses where it goes and sends it to the SVMOT author.
+
+## Timeline, set 2026-12-18
+
+A target, not a promise. The owner posts and submits; nothing is sent to arXiv
+or a conference by anyone else.
+
+| When | Step |
+|---|---|
+| 2026-12-19 | Record the turning-traffic reading. It fixes limit L2. |
+| 2026-12-31 | Record whether a partner venue qualified. It fixes what the paper does not claim. |
+| Early January 2027 | The owner asks for an arXiv endorsement for computer vision, if needed. |
+| 2–15 January | Draft about six two-column pages from the existing records, with no new runs. Cite SVMOT and its GraphiCon paper, as promised to the author on 2026-12-18. |
+| By about 25 January | The owner reads the draft, with one outside reader if possible. |
+| End of January | The owner posts it to arXiv and sends it to the SVMOT author. |
+| Spring 2027 | Submit to a traffic-systems conference such as IEEE ITSC, once its 2027 deadline, page limit and preprint rule are confirmed. |
+
+Risks outside our control: a slow endorsement, and the conference deadline,
+which is not yet confirmed.
