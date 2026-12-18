@@ -124,5 +124,12 @@ says nothing about how our detector's scores behave.
    only. Merge it before it reads a real file.
 3. Run once, with the owner's approval, then publish the result here.
 
+**Runner, 2026-12-18. No rule changes.**
+[`experiments/svmot_scores.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_scores.py),
+tested on made-up data only. It reuses the label-boxes runner, adds the
+detection-file hashes and the score check, and counts second-stage matches in
+one extra replay that does not affect the scored output. All checks must pass
+on all 25 sequences before anything is tracked. It has not read a real file.
+
 The run is tracking only, with no detector, image or paid service, and is
 expected to take about two minutes on the laptop and under 500 MB of memory.
