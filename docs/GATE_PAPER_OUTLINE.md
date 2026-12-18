@@ -1,0 +1,82 @@
+# Outline: when a motion gate loses vehicles
+
+**Outline only, 2026-12-18. Not a manuscript, not submitted anywhere.** It
+fixes what a short paper on the motion gate would claim, which existing
+result supports each claim, and what it would leave out. Writing it changes no
+setting, no frozen rule and no published number. The owner decides whether,
+when and where it is published.
+
+## Working title
+
+*A motion gate tuned for pedestrians loses vehicles: frozen line-crossing
+tests on fixed traffic cameras.*
+
+## The one-sentence finding
+
+In one ByteTrack-style tracker, the Kalman-filter motion gate (the
+Mahalanobis gate) caused missed line crossings on three of four fixed-camera
+traffic test sets. On SVMOT it did so even when it was given the labelled
+boxes in place of detector output.
+
+## Claims, and the result behind each
+
+| # | Claim | Evidence | Strength |
+|---|---|---|---|
+| C1 | On fixed traffic cameras, turning the gate off cut missed crossings without adding many false ones, in three of four frozen tests. | [GRAM-RTM](GRAM_RTM_TEST_PROTOCOL.md) 30 → 24 missed of 502; [SVMOT](SVMOT_GATE_TEST_PROTOCOL.md) 23 → 4 of 99; [Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30) 169 → 112 of 272 | Frozen rules, byte-identical repeat runs |
+| C2 | One test did not support it, and the paper reports it at the same weight. | [RoundaboutHD](REAL_TRAFFIC_EVIDENCE_GATE.md): 69 → 22 missed and 3 → 6 false over 245 crossings, but one camera got worse by one error, which its rule did not allow | Frozen. Counts against C1 |
+| C3 | Most of the loss comes from the gate itself, not from poor detector boxes. | [SVMOT label boxes](SVMOT_LABEL_BOXES_PROTOCOL.md#result-2026-12-17): 76 → 5 missed of 556 with the labelled boxes, a gap of 71 against 82 with our detector | Frozen, with one limit (see L3) |
+| C4 | The likely mechanism is that the gate allows too little change for vehicles: in box shape on close, large vehicles, and in sideways position on small, fast ones. | [Gate miss explanation](GATE_MISS_EXPLANATION.md): on SVMOT the width-to-height ratio drove all 19 recovered misses; on Urban1 sideways position drove 23 of 27 for the aspect-free gate | Explanation after the fact, not a test |
+| C5 | Turning the gate off barely changes pedestrian tracking. | MOT17 val-half: HOTA 47.78 → 47.97 ([record](ASPECT_GATE_DEVELOPMENT.md)) | Development run only |
+
+Extra evidence, reported but not counted in the three-of-four tally:
+[16 more SVMOT sequences](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)
+(82 → 19 missed of 457) and the
+[second-detector check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)
+(the gain shrank from six crossings to one with a smaller detector).
+
+## Sections, one paragraph each in the draft
+
+1. **Introduction.** Line counting depends on keeping one ID for each vehicle.
+   The motion gate rejects pairings that look unlikely, and it was tuned on
+   pedestrian data.
+2. **Related work.** ByteTrack (IoU-only matching), trackers that use the
+   Kalman-filter gate, gating studies, and the four datasets, with SVMOT's
+   GraphiCon paper cited once it is out.
+3. **Method.** One tracker, one setting, a directed line-crossing rule with
+   one-to-one event matching, and rules frozen before each test set was
+   opened.
+4. **Results.** One table of all four tests, with the extra evidence below it.
+5. **Why the gate misses.** The refusal breakdown and one figure.
+6. **Limits.** L1–L5 below, written up front rather than buried.
+7. **Reproduce.** Pinned code, result files and hashes; the datasets stay with
+   their publishers.
+
+## Limits the paper states plainly
+
+- **L1.** One tracker and mainly one detector. The second detector shrank the
+  benefit.
+- **L2.** Turning traffic at busy junctions is untested. That is where the
+  gate is most likely to help, and no source has met our terms.
+- **L3.** The label-boxes check gave every box a score of 1.0. Rerunning it
+  with SVMOT's own detection scores should come before submission, as
+  Mikhail Parshikov pointed out.
+- **L4.** Fixed cameras over mostly straight roads, with no moving cameras.
+- **L5.** C4 explains results that already existed. It is not an independent
+  test.
+
+## What the paper does not claim
+
+- That the library default should change. That decision waits on a
+  [partner venue](PARTNER_VENUE_BACKUP_RULE.md), and the
+  [proposal](DEFAULT_CHANGE_PROPOSAL.md) stays as written.
+- That gate off is better for every traffic scene, every detector or every
+  tracker.
+- Any tracker ranking.
+
+## Before a full draft
+
+1. The owner approves this outline.
+2. The SVMOT rerun with original scores (L3), under a frozen amendment, after
+   the owner approves the small download.
+3. Draft about six pages from the existing records, with no new runs.
+4. The owner chooses where it goes and sends it to the SVMOT author.
