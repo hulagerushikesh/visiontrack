@@ -44,7 +44,7 @@ appearance = ["matplotlib>=3.6", "pillow>=9.0"]
 experiments = ["pandas>=1.5", "pyarrow>=10", "scipy>=1.9", "pyyaml>=6", "matplotlib>=3.6"]
 # Build the browsable documentation site (mkdocs) from docs/.  `make docs`.
 docs-site = ["mkdocs-material>=9.5"]
-dev = ["pytest>=7.0", "scipy>=1.9", "matplotlib>=3.6", "pillow>=9.0", "pandas>=1.5", "pyarrow>=10", "pyyaml>=6"]
+dev = ["pytest>=7.0", "scipy>=1.9", "lap>=0.5.12", "matplotlib>=3.6", "pillow>=9.0", "pandas>=1.5", "pyarrow>=10", "pyyaml>=6"]
 
 [project.scripts]
 visiontrack = "visiontrack.cli:main"
@@ -61,6 +61,8 @@ pythonpath = ["src", "."]  # "." makes the experiments/ harness importable in te
 [tool.ruff]
 line-length = 100
 target-version = "py310"
+# Official ByteTrack files, kept byte-for-byte as published (checked by hash).
+extend-exclude = ["experiments/bytetrack_official"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
