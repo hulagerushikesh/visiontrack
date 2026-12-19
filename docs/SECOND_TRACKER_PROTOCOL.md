@@ -139,6 +139,29 @@ test measured them, and ByteTrack gate-off against VisionTrack gate-off.
    before it reads real data.
 3. Run once, with the owner's approval, then publish the result here.
 
+**Amendment and runner, 2026-12-19, before any run.** The owner approved the
+downloads, and the four files match their pinned hashes. Writing the runner
+showed five details the rules above did not cover. None changes a reading:
+
+1. `byte_tracker.py` also imports PyTorch without using it. Like the unused
+   `cv2` import, those two lines are removed, because PyTorch is not
+   installed here.
+2. The files use `np.float`, which current NumPy removed. The old aliases are
+   restored before loading, as the earlier SVMOT runner already does for
+   TrackEval. No line of ByteTrack changes.
+3. RoundaboutHD's detection files have no recorded hash. Its check 1 is
+   instead that VisionTrack, run on the same files, reproduces the gate-on and
+   gate-off output hashes recorded by the frozen RoundaboutHD test.
+4. Reference totals are compared after tracking but before any result is
+   written or read.
+5. The earlier runners also run the aspect-free variant. Here it is replaced
+   by an empty placeholder so those runners work unchanged, and it is not
+   reported.
+
+The runner is
+[`experiments/second_tracker.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/second_tracker.py),
+tested on made-up data only. It has not read real data.
+
 No detector, image or paid service is needed. The run replays saved
 detections only and is expected to take under 30 minutes on the laptop, one
 job at a time, with memory well under 4 GB.
