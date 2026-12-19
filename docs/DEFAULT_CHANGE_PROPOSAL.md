@@ -159,6 +159,9 @@ check 1 and a separate C++ milestone.
   mostly straight roads. The gate was designed for crossing paths, so this is
   the most likely place for the change to hurt, and it is untested. Urban1
   (2026-11-30) did not close this gap: its camera has no turning crossings.
+  *2026-12-19:* recorded as an open limit. No junction venue was in reach by
+  the [fixed 2026-12-18 reading](PLAN_DECEMBER_2026.md#decision-points), so
+  the search has stopped until a new source appears.
 - **Other detectors.** GRAM-RTM (including Urban1) and SVMOT used the pinned
   YOLOX-X; UA-DETRAC
   uses its own supplied detections. *2026-12-01:* a

@@ -61,7 +61,8 @@ people tracking either.
   [draft proposal](DEFAULT_CHANGE_PROPOSAL.md) waits for one.
 - **Straight roads only.** The three supporting venues are elevated views of mostly
   straight roads; Urban1 was meant as a junction but has no turning crossings. Turning traffic at busy junctions, which the gate was designed for, is
-  untested.
+  untested. *2026-12-19:* recorded as an open limit; no junction venue was in
+  reach, and the search has stopped until a new source appears.
 - **One detector per venue.** GRAM-RTM (including Urban1) and SVMOT used the pinned YOLOX-X.
   *2026-12-01:* a [second-detector check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)
   reran GRAM-RTM's motorway sequences with YOLOX nano. Gate off was again supported and did no
