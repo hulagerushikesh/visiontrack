@@ -165,3 +165,42 @@ tested on made-up data only. It has not read real data.
 No detector, image or paid service is needed. The run replays saved
 detections only and is expected to take under 30 minutes on the laptop, one
 job at a time, with memory well under 4 GB.
+
+## Result, 2026-12-19
+
+Run once, with the owner's approval, under the rules and amendment above. All
+checks passed: every detection hash matched, VisionTrack reproduced the
+recorded RoundaboutHD outputs, the reference totals were 502, 272, 556 and 245,
+and both runs of each variant gave byte-identical output. It took 7 minutes 26
+seconds and about 440 MB of memory. Full numbers are in
+[`experiments/second_tracker_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/second_tracker_v1_result.json).
+
+Missed crossings in the official ByteTrack code, gate on → gate off, with
+VisionTrack's gap for comparison:
+
+| Test set (reference) | ByteTrack gate on → off | Gap | VisionTrack gap |
+|---|---|---|---|
+| GRAM-RTM motorway (502) | 11 → 7 | 4 | 6 |
+| GRAM-RTM Urban1 (272) | 138 → 67 | 71 | 57 |
+| SVMOT, 25 sequences (556) | 91 → 14 | 77 | 82 |
+| RoundaboutHD (245) | 32 → 4 | 28 | 47 |
+| **Pooled (1,575)** | **272 → 92** | **180** | **192** |
+
+**Reading: replicates.** The pooled gap is **180**, against a cut-off of 96.
+In the authors' own code, adding their own motion-gate function cost almost as
+many crossings as in VisionTrack.
+
+- **Same direction on all four test sets.** The gap is smaller on RoundaboutHD
+  and the motorway, larger on Urban1.
+- **False crossings** went 1 → 2, 8 → 13, 9 → 6 and 4 → 5, gate on → off.
+- **ID switches** with the gate on against off: 1,187 → 156 on Urban1 and
+  3,651 → 308 on SVMOT.
+- **ByteTrack as published misses fewer crossings than VisionTrack with its
+  gate off** on every test set (7 against 24, 67 against 112, 14 against 23,
+  4 against 22). Why was not measured; the two trackers differ in their
+  filters and matching details. This decides nothing here.
+
+**What it does not show.** It is the same tracker family, on the same data and
+detections, with the gate placed where VisionTrack places it. It says nothing
+about junctions or other tracker designs. The tally stays at three supported
+and one not, and the default keeps the gate on.

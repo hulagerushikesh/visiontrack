@@ -24,7 +24,7 @@ are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 2026-12-18, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — about three IEEE two-column pages so far, against a
+- `visiontrack-gate.tex` — about four IEEE two-column pages so far, against a
   target of six. Lines marked `VERIFY` must be checked before posting.
   The figure is read from `../docs/figures/`.
 
