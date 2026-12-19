@@ -32,10 +32,12 @@ fourth (RoundaboutHD) missed crossings also fell, from 69 to 22, but one camera
 gained a single error, which its frozen rule did not allow. When the tracker
 was given SVMOT's labelled boxes instead of detector output, the gate still
 cost 71 of 556 crossings, with uniform scores and with the publisher's original
-scores alike. A decomposition of gate refusals points to vehicle shape change
+scores alike. Adding the same gate to the authors' official ByteTrack code,
+through their own unused gate function, cost 180 crossings against
+VisionTrack's 192, in the same direction on all four test sets. A decomposition of gate refusals points to vehicle shape change
 and to small, fast vehicles, which a fixed aspect-ratio noise and a
 height-scaled position noise do not accommodate. Pedestrian tracking on MOT17
-was not harmed. The evidence covers one tracker, mainly one detector and
+was not harmed. The evidence covers one tracker family, mainly one detector and
 mostly straight roads; turning traffic at junctions remains untested.
 \end{abstract}
 
@@ -67,6 +69,8 @@ one does not; we report all four at equal weight.
 \item A check with labelled boxes, with uniform and with original detection
 scores, showing that the loss does not need detector errors to occur
 (Section~\ref{sec:clean}).
+\item A replication in the authors' official ByteTrack code, with the gate
+added through their own function (Section~\ref{sec:second}).
 \item A decomposition of the gate's refusals that suggests why it fails on
 vehicles (Section~\ref{sec:why}).
 \item Released code, per-sequence results and hashes for every run; the
@@ -187,6 +191,46 @@ effect depends on the detector.
 switching the gate off changed HOTA from 47.78 to 47.97 and ID switches from
 190 to 185, within noise of the default.
 
+\section{A second implementation}
+\label{sec:second}
+
+All results above come from VisionTrack's code. To test whether the loss
+belongs to the gate rather than to our implementation, we repeated the four
+comparisons in the authors' official ByteTrack code at a pinned commit. Its
+matching module already contains a Mahalanobis gate function that its tracker
+never calls. \emph{Gate off} is the published code; \emph{gate on} adds one
+call to that function in the first association and in the association for
+unconfirmed tracks, where VisionTrack applies its gate. ByteTrack's own Kalman
+filter and published MOT17 settings were used, on the same saved detections,
+lines and matching, under rules frozen before the run.
+
+\begin{table}[t]
+\centering
+\caption{Missed crossings in official ByteTrack, gate on $\rightarrow$ off.}
+\label{tab:second}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Test set (reference) & ByteTrack & Gap & VisionTrack gap \\
+\midrule
+GRAM-RTM motorway (502) & 11 $\rightarrow$ 7 & 4 & 6 \\
+GRAM-RTM Urban1 (272) & 138 $\rightarrow$ 67 & 71 & 57 \\
+SVMOT, 25 seq. (556) & 91 $\rightarrow$ 14 & 77 & 82 \\
+RoundaboutHD (245) & 32 $\rightarrow$ 4 & 28 & 47 \\
+\midrule
+Pooled (1,575) & 272 $\rightarrow$ 92 & 180 & 192 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The gate cost 180 crossings in ByteTrack against 192 in VisionTrack
+(Table~\ref{tab:second}), above the frozen threshold of 96 for a replication,
+and in the same direction on every test set. ID switches fell from 1,187 to
+156 on Urban1 and from 3,651 to 308 on SVMOT when the gate was removed.
+ByteTrack as published missed fewer crossings than VisionTrack with its gate
+off on every test set; the trackers differ in filter and matching details, and
+we did not study why.
+
 \section{Does the loss need detector errors?}
 \label{sec:clean}
 
@@ -256,9 +300,10 @@ would have been chosen without it.
 
 \section{Limitations}
 
-\textbf{One tracker, mainly one detector.} All tests use one tracker, and the
-second detector shrank the benefit. A second tracker family would strengthen
-or weaken the finding. \textbf{No turning traffic.} All views are elevated
+\textbf{One tracker family, mainly one detector.} The official ByteTrack
+replication shares VisionTrack's design and data, and we chose where to place
+its gate. Trackers of other designs, and other detectors, are untested; the
+second detector shrank the benefit. \textbf{No turning traffic.} All views are elevated
 roads with mostly straight paths; busy junctions, where the gate may help, are
 untested. We asked for a public junction dataset with complete vehicle labels
 and suitable terms, and none was available within this study.
@@ -271,8 +316,9 @@ and is not an independent test.
 \section{Conclusion}
 
 On fixed traffic cameras, a Kalman motion gate tuned for pedestrians caused
-missed line crossings in three of four pre-registered tests, and on SVMOT it
-did so even with labelled boxes. Practitioners counting vehicles with a
+missed line crossings in three of four pre-registered tests, did so again in
+the authors' official ByteTrack code, and on SVMOT did so even with labelled
+boxes. Practitioners counting vehicles with a
 DeepSORT-style gate should check whether it refuses their vehicles, starting
 with the aspect-ratio component. Whether the gate helps at busy junctions, and
 whether the effect holds in other tracker families, remain open.

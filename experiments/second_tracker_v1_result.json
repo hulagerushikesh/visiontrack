@@ -1,0 +1,544 @@
+{
+ "protocol": "docs/SECOND_TRACKER_PROTOCOL.md",
+ "status": "repeats existing comparisons in another codebase; not a traffic test",
+ "bytetrack_commit": "d1bf0191adff59bc8fcfeaa0b33d3d1642552a99",
+ "pooled_gap": 180,
+ "visiontrack_pooled_gap": 192,
+ "reading": "replicates",
+ "reported_only": {
+  "gram_rtm": {
+   "gap": 4,
+   "visiontrack_gap": 6,
+   "same_sign": true,
+   "pooled": {
+    "gate_on": {
+     "tp": 491,
+     "fp": 1,
+     "fn": 11
+    },
+    "gate_off": {
+     "tp": 495,
+     "fp": 2,
+     "fn": 7
+    }
+   },
+   "id_switches": null
+  },
+  "urban1": {
+   "gap": 71,
+   "visiontrack_gap": 57,
+   "same_sign": true,
+   "pooled": {
+    "gate_on": {
+     "tp": 134,
+     "fp": 8,
+     "fn": 138
+    },
+    "gate_off": {
+     "tp": 205,
+     "fp": 13,
+     "fn": 67
+    }
+   },
+   "id_switches": {
+    "gate_on": 1187,
+    "gate_off": 156
+   }
+  },
+  "svmot": {
+   "gap": 77,
+   "visiontrack_gap": 82,
+   "same_sign": true,
+   "pooled": {
+    "gate_on": {
+     "tp": 465,
+     "fp": 9,
+     "fn": 91
+    },
+    "gate_off": {
+     "tp": 542,
+     "fp": 6,
+     "fn": 14
+    }
+   },
+   "id_switches": {
+    "gate_on": 3651,
+    "gate_off": 308
+   }
+  },
+  "roundabouthd": {
+   "gap": 28,
+   "visiontrack_gap": 47,
+   "same_sign": true,
+   "pooled": {
+    "gate_on": {
+     "tp": 213,
+     "fp": 4,
+     "fn": 32
+    },
+    "gate_off": {
+     "tp": 241,
+     "fp": 5,
+     "fn": 4
+    }
+   },
+   "id_switches": null
+  }
+ },
+ "sets": {
+  "gram_rtm": {
+   "reference": 502,
+   "per_sequence": {
+    "M-30": {
+     "gate_on": {
+      "tp": 256,
+      "fp": 1,
+      "fn": 10
+     },
+     "gate_off": {
+      "tp": 259,
+      "fp": 2,
+      "fn": 7
+     }
+    },
+    "M-30-HD": {
+     "gate_on": {
+      "tp": 235,
+      "fp": 0,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 236,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   },
+   "id_switches": null,
+   "pooled": {
+    "gate_on": {
+     "tp": 491,
+     "fp": 1,
+     "fn": 11
+    },
+    "gate_off": {
+     "tp": 495,
+     "fp": 2,
+     "fn": 7
+    }
+   },
+   "gap": 4
+  },
+  "urban1": {
+   "reference": 272,
+   "per_sequence": {
+    "Urban1": {
+     "gate_on": {
+      "tp": 134,
+      "fp": 8,
+      "fn": 138
+     },
+     "gate_off": {
+      "tp": 205,
+      "fp": 13,
+      "fn": 67
+     }
+    }
+   },
+   "id_switches": {
+    "gate_on": 1187,
+    "gate_off": 156
+   },
+   "pooled": {
+    "gate_on": {
+     "tp": 134,
+     "fp": 8,
+     "fn": 138
+    },
+    "gate_off": {
+     "tp": 205,
+     "fp": 13,
+     "fn": 67
+    }
+   },
+   "gap": 71
+  },
+  "svmot": {
+   "reference": 556,
+   "per_sequence": {
+    "seq_22_morning": {
+     "gate_on": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 2
+     },
+     "gate_off": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_23_morning": {
+     "gate_on": {
+      "tp": 3,
+      "fp": 3,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 1
+     }
+    },
+    "seq_24_morning": {
+     "gate_on": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+     }
+    },
+    "seq_25_morning": {
+     "gate_on": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+     },
+     "gate_off": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_26_evening": {
+     "gate_on": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 2
+     },
+     "gate_off": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_27_evening": {
+     "gate_on": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 3
+     },
+     "gate_off": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_28_evening": {
+     "gate_on": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 5
+     },
+     "gate_off": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_29_evening": {
+     "gate_on": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+     },
+     "gate_off": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_30_evening": {
+     "gate_on": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2
+     },
+     "gate_off": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 2
+     }
+    },
+    "seq_02_evening": {
+     "gate_on": {
+      "tp": 21,
+      "fp": 4,
+      "fn": 4
+     },
+     "gate_off": {
+      "tp": 23,
+      "fp": 2,
+      "fn": 2
+     }
+    },
+    "seq_03_evening": {
+     "gate_on": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 1
+     }
+    },
+    "seq_05_morning": {
+     "gate_on": {
+      "tp": 31,
+      "fp": 0,
+      "fn": 10
+     },
+     "gate_off": {
+      "tp": 39,
+      "fp": 0,
+      "fn": 2
+     }
+    },
+    "seq_06_morning": {
+     "gate_on": {
+      "tp": 18,
+      "fp": 1,
+      "fn": 8
+     },
+     "gate_off": {
+      "tp": 25,
+      "fp": 1,
+      "fn": 1
+     }
+    },
+    "seq_07_morning": {
+     "gate_on": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 8
+     },
+     "gate_off": {
+      "tp": 22,
+      "fp": 1,
+      "fn": 1
+     }
+    },
+    "seq_08_morning": {
+     "gate_on": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 8
+     },
+     "gate_off": {
+      "tp": 25,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_09_morning": {
+     "gate_on": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_10_morning": {
+     "gate_on": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 4
+     },
+     "gate_off": {
+      "tp": 34,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_11_morning": {
+     "gate_on": {
+      "tp": 25,
+      "fp": 0,
+      "fn": 9
+     },
+     "gate_off": {
+      "tp": 33,
+      "fp": 0,
+      "fn": 1
+     }
+    },
+    "seq_12_morning": {
+     "gate_on": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 5
+     },
+     "gate_off": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 1
+     }
+    },
+    "seq_14_evening": {
+     "gate_on": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0
+     },
+     "gate_off": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_15_evening": {
+     "gate_on": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+     },
+     "gate_off": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_16_evening": {
+     "gate_on": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_18_evening": {
+     "gate_on": {
+      "tp": 55,
+      "fp": 0,
+      "fn": 4
+     },
+     "gate_off": {
+      "tp": 59,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_19_evening": {
+     "gate_on": {
+      "tp": 64,
+      "fp": 0,
+      "fn": 7
+     },
+     "gate_off": {
+      "tp": 71,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "seq_21_evening": {
+     "gate_on": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 5
+     },
+     "gate_off": {
+      "tp": 34,
+      "fp": 0,
+      "fn": 1
+     }
+    }
+   },
+   "id_switches": {
+    "gate_on": 3651,
+    "gate_off": 308
+   },
+   "pooled": {
+    "gate_on": {
+     "tp": 465,
+     "fp": 9,
+     "fn": 91
+    },
+    "gate_off": {
+     "tp": 542,
+     "fp": 6,
+     "fn": 14
+    }
+   },
+   "gap": 77
+  },
+  "roundabouthd": {
+   "reference": 245,
+   "per_sequence": {
+    "c001": {
+     "gate_on": {
+      "tp": 105,
+      "fp": 1,
+      "fn": 18
+     },
+     "gate_off": {
+      "tp": 122,
+      "fp": 1,
+      "fn": 1
+     }
+    },
+    "c003": {
+     "gate_on": {
+      "tp": 27,
+      "fp": 2,
+      "fn": 1
+     },
+     "gate_off": {
+      "tp": 27,
+      "fp": 4,
+      "fn": 1
+     }
+    },
+    "c004": {
+     "gate_on": {
+      "tp": 81,
+      "fp": 1,
+      "fn": 13
+     },
+     "gate_off": {
+      "tp": 92,
+      "fp": 0,
+      "fn": 2
+     }
+    }
+   },
+   "id_switches": null,
+   "pooled": {
+    "gate_on": {
+     "tp": 213,
+     "fp": 4,
+     "fn": 32
+    },
+    "gate_off": {
+     "tp": 241,
+     "fp": 5,
+     "fn": 4
+    }
+   },
+   "gap": 28
+  }
+ }
+}

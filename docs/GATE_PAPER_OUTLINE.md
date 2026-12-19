@@ -54,7 +54,9 @@ Extra evidence, reported but not counted in the three-of-four tally:
 ## Limits the paper states plainly
 
 - **L1.** One tracker and mainly one detector. The second detector shrank the
-  benefit.
+  benefit. *Narrowed 2026-12-19:* the gate's loss
+  [replicated in official ByteTrack](SECOND_TRACKER_PROTOCOL.md#result-2026-12-19)
+  (gap 180 against 192), so the limit is now one tracker family.
 - **L2.** Turning traffic at busy junctions is untested. That is where the
   gate is most likely to help, and no source has met our terms. *Fixed
   2026-12-19:* no junction venue was in reach by the 2026-12-18 reading, so
