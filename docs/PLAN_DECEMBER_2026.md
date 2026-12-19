@@ -148,7 +148,7 @@ preferred candidate.
 |---|---|---|
 | **2026-12-04** | Has UA-DETRAC answered? | As in the [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md#decision-point-2026-12-04-two-weeks-after-the-email): yes → download on approval and run; no or silent → plan as if no, keep the default, and prepare the [backup partner venue](PARTNER_VENUE_BACKUP_RULE.md). *Readings fixed in advance in the [decision note](DECISION_2026_12_04.md), prepared 2026-12-01.* **Answered 2026-12-15:** no reply, and no backup qualifies yet; the default stays |
 | **2026-12-11** | Which Track A sources answered? | Pick the next venue; freeze its protocol (B1 or B2). **Answered 2026-12-15:** only RPTU has answered (ruled out 2026-11-30), so there is no venue to pick |
-| **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear. *Reading fixed below, 2026-12-15* |
+| **2026-12-18** | Is a turning-traffic venue in reach this year? | If not, record turning traffic as an open limit in the proposal and the write-up, and stop looking until new sources appear. *Reading fixed below, 2026-12-15.* **Answered 2026-12-19: not in reach.** TUMTraf did not reply by the end of 2026-12-18 |
 
 **Reading for 2026-12-18, fixed 2026-12-15 before any reply.** Turning traffic
 is **in reach** only if, by the end of that day, a source has confirmed in
@@ -160,10 +160,20 @@ question: a later full answer reopens it under the same template, and the
 [preset page](TRAFFIC_PRESET.md) and [proposal](DEFAULT_CHANGE_PROPOSAL.md)
 keep saying that turning traffic is untested.
 
+**Reading applied, 2026-12-19: not in reach.** By the end of 2026-12-18 no
+source had confirmed any of the five junction-template items. The TUMTraf
+thread still holds only our two messages, of 2026-11-24 and 2026-12-15, with
+no reply or bounce. Turning traffic is now recorded as an open limit in the
+[proposal](DEFAULT_CHANGE_PROPOSAL.md), the [preset page](TRAFFIC_PRESET.md)
+and the [paper outline](GATE_PAPER_OUTLINE.md) and draft, and the search for a
+junction venue stops until a new source appears or TUMTraf answers in full.
+The website write-up covers the pedestrian study only and does not discuss
+traffic, so it needs no change.
+
 ## Not in this window
 
 - Changing the library default (waits for UA-DETRAC and the owner).
-- The preprint (deferred by the owner).
+- The preprint (deferred by the owner). *2026-12-18:* the owner restarted it as the [gate paper](GATE_PAPER_OUTLINE.md), aimed at arXiv by the end of January 2027.
 - New C++ features (maintenance only).
 - Heavy compute beyond one approved detector run at a time, in 40-minute
   sessions.
