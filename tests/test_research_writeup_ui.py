@@ -1,4 +1,5 @@
 """Observable contracts for the React research article migration."""
+
 from pathlib import Path
 
 ROOT = Path(__file__).parents[1]
@@ -32,7 +33,7 @@ def test_writeup_has_reading_navigation_and_direct_anchors() -> None:
 def test_writeup_uses_shared_shell_and_updates_document_metadata() -> None:
     app = (ROOT / "src/App.tsx").read_text()
     page = (ROOT / "src/features/research-writeup/ResearchWriteup.tsx").read_text()
-    assert 'path===\'/writeup\'?<ResearchWriteup/>' in app
+    assert "path==='/writeup'?<ResearchWriteup/>" in app
     assert "document.title" in page
     assert 'link[rel="canonical"]' in page
     assert "https://visiontrack.hulage.in/writeup" in page
@@ -91,7 +92,38 @@ def test_writeup_closing_names_the_traffic_follow_up_and_its_limits() -> None:
         "mostly straight roads",
         "one detector",
         "no test yet at busy turning junctions",
-        "UA-DETRAC",
+        "independent venue",
     ):
         assert phrase in closing
     assert "moves much further between frames" not in page
+
+
+def test_gate_finding_page_matches_the_frozen_results_and_is_routed() -> None:
+    import json
+
+    page = (ROOT / "src/features/gate-finding/GateFinding.tsx").read_text()
+    gram = json.loads((ROOT / "experiments/gram_rtm_gate_v1_result.json").read_text())
+    main = [s["main"]["cancel"] for s in gram["sequences"].values()]
+    gram_on, gram_off = (sum(m[v]["fn"] for m in main) for v in ("gate_on", "gate_off"))
+    svmot = json.loads((ROOT / "experiments/svmot_gate_v1_result.json").read_text())
+    cross = [s["crossings"] for s in svmot["sequences"].values()]
+    sv_on, sv_off = (sum(c[v]["fn"] for c in cross) for v in ("gate_on", "gate_off"))
+    labels = json.loads((ROOT / "experiments/svmot_label_boxes_v1_result.json").read_text())
+    pooled = labels["pooled"]
+    for phrase in (
+        f"{gram_on} → {gram_off}",
+        f"{sv_on} → {sv_off}",
+        "169 → 112",
+        "69 → 22",
+        f"{labels['gap']['gate_off']} of {pooled['reference']}",
+        "180",
+        "192",
+        "Not supported",
+        "What this does not show",
+        'preset("traffic")',
+    ):
+        assert phrase in page
+    app = (ROOT / "src/App.tsx").read_text()
+    assert "'/research/motion-gate'" in app and "'/gate'" in app
+    routes = (ROOT / "vercel.json").read_text()
+    assert '"/research/motion-gate/?"' in routes and '"/gate/?"' in routes
