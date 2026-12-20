@@ -95,7 +95,7 @@ or a conference by anyone else.
 | 2026-12-19 | Record the turning-traffic reading. It fixes limit L2. |
 | 2026-12-31 | Record whether a partner venue qualified. It fixes what the paper does not claim. |
 | Early January 2027 | The owner asks for an arXiv endorsement for computer vision, if needed. |
-| 2–15 January | Draft about six two-column pages from the existing records, with no new runs. Cite SVMOT and its GraphiCon paper, as promised to the author on 2026-12-18. |
+| 2–15 January | Draft about six two-column pages from the existing records, with no new runs. Cite SVMOT and its GraphiCon paper, as promised to the author on 2026-12-18. **Done early, 2026-12-20:** third draft after a full reread, about four and a half pages; every number checked against the result files; only the GraphiCon citation waits. |
 | By about 25 January | The owner reads the draft, with one outside reader if possible. |
 | End of January | The owner posts it to arXiv and sends it to the SVMOT author. |
 | Spring 2027 | Submit to a traffic-systems conference such as IEEE ITSC, once its 2027 deadline, page limit and preprint rule are confirmed. |
