@@ -25,7 +25,7 @@ are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
 - `visiontrack-gate.tex` — about four and a half IEEE two-column pages
-  (second draft, 2026-12-20); conference limits are usually six. Lines marked
+  (third draft after a full reread, 2026-12-20); conference limits are usually six. Lines marked
   `VERIFY` must be checked before posting, and `UPDATE` marks the GraphiCon
   citation, which waits on its proceedings. Figures are read from
   `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings
