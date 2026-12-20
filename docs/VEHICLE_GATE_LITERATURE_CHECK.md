@@ -68,3 +68,12 @@ gate results are presented.
 - Aharon et al., BoT-SORT, arXiv:2206.14651, and its official code.
 - ARC-SORT, arXiv:2610.22306 (preprint, one author, no code).
 - Zhang et al., ByteTrack, and its official code.
+
+## Update, 2026-12-20
+
+The Liu et al. (AI City 2020) paper PDF was read in full. It raises the
+DeepSORT gate limit from 9.4877 to 50 and adds a fixed term (alpha = 50 times
+the identity) to the covariance, giving sharp speed changes at intersections
+as the reason. It reports no comparison with the gate off, and the ID-switch
+numbers seen earlier in search snippets were not checked against its tables,
+so they are still not quoted.

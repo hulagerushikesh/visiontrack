@@ -97,10 +97,12 @@ reference implementations.
 
 \textbf{Evidence on the gate.} The only direct on/off comparison we found is
 ARC-SORT~\cite{arcsort}, a preprint on sports video, where a hard gate lowered
-the tracking score at every threshold tried. For vehicles, the 2020 AI City
-counting winner widened the DeepSORT gate at crowded
-intersections~\cite{liu2020counting}, % VERIFY in the paper PDF (CVF blocked reading); quote no numbers
-and GIAOTracker~\cite{du2021giaotracker} scales the noise with detection
+the tracking score at every threshold tried. For vehicles, a 2020 AI City
+counting system raised the DeepSORT gate limit from 9.4877 to 50 and added a
+fixed term to the covariance, because vehicle speed changes sharply at
+intersections~\cite{liu2020counting}; it reports no comparison with the gate
+off. % Checked in the CVF PDF, 2026-12-20, Sec. 3 and 4.
+GIAOTracker~\cite{du2021giaotracker} scales the noise with detection
 confidence on drone and road video. UncertaintyTrack~\cite{lee2024uncertaintytrack}
 replaced the fixed noise with the detector's own uncertainty on road scenes
 and found the effect about neutral. A search of about 30 web queries, nine
@@ -481,7 +483,7 @@ results against the released outputs.
 \bibitem{parshikov2026graphicon} M.~Parshikov \emph{et al.}, SVMOT dataset paper, in \emph{Proc. GraphiCon}, 2026, to appear. % UPDATE: title and pages when the proceedings are published
 \bibitem{lin2025roundabouthd} Y.~Lin, S.~Lockyer, M.~Sui, L.~Gan, F.~Stanek, M.~Zarbock, W.~Li, A.~Evans and N.~Zhang, ``RoundaboutHD: High-resolution real-world urban environment benchmark for multi-camera vehicle tracking,'' arXiv:2507.08729, 2025. Data: University of Bath, doi:10.15125/BATH-01574.
 \bibitem{arcsort} G.~K.~Adari, ``ARC-SORT: Adaptive, robust, compensated multi-object tracking with interacting multiple models,'' arXiv:2610.22306, 2026 (preprint).
-\bibitem{liu2020counting} Z.~Liu \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
+\bibitem{liu2020counting} Z.~Liu, W.~Zhang, X.~Gao, H.~Meng \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
 \bibitem{du2021giaotracker} Y.~Du \emph{et al.}, ``GIAOTracker: A comprehensive framework for MCMOT with global information and optimizing strategies in VisDrone 2021,'' arXiv:2202.11983, 2021.
 \bibitem{lee2024uncertaintytrack} C.~W.~Lee and S.~L.~Waslander, ``UncertaintyTrack: Exploiting detection and localization uncertainty in multi-object tracking,'' in \emph{Proc. IEEE ICRA}, 2024, arXiv:2402.12303.
 \bibitem{ge2021yolox} Z.~Ge, S.~Liu, F.~Wang, Z.~Li and J.~Sun, ``YOLOX: Exceeding YOLO series in 2021,'' arXiv:2107.08430, 2021.
