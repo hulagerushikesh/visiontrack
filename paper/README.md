@@ -24,9 +24,12 @@ are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 2026-12-18, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — about four IEEE two-column pages so far, against a
-  target of six. Lines marked `VERIFY` must be checked before posting.
-  The figure is read from `../docs/figures/`.
+- `visiontrack-gate.tex` — about four and a half IEEE two-column pages
+  (second draft, 2026-12-20); conference limits are usually six. Lines marked
+  `VERIFY` must be checked before posting, and `UPDATE` marks the GraphiCon
+  citation, which waits on its proceedings. Figures are read from
+  `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings
+  figure from the saved result files.
 
 ```bash
 tectonic visiontrack-gate.tex
