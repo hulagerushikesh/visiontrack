@@ -2,7 +2,8 @@
 
 Written 2026-11-30. Window: **2026-12-01 to 2026-12-31.** It follows the
 [two-week plan](PLAN_WHILE_UA_DETRAC_PENDING.md), whose items are all done,
-and assumes replies take days or weeks.
+and assumes replies take days or weeks. The [January plan](PLAN_JANUARY_2027.md),
+written 2026-12-21, takes over on 2027-01-01.
 
 ## Where things stand
 
