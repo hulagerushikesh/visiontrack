@@ -76,17 +76,21 @@ pages for IEEE ITSC 2027:
 
 The current draft was written with an AI assistant from the project's records,
 and the owner checked it. Under the ITSC rule it **cannot be submitted as it
-is**. The acknowledgment currently says AI was used "for coding and editing".
-That short wording was suggested on 2026-12-20 and understates what happened,
-because the text itself was drafted with AI. It must match what actually
-happened before anything is made public.
+is**. The acknowledgment approved on 2026-12-20 said AI was used "for coding
+and editing" and that the author verified all results. That wording was
+suggested by Claude and understated what happened: the text itself was drafted
+with AI, and the numbers were checked against the result files by the AI, not
+by the author. Because the repository is public, the draft was already public,
+so the acknowledgment was **corrected on 2026-12-21** to say AI was used to
+write the code, to draft and edit the text, and to check the numbers, and that
+the author reviewed the paper and is responsible for it.
 
 ### Owner decision D1, by 2027-01-05
 
 | | Path 1: the owner rewrites | Path 2: keep the AI-drafted text |
 |---|---|---|
 | What happens | The owner rewrites the paper in their own words. The numbers, tables, figures and code stay. AI is used only for grammar, spelling and checking numbers against the result files | The acknowledgment changes to say the text was drafted with AI. Nothing else changes |
-| Acknowledgment | "Editing" becomes accurate | Says "drafting and editing" |
+| Acknowledgment | Changes to say AI was used for code, number checks and light editing of grammar and spelling | Stays as corrected on 2026-12-21 |
 | arXiv | Early February, with the rewritten version | End of January, as planned |
 | ITSC 2027 | Submit by 22 February, a week before the deadline | Not eligible. Another venue is chosen whose rules allow AI-drafted text with disclosure; to be checked before choosing |
 | Cost | About two to three weeks of the owner's evenings. If accepted: the registration fee (not yet published) and possibly travel to Boston, both decided before submitting | No new cost now |
