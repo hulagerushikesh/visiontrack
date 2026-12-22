@@ -106,7 +106,17 @@ off. % Checked in the CVF PDF, 2026-12-20, Sec. 3 and 4.
 GIAOTracker~\cite{du2021giaotracker} scales the noise with detection
 confidence on drone video. UncertaintyTrack~\cite{lee2024uncertaintytrack}
 replaced the fixed noise with the detector's own uncertainty on road scenes
-and found the effect about neutral. A search of about 30 web queries, nine
+and found the effect about neutral. Two vehicle trackers change other parts of
+the pipeline. FastTracker~\cite{hashempoor2025fasttracker} adds
+occlusion-aware re-identification and road-structure-aware track refinement,
+and releases a benchmark of urban CCTV video. Kornfeld
+\emph{et al.}~\cite{kornfeld2024kalman} keep the Kalman state in world
+coordinates and map it to image boxes through the measurement model, so
+association happens in physical space rather than in the image. Neither
+compares the gate on and off in the parts we read.
+% Added 2026-12-22. FastTracker: arXiv abstract and v5 HTML read in part (the
+% tail was cut). Kornfeld et al.: DLR eLib abstract only; full text not read.
+A search of about 30 web queries, nine
 tracker code bases' issue trackers and the papers above found no published
 test on image boxes that switches the gate off for vehicles with all else
 fixed. Some publishers blocked automated reading, so a small test in a
@@ -508,6 +518,8 @@ reviewed the paper and is responsible for its content.
 \bibitem{liu2020counting} Z.~Liu, W.~Zhang, X.~Gao, H.~Meng \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
 \bibitem{du2021giaotracker} Y.~Du \emph{et al.}, ``GIAOTracker: A comprehensive framework for MCMOT with global information and optimizing strategies in VisDrone 2021,'' arXiv:2202.11983, 2021.
 \bibitem{lee2024uncertaintytrack} C.~W.~Lee and S.~L.~Waslander, ``UncertaintyTrack: Exploiting detection and localization uncertainty in multi-object tracking,'' in \emph{Proc. IEEE ICRA}, 2024, arXiv:2402.12303.
+\bibitem{hashempoor2025fasttracker} H.~Hashempoor and Y.~D.~Hwang, ``FastTracker: Real-time and accurate visual tracking,'' arXiv:2508.14370, 2025 (preprint).
+\bibitem{kornfeld2024kalman} N.~Kornfeld, A.~Leich and M.~Roth, ``Kalman filtering aspects in camera and deep learning based tracking for traffic monitoring,'' in \emph{Proc. 27th Int. Conf. Information Fusion (FUSION)}, Venice, Italy, 2024, pp.~1--8, doi:10.23919/FUSION59988.2024.10706402.
 \bibitem{ge2021yolox} Z.~Ge, S.~Liu, F.~Wang, Z.~Li and J.~Sun, ``YOLOX: Exceeding YOLO series in 2021,'' arXiv:2107.08430, 2021.
 \end{thebibliography}
 
