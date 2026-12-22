@@ -85,12 +85,23 @@ so the acknowledgment was **corrected on 2026-12-21** to say AI was used to
 write the code, to draft and edit the text, and to check the numbers, and that
 the author reviewed the paper and is responsible for it.
 
+On **2026-12-22** the owner found that wording read as if they had only
+reviewed the paper, and approved a reworded version in the standard form. The
+facts are the same. The Reproducibility section now says the author developed
+the code using an AI coding assistant (Claude, Anthropic), because Elsevier
+asks for AI use in code to be stated where the code is described. The
+Acknowledgment now uses Elsevier's declaration template: the author used Claude
+to draft the text of all sections and to check the numbers, then reviewed and
+edited the content and takes full responsibility. It names the system and says
+which sections and how much, as IEEE requires. arXiv requires such use to be
+reported and forbids listing AI as an author.
+
 ### Owner decision D1, by 2027-01-05
 
 | | Path 1: the owner rewrites | Path 2: keep the AI-drafted text |
 |---|---|---|
 | What happens | The owner rewrites the paper in their own words. The numbers, tables, figures and code stay. AI is used only for grammar, spelling and checking numbers against the result files | The acknowledgment changes to say the text was drafted with AI. Nothing else changes |
-| Acknowledgment | Changes to say AI was used for code, number checks and light editing of grammar and spelling | Stays as corrected on 2026-12-21 |
+| Acknowledgment | Changes to say AI was used for code, number checks and light editing of grammar and spelling | Stays as reworded on 2026-12-22 |
 | arXiv | Early February, with the rewritten version | End of January, as planned |
 | ITSC 2027 | Submit by 22 February, a week before the deadline | Not eligible. Another venue is chosen whose rules allow AI-drafted text with disclosure; to be checked before choosing |
 | Cost | About two to three weeks of the owner's evenings. If accepted: the registration fee (not yet published) and possibly travel to Boston, both decided before submitting | No new cost now |
