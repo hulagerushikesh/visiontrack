@@ -2,7 +2,7 @@
 
 Prepared 2026-12-22 for **Path 1** of decision D1 in the
 [January plan](PLAN_JANUARY_2027.md#owner-decision-d1-by-2027-01-05), where the
-owner rewrites [the paper](../paper/visiontrack-gate.tex) in their own words.
+owner rewrites [the paper](https://github.com/hulagerushikesh/visiontrack/blob/main/paper/visiontrack-gate.tex) in their own words.
 It lists, section by section, the facts and numbers the paper rests on, each
 with the record it comes from. **Entries are short notes, not paper
 sentences**, so the wording in the paper is the owner's own. Where a note still
