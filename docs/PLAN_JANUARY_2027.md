@@ -115,7 +115,7 @@ Both paths keep the same evidence and the same limits. Neither adds a test.
 | 2026-12-31 | Apply the venue reading above and record it here | Claude |
 | By 2027-01-05 | Choose Path 1 or Path 2 | Owner |
 | Early January | Create an arXiv account and ask for an endorsement for computer vision. Claude fills in the request to López-Sastre, with Yuqiang Lin as backup | Owner sends |
-| 2–25 January | Path 1: rewrite section by section, with Claude checking each number. Path 2: read the paper closely | Owner |
+| 2–25 January | Path 1: rewrite section by section from the [fact sheet](GATE_PAPER_FACT_SHEET.md), with Claude checking each number. Path 2: read the paper closely | Owner |
 | By about 25 January | One outside reader, chosen by the owner | Owner asks |
 | End of January (Path 2) or early February (Path 1) | Post to arXiv, send the paper to the SVMOT author, then the approved LinkedIn post | Owner |
 | By 22 February (Path 1 only) | Submit to ITSC 2027 after the owner decides on the registration cost | Owner |
