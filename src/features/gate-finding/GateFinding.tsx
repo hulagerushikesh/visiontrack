@@ -42,7 +42,7 @@ function Doc({ href, children }: { href: string; children: ReactNode }) {
 
 const stats = [
   ["4 of 4", "traffic datasets had fewer missed vehicles with the gate off"],
-  ["3 of 4", "passed the decision rule written before the data was opened"],
+  ["3 of 4", "passed the decision rule written before the test was run"],
   ["180", "crossings the gate cost in the official ByteTrack code, against 192 in VisionTrack"],
   ["71 of 556", "crossings still lost when the tracker was given human-checked boxes"],
 ] as const
@@ -65,7 +65,7 @@ export default function GateFinding() {
       <div className="soft-grid absolute inset-0 opacity-70" />
       <div className="orb -left-56 -top-56 bg-indigo-300/35" /><div className="orb -right-48 top-4 bg-cyan-200/45" />
       <div className="relative mx-auto max-w-5xl">
-        <div className="flex flex-wrap items-center gap-3 font-mono text-[10px] font-semibold uppercase tracking-[.16em] text-indigo-600"><span className="rounded-full border border-indigo-100 bg-white/75 px-3 py-1.5">Research finding</span><span>Fixed traffic cameras</span><span>·</span><span>Updated 20 December 2026</span></div>
+        <div className="flex flex-wrap items-center gap-3 font-mono text-[10px] font-semibold uppercase tracking-[.16em] text-indigo-600"><span className="rounded-full border border-indigo-100 bg-white/75 px-3 py-1.5">Research finding</span><span>Fixed traffic cameras</span><span>·</span><span>Updated 23 December 2026</span></div>
         <h1 className="mt-8 max-w-4xl text-balance text-5xl font-semibold leading-[1.02] tracking-[-.055em] text-slate-950 sm:text-7xl">A motion gate tuned for pedestrians <span className="gradient-text">loses vehicles.</span></h1>
         <p className="mt-8 max-w-3xl text-pretty text-xl leading-9 text-slate-600">Many trackers inherit one safety check from pedestrian tracking. On four public traffic-camera datasets, switching it off meant <strong className="font-semibold text-slate-900">fewer vehicles missed at the counting line</strong> every time. Here is what was tested, what held up, and what it does not show.</p>
         <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500"><span className="flex items-center gap-2"><Lock className="size-4 text-indigo-500" />Rules fixed before each test</span><span className="flex items-center gap-2"><FlaskConical className="size-4 text-sky-500" />Replicated in a second tracker</span><span className="flex items-center gap-2"><TrendingDown className="size-4 text-amber-500" />The test that failed is reported too</span></div>
@@ -84,7 +84,7 @@ export default function GateFinding() {
 
         <section aria-labelledby="tests" className="mt-16">
           <SectionHeading id="tests" label="Four tests, rules first">Fewer misses on all four, a pass on three</SectionHeading>
-          <p>Each test counted vehicles crossing a line and compared them one by one with crossings from human-checked labels. Before each dataset was opened, the counting line, the matching rule and the pass/fail rule were written down and committed publicly. A pass needed fewer missed vehicles, only a small rise in false counts, and no camera, sequence or block of frames getting worse by more than a small amount fixed in advance.</p>
+          <p>Each test counted vehicles crossing a line and compared them one by one with crossings from human-checked labels. Before each test was run, the counting line, the matching rule and the pass/fail rule were written down and committed publicly. A pass needed fewer missed vehicles, only a small rise in false counts, and no camera, sequence or block of frames getting worse by more than a small amount fixed in advance.</p>
           <Table label="Four frozen line-crossing tests, gate on versus gate off">
             <thead><tr><Th>Dataset</Th><Th right>Vehicles crossing</Th><Th right>Missed: on → off</Th><Th right>False: on → off</Th><Th>Verdict</Th></tr></thead>
             <tbody>
@@ -116,6 +116,7 @@ export default function GateFinding() {
           <ul className="list-disc space-y-2 pl-5">
             <li><strong>Busy junctions are untested.</strong> All views are elevated roads with mostly straight traffic. Turning traffic is where the gate may help, and no public junction dataset with complete labels and suitable terms was available.</li>
             <li><strong>One tracker family, mainly one detector.</strong> Both trackers are ByteTrack-style, and a smaller detector shrank the benefit.</li>
+            <li><strong>Some SVMOT video had been seen before.</strong> Short clips from eight of its nine test sequences were opened for earlier checks, a week before its rules were written. In the frames after those clips, misses still fell from 16 to 1 of 74. <Doc href="docs/SVMOT_GATE_TEST_PROTOCOL.md#correction-2026-12-23">Correction and split result</Doc>.</li>
             <li><strong>Small tests, no error bars.</strong> Each test has 99 to 502 crossings. The consistency across datasets matters more than any single gap.</li>
             <li><strong>Pedestrians are unaffected, not helped.</strong> On MOT17 the change was negligible (HOTA 47.78 → 47.97).</li>
           </ul>

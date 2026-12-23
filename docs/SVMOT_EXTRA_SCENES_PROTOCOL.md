@@ -1,5 +1,11 @@
 # SVMOT extra-scenes check — frozen protocol
 
+> **Correction, 2026-12-23.** Two of these 16 sequences were not unopened:
+> frames 151–270 of `seq_14` and `seq_15` had been opened on 2026-11-14, and
+> gate comparisons had run on them and on four of the five sequences left out.
+> The rules, counts and verdict are unchanged. Details are
+> [at the end](#correction-2026-12-23). The frozen text is left as it was written.
+
 **Frozen 2026-12-15, before any file from these 16 sequences has been
 downloaded or opened.** Any later change must be a dated amendment written
 before the first detector run. After that run, no rule may change.
@@ -236,3 +242,30 @@ accept a small error that looks plausible. Any such leftover could favour one
 variant over another, and its size and direction are unknown. This rests on the
 author's statement; the annotation guidelines and the dataset paper are not
 public yet.
+
+## Correction, 2026-12-23
+
+This protocol said that its 16 sequences were unopened, that no tracker
+comparison had run on any training sequence, and that nothing had been counted
+or tracked on the five sequences left out. The owner's local notes show
+otherwise. On 2026-11-14:
+
+- **`seq_14` and `seq_15`:** frames 151–270 of each, with labels, were opened
+  and used in small gate comparisons.
+- **`seq_01`, `seq_04`, `seq_17` and `seq_20`** (left out here) were also
+  tracked and counted in small checks, some of which compared gates.
+
+The [first SVMOT test](SVMOT_GATE_TEST_PROTOCOL.md#correction-2026-12-23) had
+the same problem, and its correction explains how it happened.
+
+**Does the result depend on the two sequences? No.** Both had zero missed
+crossings with the gate on and with it off, so leaving them out changes no
+count of misses:
+
+| Sequences | Reference | Missed: on → off | False: on → off |
+|---|---:|---:|---:|
+| All 16, as published | 457 | 82 → 19 | 5 → 2 |
+| The 14 never opened before | 442 | 82 → 19 | 5 → 2 |
+
+This check was always extra evidence only, and stays so. Counts:
+[`experiments/svmot_prior_use_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_prior_use_v1_result.json).
