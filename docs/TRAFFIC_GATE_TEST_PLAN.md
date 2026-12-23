@@ -23,6 +23,11 @@ no earlier comparison has touched, without hurting identities?
 | GRAM-RTM Urban1 frozen test, two-way street (2026-11-30) | 169 → 112 of 272; ID switches 2,694 → 2,212 | Gate off supported and preferred; aspect-free gate no harm. No turning crossings, so turning stays untested ([record](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30)) |
 | MOT17 val-half, pedestrians | HOTA 47.78 → 47.97, ID switches 190 → 185 | Pedestrian guard passes for both candidates |
 
+*Correction, 2026-12-23: parts of the SVMOT test sequences had been opened
+before that test's rules were frozen, so SVMOT does not count as an unused
+source below. Its counts and verdict stand
+([details](SVMOT_GATE_TEST_PROTOCOL.md#correction-2026-12-23)).*
+
 The direction is consistent: the default gate, tuned for slow pedestrians,
 stops tracks from confirming on fast near-camera vehicles. But every frame of
 RoundaboutHD and GRAM-RTM M-30/M-30-HD has now been seen by a comparison, so

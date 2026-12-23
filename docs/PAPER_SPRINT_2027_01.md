@@ -34,7 +34,10 @@ way, the claim narrows and the paper says so.
 ## The six studies
 
 Each one is limited to a day. Every rule and prediction is committed before its
-run, and every result is reported, whichever way it falls. All six use data
+run, and every result is reported, whichever way it falls. Every protocol starts
+with what had already been seen of its data, after a search of the local folders
+as well as the public records
+([why](GATE_PAPER_REVIEW.md#the-habit-that-let-this-through)). All six use data
 already on the laptop: **no download and no cost.**
 
 ### S1. Second detector on the hard scenes (must do)
@@ -46,6 +49,10 @@ already on the laptop: **no download and no cost.**
   [motorway check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md).
 - **Compute:** that check took 6 minutes for 16,910 frames. A 20-frame timing
   comes first here too, because SVMOT's frames are larger.
+- **Already known:** on 2026-11-14 this detector ran on short clips of ten of
+  these 25 sequences. Gate off changed no count on the two clips where it was
+  tried. The aspect-free gate changed none on 12 lines fixed in advance. The
+  protocol must say so.
 - **Why first:** it is the result most likely to weaken the paper. If the gain
   disappears, the abstract must say the finding depends on the detector.
 
@@ -65,7 +72,8 @@ already on the laptop: **no download and no cost.**
   [frozen protocol](VEHICLE_MOTION_SETTINGS_CONFIRMATION_PROTOCOL.md):** at
   least half of that gain, false crossings within the usual allowance, and ID
   switches no more than 10% above gate on.
-- **Limit:** new scenes, but not a new dataset. It does not replace the partner
+- **Limit:** scenes new to this fix, though short clips of two of the 16 were
+  opened in November; and not a new dataset. It does not replace the partner
   venue test, which stays paused.
 
 ### S3. Results by camera, with a range (must do)
@@ -107,7 +115,11 @@ already on the laptop: **no download and no cost.**
   further apart? This one can go either way.
 - **Method:** keep every second, third and sixth frame of SVMOT (30 frames a
   second), so the saved detections give 15, 10 and 5. The labelled crossings
-  are recounted at each rate.
+  are recounted at each rate. Every starting frame is run, not only the first.
+- **Already known:** a small check on 2026-11-14, on three other clips, saw no
+  clear growth in the gate's cost at lower rates. On one clip it cost three
+  crossings at the original 10 frames a second and two or three at 5. On the
+  other two it changed one crossing at most, in either direction.
 
 **Cut order if time runs short:** S6 first, then S5, then S4. S1, S2 and S3
 stay.
@@ -176,6 +188,12 @@ checking every number, the figures and the arXiv files.
 | **Mon 11 – Tue 12 Jan** | Answer any arXiv question | Spare time for a late submission | Paper live |
 | **Wed 13 Jan** | **Owner posts on LinkedIn**, and sends the paper to the SVMOT author | Watch for questions about the code | Posted |
 | Thu 14 – Fri 15 Jan | Answer comments. Spare days | | |
+
+**Progress, 2026-12-23.** Day 1's work was done a day early: the SVMOT test was
+rerun and matched every published count and output hash, and the
+[hostile review](GATE_PAPER_REVIEW.md) found three wrong statements in the
+draft, now corrected. Still open from day 1: the owner's own objections, the
+arXiv account and the endorsement request.
 
 ## Dates that cannot slip
 

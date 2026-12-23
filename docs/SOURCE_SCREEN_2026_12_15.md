@@ -15,7 +15,7 @@ which is unchanged. Sources judged in the
 | Item (from the rule) | [I24-3D](https://github.com/I24-MOTION/I24-3D-dataset) (Nashville, USA) | [SVMOT](https://zenodo.org/records/19468203) training scenes |
 |---|---|---|
 | 1. Written terms | unknown: the I-24 MOTION data agreement allows free academic use, but its page does not name I24-3D | met: CC BY-NC 4.0 |
-| 2. Fixed cameras, untouched footage | met: pole-mounted motorway cameras, never used here | met for 16 of 21 sequences; 5 were looked at earlier |
+| 2. Fixed cameras, untouched footage | met: pole-mounted motorway cameras, never used here | met for 14 of 21 sequences; 7 were looked at earlier (corrected 2026-12-23: this said 16 and 5) |
 | 3. Every vehicle labelled, by or checked by people | in part: every visible vehicle, by hand or checked by hand, but as 3D boxes that must be projected into the image | unknown: the release does not say how labels were made |
 | 4. At least 10 clips, 3 sites, 200 crossings | unknown: about 50 camera clips of 60 to 90 seconds on 3 poles; crossings not counted | unknown: 16 clips from 4 scenes; crossings not counted |
 | 5. Frame rate | met: 30 | met: 30 |

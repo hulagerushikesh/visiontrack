@@ -1,5 +1,12 @@
 # SVMOT motion-gate test — frozen protocol
 
+> **Correction, 2026-12-23.** Two statements below are wrong: that no
+> test-scene file had been opened before this protocol, and that SVMOT was an
+> unused venue. Short clips from eight of the nine test sequences had been
+> opened on 2026-11-14. The rules, counts and verdict are unchanged. Details and
+> a split of the result are [at the end](#correction-2026-12-23). The frozen text
+> is left as it was written.
+
 **Frozen 2026-11-22, before any SVMOT test-scene file is downloaded or
 opened.** This is the second venue in the
 [traffic gate test plan](TRAFFIC_GATE_TEST_PLAN.md), chosen by the owner. It
@@ -177,3 +184,68 @@ The frozen plan names UA-DETRAC as the partner venue for a default-change
 proposal, so on its own this result cannot back one. The aspect-free gate
 passed only at the edge of its false-crossing limit. Both scenes are elevated
 views of mostly straight roads, so turning traffic is still untested.
+
+## Correction, 2026-12-23
+
+**What was wrong.** This protocol said that no test-scene member had been
+opened. That was true of the project's public records, but not of the owner's
+laptop. On 2026-11-14, eight days before the rules were frozen, short clips
+from eight of the nine test sequences were range-read for local diagnostics.
+The local notes of those checks were not searched when the protocol was
+written. The error was found while reviewing the paper as a hostile reader
+would.
+
+**What had been opened.** 1,058 of the 8,250 test frames (13%), none later than
+frame 300, with their label files. Only `seq_25_morning` was untouched.
+
+| Sequence | Frames opened | Gate comparison made on 2026-11-14 |
+|---|---|---|
+| seq_22_morning | 1–300 | Gate off, and aspect-free gate |
+| seq_23_morning | 151–270 | Gate off, and aspect-free gate |
+| seq_24_morning | 151–270 | Aspect-free gate |
+| seq_26_evening | 170–265 | Gate off, and aspect-free gate |
+| seq_27_evening | 155–245 | Aspect-free gate |
+| seq_28_evening | 10–100 | Aspect-free gate |
+| seq_29_evening | 151–270 | Gate off, and aspect-free gate |
+| seq_30_evening | 151–270 | Aspect-free gate |
+
+Those checks used other counting lines. Most used the small YOLOX-nano
+detector; sequences 23 and 29 also used YOLOX-X.
+
+**What they showed.** Switching the gate off recovered no crossing in any of
+the four sequences where it was tried, and added one false crossing on
+`seq_29`. The aspect-free gate recovered two crossings and lost one on 29 lines
+chosen from earlier output, and changed nothing on the other lines. So the early look gave no reason to
+expect the result below, but it did mean the test was not blind.
+
+**Does the result depend on those clips?** The finished run was replayed from
+its saved detections, matched every published count and output hash, and was
+then split at frame 300. **This split was chosen after seeing the result, so it
+is a check and not a new test.**
+
+| Part of the nine sequences | Reference | Missed: on → off | False: on → off |
+|---|---:|---:|---:|
+| Frames 1–300, partly seen before | 25 | 7 → 3 | 2 → 2 |
+| After frame 300, never opened before | 74 | **16 → 1** | 0 → 0 |
+| All frames, as published | 99 | 23 → 4 | 2 → 2 |
+
+The gain is as strong in the part nobody had looked at.
+
+**What changes.**
+
+- The rules were frozen before the run, but not before any look at the data.
+  The paper, the site and the fact sheet now say so.
+- SVMOT does not meet the traffic plan's demand for an unused source, so it
+  cannot count as one in any default-change proposal. The default has not
+  changed, and this test was already not enough on its own to change it.
+- The aspect-free gate was first tried on short SVMOT clips, so its result here
+  is not fresh.
+
+**What does not change.** Every rule, count, verdict and published number.
+
+Runner: `experiments/svmot_prior_use.py`. Counts:
+[`experiments/svmot_prior_use_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/svmot_prior_use_v1_result.json).
+
+**So it does not happen again:** every new protocol now starts with a search of
+the local folders, as well as the public records, for earlier use of the same
+data.

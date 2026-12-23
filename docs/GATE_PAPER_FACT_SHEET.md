@@ -23,7 +23,7 @@ rule, default, verdict or published number.
   does not suggest wording.
 - The tables, the two figures and the bibliography entries are built from the
   records and code, so they stay as they are.
-- **One wording to fix while rewriting** is listed at the end.
+- **One wording to keep right while rewriting** is listed at the end.
 
 ## Title
 
@@ -37,7 +37,7 @@ rule, default, verdict or published number.
 - The question: does it help or harm vehicle counting on fixed traffic cameras?
 - The method: one ByteTrack-style tracker; only the gate switched off; directed
   line crossings counted against human-labelled trajectories; rules frozen
-  before each dataset was opened.
+  before each run (corrected 2026-12-23; see section 3).
 - The four results (missed crossings, gate on → off):
   - GRAM-RTM motorway: 30 → 24.
   - SVMOT: 23 → 4.
@@ -74,7 +74,7 @@ rule, default, verdict or published number.
   how many vehicle crossings are missed?
 - Five contributions:
   1. Four frozen tests. Each froze its line, matching rule and decision rule
-     before the data was opened. Three support gate off and one does not; all
+     before its run. Three support gate off and one does not; all
      four are reported at equal weight.
   2. A replication in the official ByteTrack code.
   3. A labelled-box check with uniform and with original scores.
@@ -184,8 +184,9 @@ Source: the four test protocols above, and the
   - Gate on is the default.
   - Gate off skips only the gate test; everything else is unchanged.
   - Aspect-free gate: drops a from the gate, leaving 3 degrees of freedom and a
-    limit of 7.8147. It was developed on RoundaboutHD, so it is fresh only on
-    the other datasets.
+    limit of 7.8147. It was first tried on short SVMOT clips and then developed
+    on RoundaboutHD, so only its GRAM-RTM results are fully fresh (corrected
+    2026-12-23).
 - **Detections:**
   - GRAM-RTM and SVMOT: one pinned YOLOX-X [ge2021yolox] at 640-pixel input,
     confidence floor 0.1, the four COCO vehicle classes.
@@ -222,6 +223,18 @@ Source: the four test protocols above, and the
     history dates every rule.
   - Every variant ran twice per sequence, and both runs gave byte-identical
     output.
+- **What had been seen before** (added 2026-12-23,
+  [correction](SVMOT_GATE_TEST_PROTOCOL.md#correction-2026-12-23)):
+  - Rules came before each run, not always before any look at the data.
+  - RoundaboutHD's fourth camera, c002, showed the effect first: 53 → 6 missed
+    of 93. It is not one of the three tested cameras.
+  - SVMOT: 1,058 of 8,250 test frames, from eight of nine sequences, none after
+    frame 300, opened a week before the rules.
+  - SVMOT after frame 300: 16 → 1 missed of 74, false 0 → 0 (split made after
+    the result).
+  - GRAM-RTM and Urban1: only label completeness had been checked.
+  - Aspect-free gate: first tried on short SVMOT clips, then developed on
+    RoundaboutHD. Only its GRAM-RTM results are fully fresh.
 
 ## 4. Results
 
@@ -407,8 +420,12 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - The aspect-free gate sits between the two: with labelled boxes on SVMOT it
     missed 12, against 76 with the gate and 5 without; on Urban1, 143 against
     169 and 112.
-  - Untested ideas: an aspect noise relative to the box, or a minimum position
-    allowance in pixels for small vehicles.
+  - Two ideas tried in development only, with no frozen test yet
+    ([record](VEHICLE_MOTION_SETTINGS_DEVELOPMENT.md)):
+    - aspect noise scaled with the box's own ratio: 109 of the 126 crossings
+      gate off gains on RoundaboutHD and SVMOT; in replays on GRAM-RTM, 35 of
+      57 on Urban1 and 1 of 6 on the motorway;
+    - a minimum position allowance in pixels: no crossing changed.
 - **Removing the gate can expose the counter.**
   - The RoundaboutHD failure was one wobbling track, and RoundaboutHD was the
     only test with the plain counter.
@@ -469,11 +486,11 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
 - **Thanks, if wanted:** for example, the SVMOT authors for the labelled-box
   suggestion. That is the owner's choice.
 
-## One wording to fix while rewriting
+## One wording to keep right while rewriting
 
 - **The aspect-free gate is said to have "never" done better than gate off.**
-  The current draft says this in section 4, under "The aspect-free gate". It is
-  true for every YOLOX-X run.
+  The draft said this in section 4, under "The aspect-free gate", until
+  2026-12-23. It is true for every YOLOX-X run.
 - **One run is an exception.** With the second detector (YOLOX-nano) on the
   motorway pair, the aspect-free gate missed 25 crossings and gate off missed
   26. The aspect-free gate was preferred there under that protocol's rule
