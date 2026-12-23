@@ -5,6 +5,11 @@ before that day's answers are known. Window: **2027-01-01 to 2027-01-31**, with
 the paper steps running on to the conference deadline of **1 March 2027**. It
 follows the [December plan](PLAN_DECEMBER_2026.md), which ends on 2026-12-31.
 
+**Changed 2026-12-23:** the owner wants the paper out in the week of 11 to 15
+January. The [two-week paper sprint](PAPER_SPRINT_2027_01.md) replaces the paper
+dates and the "no run is planned" line below. The 31 December reading, the
+dataset replies and the ITSC deadline are unchanged.
+
 ## Where things stand
 
 - **Four frozen traffic tests are done.** Switching the motion gate off cut

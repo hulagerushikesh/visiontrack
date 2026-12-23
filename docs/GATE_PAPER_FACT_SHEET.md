@@ -127,7 +127,10 @@ Source for the search and the gate papers:
   - Kalman state in world coordinates, mapped to image boxes through the
     measurement model;
   - association in physical space;
-  - only the abstract was read, not the full text.
+  - full text searched 2026-12-23: squared Mahalanobis gate in world
+    coordinates; SORT's static aspect ratio named as a pedestrian assumption; no
+    gate on/off comparison found. The current draft was written from the abstract
+    only.
 - **The search:** about 32 web searches, the issue trackers of nine tracker
   code bases, and the papers above.
   - It found no published test on image boxes that switches the gate off for

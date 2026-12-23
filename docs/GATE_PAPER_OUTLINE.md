@@ -87,6 +87,9 @@ Extra evidence, reported but not counted in the three-of-four tally:
 
 ## Timeline, set 2026-12-18
 
+**Replaced 2026-12-23** by the [two-week paper sprint](PAPER_SPRINT_2027_01.md),
+which adds six short studies and aims for the week of 11 January.
+
 A target, not a promise. The owner posts and submits; nothing is sent to arXiv
 or a conference by anyone else.
 
