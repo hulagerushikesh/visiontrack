@@ -75,6 +75,9 @@ already on the laptop: **no download and no cost.**
 - **Limit:** scenes new to this fix, though short clips of two of the 16 were
   opened in November; and not a new dataset. It does not replace the partner
   venue test, which stays paused.
+- **Rules written 2026-12-24, five days early:**
+  [protocol](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md). It adds a second look with
+  the smaller detector's saved boxes. The fix has not been run.
 
 ### S3. Results by camera, with a range (must do)
 
