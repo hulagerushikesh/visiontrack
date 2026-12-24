@@ -462,16 +462,27 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - In official ByteTrack the cut is more than 85% on both (Urban1 87%, SVMOT
     92%).
   - Each break near the line: a chance of a miss or a double count.
-- **A narrower fix is only partial.**
+- **A fix that keeps the gate works on some roads.**
   - The aspect-free gate sits between the two: with labelled boxes on SVMOT it
     missed 12, against 76 with the gate and 5 without; on Urban1, 143 against
     169 and 112.
-  - Two ideas tried in development only, with no frozen test yet
-    ([record](VEHICLE_MOTION_SETTINGS_DEVELOPMENT.md)):
-    - aspect noise scaled with the box's own ratio: 109 of the 126 crossings
-      gate off gains on RoundaboutHD and SVMOT; in replays on GRAM-RTM, 35 of
-      57 on Urban1 and 1 of 6 on the motorway;
-    - a minimum position allowance in pixels: no crossing changed.
+  - **Scaled aspect noise** (the allowed shape change grows with the box's own
+    ratio; one number, 0.3):
+    - chosen on RoundaboutHD and the SVMOT test after their tests: 109 of the 126
+      crossings gate off gains ([record](VEHICLE_MOTION_SETTINGS_DEVELOPMENT.md));
+    - then rules fixed in advance on the 16 further SVMOT sequences, new to the
+      fix: **56 of 63**, 3 false crossings (gate on 5, gate off 2), 848 ID switches
+      (2,220 and 570)
+      ([result](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md#result-2026-12-24));
+    - the bar was half, and low: dropping the aspect term had already given 49;
+    - with YOLOX-nano boxes: 20 of 31, but 13 false crossings against 10;
+    - in replays on GRAM-RTM: 35 of 57 on Urban1 and 1 of 6 on the motorway, so 36
+      of 63;
+    - gate off had fewer total errors: 21 against 29 on the 16 sequences, 150
+      against 177 on GRAM-RTM. On the three RoundaboutHD test cameras they tied
+      at 28.
+  - **A minimum position allowance in pixels:** tried in development only; no
+    crossing changed.
 - **Removing the gate can expose the counter.**
   - The RoundaboutHD failure was one wobbling track, and RoundaboutHD was the
     only test with the plain counter.

@@ -10,7 +10,7 @@ paper on the same date. No rule, count, verdict or published number changed.
 | # | The objection | Is it fair? | What happens now |
 |---|---|---|---|
 | 1 | "You say the rules were frozen before the data was opened. Were they?" | **Yes, the claim was wrong for SVMOT** | Corrected today |
-| 2 | "You say you tested no fix, but your repository shows two" | **Yes, the sentence was wrong** | Corrected today; tested properly in S2 |
+| 2 | "You say you tested no fix, but your repository shows two" | **Yes, the sentence was wrong** | Corrected today; tested properly in S2, done 2026-12-24 |
 | 3 | "RoundaboutHD has four cameras. Where is the fourth?" | **Yes, it was never explained** | Disclosed today |
 | 4 | "Your gain nearly vanishes with a second detector" | Yes | S1 |
 | 5 | "The reference trackers do not use this gate, so who is affected?" | Partly | Related work, 4 January |

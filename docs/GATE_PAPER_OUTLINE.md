@@ -37,7 +37,9 @@ Extra evidence, reported but not counted in the three-of-four tally:
 recovered 108 crossings of 828, against 139 with YOLOX-X. The gain is
 [spread over all nine sites](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24):
 12.2 fewer missed crossings per 100, 95% range 5.0 to 19.7, computed after the
-results.
+results. A [fix that keeps the gate](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md#result-2026-12-24)
+recovered 56 of 63 crossings on the 16 SVMOT sequences, but only 36 of 63 in
+replays on GRAM-RTM.
 
 ## Sections, one paragraph each in the draft
 

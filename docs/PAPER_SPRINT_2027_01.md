@@ -77,7 +77,11 @@ already on the laptop: **no download and no cost.**
   venue test, which stays paused.
 - **Rules written 2026-12-24, five days early:**
   [protocol](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md). It adds a second look with
-  the smaller detector's saved boxes. The fix has not been run.
+  the smaller detector's saved boxes.
+- **Done 2026-12-24, six days early:** the prediction is confirmed on these
+  sequences. The fix recovered 56 of 63, with 3 false crossings, and gate off
+  stays preferred ([result](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md#result-2026-12-24)).
+  In the paper since the eighth draft.
 
 ### S3. Results by camera, with a range (must do)
 
