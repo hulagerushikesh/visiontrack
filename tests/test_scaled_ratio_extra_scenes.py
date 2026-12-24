@@ -1,5 +1,6 @@
 """The scaled-ratio fix on the extra SVMOT sequences: frozen bars, controls and reading."""
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -164,3 +165,17 @@ def test_any_difference_from_the_published_run_stops_before_the_fix(root, monkey
     monkeypatch.setattr(f, "twice", guarded)
     with pytest.raises(ValueError, match="differ"):
         f.replay_all(root, "yolox_x", with_fix=True)
+
+
+def test_recorded_result_follows_from_its_own_counts():
+    result = json.loads(Path("experiments/scaled_ratio_extra_scenes_v1_result.json").read_text())
+    again = f.read([{"detector": d, "sequences": s} for d, s in result["sequences"].items()])
+    again = json.loads(json.dumps(again))
+    for key in ("outcome", "against_expectation", "detectors_agree", "results"):
+        assert again[key] == result[key]
+    assert result["outcome"] == "confirmed"
+    assert result["against_expectation"] == "above what was expected"
+    recovered = {d: (r["prediction"]["recovered"], r["prediction"]["gate_off_gain"])
+                 for d, r in result["results"].items()}
+    assert recovered == {"yolox_x": (56, 63), "yolox_nano": (20, 31)}
+    assert {r["preferred"] for r in result["results"].values()} == {"gate_off"}

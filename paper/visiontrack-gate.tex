@@ -1,4 +1,4 @@
-% Sixth draft (spread over cameras and sites added), 2026-12-24. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Eighth draft (the scaled gate added), 2026-12-24. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -21,24 +21,24 @@ Pre-registered Line-Crossing Tests on Fixed Traffic Cameras}
 
 \begin{abstract}
 Many online multi-object trackers inherit a Kalman-filter motion gate that
-rejects detection--track pairings whose Mahalanobis distance exceeds a fixed
+rejects pairings whose Mahalanobis distance exceeds a fixed
 chi-square limit. It was designed with pedestrian video in mind; we ask
 whether it helps or harms vehicle counting on fixed traffic cameras. In one
 ByteTrack-style tracker we switch only this gate off and count line
 crossings against human-labelled trajectories, under rules frozen before each
 run. On three of four test sets (GRAM-RTM motorway, SVMOT and
-GRAM-RTM Urban1), switching the gate off reduced missed crossings (30 to 24,
+GRAM-RTM Urban1), this reduced missed crossings (30 to 24,
 23 to 4 and 169 to 112) within a prespecified false-count allowance. On the
 fourth (RoundaboutHD) misses fell from 69 to 22, but one camera
-gained one error, which its rule forbade. Three further
-checks repeated the loss. With SVMOT's labelled boxes in place of detections,
-the gate still cost 71 of 556 crossings. With a much smaller
+gained one error, which its rule forbade. With SVMOT's labelled boxes in place
+of detections, the gate still cost 71 of 556 crossings. With a much smaller
 detector on SVMOT and Urban1, switching it off recovered 108 of 828 crossings,
 against 139 with the main one; the gain held on Urban1 and roughly halved on
 SVMOT. In all, the gate cost our tracker 192 of 1,575 crossings, or 12.2 per 100
-(95\% range over nine sites, computed afterwards, 5.0 to 19.7), and cost the
-authors' official ByteTrack code 180. The refusals point to vehicle shape change
-and small, fast vehicles, which the noise settings do not accommodate. On
+(95\% range over nine sites, computed afterwards, 5.0 to 19.7), and cost
+official ByteTrack code 180. The refusals point to vehicle shape change
+and small, fast vehicles. Scaling its shape allowance recovered 56 of
+63 crossings on further SVMOT roads but 36 of 63 on GRAM-RTM. On
 MOT17 pedestrians the change was negligible. The evidence covers one tracker
 family, mainly one detector family and mostly straight roads; turning traffic is
 untested.
@@ -63,7 +63,7 @@ and change aspect ratio quickly as they approach and pass.
 
 We test one narrow question: \emph{in a ByteTrack-style tracker, does turning
 the motion gate off change how many vehicle line crossings are missed?} We make
-six contributions:
+seven contributions:
 \begin{itemize}
 \item Four line-crossing tests on public fixed-camera traffic data, each with
 its counting line, matching rule and decision rule frozen before its run
@@ -78,6 +78,8 @@ scores, showing that the loss does not need detector errors to occur
 (Section~\ref{sec:clean}).
 \item A decomposition of the gate's refusals that suggests why it fails on
 vehicles (Section~\ref{sec:why}).
+\item A gate with a scaled shape allowance, which recovered 89\% of the loss
+on further SVMOT roads and 57\% on GRAM-RTM (Section~\ref{sec:fix}).
 \item Released code, per-sequence results and hashes for every run; the
 datasets stay with their publishers.
 \end{itemize}
@@ -228,7 +230,7 @@ shows missed crossings as a share of the reference for every variant.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.85\textwidth]{gate-missed-by-test.png}
+\includegraphics[width=0.75\textwidth]{gate-missed-by-test.png}
 \caption{Missed crossings as a percentage of reference crossings (count in
 brackets). Left of the dashed line: the four frozen tests. Right: the SVMOT
 extra scenes and the labelled-box check, reported as supporting evidence only.
@@ -530,6 +532,32 @@ from RoundaboutHD and SVMOT (127 of 136 flagged). On GRAM-RTM it is absent (13
 of 65), so the losses there need another cause, possibly detector jitter on
 small vehicles.
 
+\section{A gate that allows for shape}
+\label{sec:fix}
+
+If the fixed aspect noise is one cause, a wider allowance for vehicles should
+recover crossings with the gate still on. We multiply every aspect-ratio noise
+term by $a/0.3$, which allows a car about five times as much change. The value 0.3 was chosen from three
+on the RoundaboutHD and SVMOT data after their tests, where it recovered 109 of
+the 126 crossings that gate off gained.
+
+We then froze a rule for the 16 further SVMOT sequences, on which this setting had
+never run: recover at least half of the 63 crossings that gate off gained, with
+limits on false crossings and ID switches. It recovered 56 and met both limits,
+with 3 false crossings (5 with the gate on, 2 off) and 848 ID switches (2,220 and
+570). The bar was low: we already knew that the aspect-free gate recovered 49
+there. With the YOLOX-nano detections it recovered 20 of 31, and its
+13 false crossings, against 10 with the gate on, were the most the rule allowed.
+
+The repair is weaker elsewhere. In replays on GRAM-RTM after its tests, the same
+setting recovered only 35 of 57 crossings on Urban1 and 1 of 6 on the motorway
+pair, which fits the finding above that shape is linked to the losses on SVMOT
+but not on GRAM-RTM. Gate off still made fewer errors in total, both there (150
+against 177) and on the 16 SVMOT sequences (21 against 29). A minimum position allowance in pixels, tried in
+development only, changed no crossing.
+% Added 2026-12-24. Record: docs/SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md and
+% experiments/scaled_ratio_extra_scenes_v1_result.json.
+
 \section{Discussion}
 \label{sec:discussion}
 
@@ -550,27 +578,15 @@ official ByteTrack code. For
 counting, each break near the line is a chance to miss the vehicle or count
 it twice.
 
-\textbf{A narrower fix is only partial.} The aspect-free gate sat between the
-two variants: on SVMOT with labelled boxes it missed 12 crossings against 76
-with the gate and 5 without, and on Urban1 143 against 169 and 112. We tried two
-further ideas on the RoundaboutHD and SVMOT data after their tests. Scaling the
-aspect noise with the box's own ratio recovered 109 of the 126 crossings that
-gate off gained there, but in replays on GRAM-RTM only 35 of 57 on Urban1 and 1
-of 6 on the motorway. A minimum position allowance in pixels changed no
-crossing. Neither has had a frozen test.
-
 \textbf{Removing the gate can expose the counter.} The RoundaboutHD camera that
 failed its rule did so because one gate-off track wobbled across the line three
 times in ten frames, and RoundaboutHD was the one test that used the plain
-counter. Practitioners who switch the gate off should pair it with a counter
-that cancels quick reversals or requires a track to stay on the new side for a
-few frames.
+counter. With the gate off, use a counter that cancels quick reversals or
+requires a track to stay on the new side for a few frames.
 
 \textbf{Freezing the rules mattered.} The RoundaboutHD rule allowed no camera
 to worsen at all. With a rule of ``no more than two'', as on the other tests,
-it would have passed, but we report it as fixed in advance. Writing the rules
-first also made the replication and clean-box checks yes-or-no questions
-rather than matters of interpretation.
+it would have passed, but we report it as fixed in advance.
 
 \section{Limitations}
 
@@ -603,8 +619,9 @@ On fixed traffic cameras, switching off a Kalman motion gate tuned for
 pedestrians reduced missed line crossings in all four pre-registered tests and
 met the frozen decision rule in three. The gate cost crossings again in the
 authors' official ByteTrack code and with a much smaller detector, and on SVMOT
-it did so even with labelled boxes. Added up by site, it cost crossings at all
-nine. Practitioners counting vehicles with a DeepSORT-style gate should check whether it refuses their vehicles, starting
+it did so even with labelled boxes. It cost crossings at all nine sites. Scaling the gate's shape allowance recovered 89\% of the loss on further
+SVMOT roads but 57\% on GRAM-RTM. Practitioners counting vehicles with a
+DeepSORT-style gate should check whether it refuses their vehicles, starting
 with the aspect-ratio component. Whether the gate helps at busy junctions, and
 whether the effect holds in other tracker families, remain open.
 
