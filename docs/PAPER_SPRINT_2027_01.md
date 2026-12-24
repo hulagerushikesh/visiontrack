@@ -168,11 +168,11 @@ checking every number, the figures and the arXiv files.
 
 | Date | Researcher | Developer | Done when |
 |---|---|---|---|
-| **Thu 24 Dec** | Read the paper as a hostile reviewer and list ten objections. **Create the arXiv account and send the endorsement request** | Rerun one finished SVMOT test (about 3 minutes) and match its published counts | Request sent; counts match |
+| **Thu 24 Dec** | Read the paper as a hostile reviewer and list ten objections. **Create the arXiv account** | Rerun one finished SVMOT test (about 3 minutes) and match its published counts | Account ready; counts match |
 | Fri 25 Dec | Light day: one hour of reading | Rest | |
 | **Sat 26 Dec** | S1: write the prediction and freeze the rules | S1: 20-frame timing, then the detector runs on SVMOT and Urban1 | Protocol merged before the comparison runs |
 | **Sun 27 Dec** | S1: read the result and decide what the abstract may claim | S3: write the camera and site resampling | S1 recorded; S3 table ready |
-| **Mon 28 Dec** | S4: work out by hand what a settled track allows | S4: code it, and draw the figure of person against car | Hand and code answers agree |
+| **Mon 28 Dec** | **Send the endorsement request.** S4: work out by hand what a settled track allows | S4: code it, and draw the figure of person against car | Hand and code answers agree |
 | **Tue 29 Dec** | S4: write down the predicted camera order, then compare. S2: freeze the rules | S4: count limit-breaking changes in the labels | S4 recorded; S2 protocol merged |
 | **Wed 30 Dec** | S2: read the result against its prediction | S2: run the fix on the 16 sequences, twice | S2 recorded |
 | **Thu 31 Dec** | S5: predict the curve's shape. Midpoint review: what is the paper's one sentence now? | S5: run five widths | S5 recorded; partner venue reading done |
@@ -192,14 +192,19 @@ checking every number, the figures and the arXiv files.
 **Progress, 2026-12-23.** Day 1's work was done a day early: the SVMOT test was
 rerun and matched every published count and output hash, and the
 [hostile review](GATE_PAPER_REVIEW.md) found three wrong statements in the
-draft, now corrected. Still open from day 1: the owner's own objections, the
-arXiv account and the endorsement request.
+draft, now corrected. Still open from day 1: the owner's own objections.
+
+**Progress, 2026-12-24.** The arXiv account exists. The owner moved the
+endorsement request from 24 to 28 December, so that it goes out with the S1
+result in the paper. S1 was started two days early: its rules are in the
+[S1 protocol](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md).
 
 ## Dates that cannot slip
 
-- **24 December: the endorsement request.** This is the biggest risk, because a
-  first-time author cannot submit without it, and people are away until about
-  6 January. No answer by 2 January: ask the backup endorser.
+- **28 December: the endorsement request** (first planned for the 24th). This is
+  the biggest risk, because a first-time author cannot submit without it, and
+  people are away until about 6 January. No answer by 4 January: ask the backup
+  endorser.
 - **4 January: results frozen.** A study that is unfinished by then goes into a
   later version.
 - **8 January: submit.** arXiv's daily cut-off is 14:00 US Eastern time, which
