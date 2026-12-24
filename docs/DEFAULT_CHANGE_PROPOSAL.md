@@ -169,7 +169,9 @@ check 1 and a separate C++ milestone.
   reran GRAM-RTM's motorway sequences with YOLOX nano. Gate off was again
   supported, but its gain shrank from six crossings to one, and the
   aspect-free gate edged ahead. Neither did harm. The size of the benefit
-  depends on the detector.
+  depends on the detector. *2026-12-24:* the same small detector on SVMOT and
+  Urban1 [supported gate off on all three sets](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24),
+  with 108 crossings recovered of 828, against 139 with YOLOX-X.
 - **Moving cameras.** Not tested by any venue.
 
 ## Owner decisions needed when the time comes

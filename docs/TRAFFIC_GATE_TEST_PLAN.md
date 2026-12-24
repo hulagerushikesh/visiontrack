@@ -21,6 +21,7 @@ no earlier comparison has touched, without hurting identities?
 | SVMOT frozen test, 9 sequences (2026-11-22) | 23 → 4 of 99; ID switches 583 → 244 | Gate off supported and preferred; aspect-free gate supported at its false-crossing limit |
 | SVMOT extra scenes, 16 sequences (2026-12-16), extra evidence only | 82 → 19 of 457; ID switches 2,220 → 570 | Gate off supported and preferred; aspect-free gate supported ([record](SVMOT_EXTRA_SCENES_PROTOCOL.md#result-2026-12-16)) |
 | GRAM-RTM Urban1 frozen test, two-way street (2026-11-30) | 169 → 112 of 272; ID switches 2,694 → 2,212 | Gate off supported and preferred; aspect-free gate no harm. No turning crossings, so turning stays untested ([record](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30)) |
+| Second detector on SVMOT and Urban1, YOLOX nano (2026-12-24), extra evidence only | 489 → 381 of 828; ID switches 1,708 → 801 | Gate off supported on all three sets. It recovered 108 crossings, against 139 with YOLOX-X. The gain held on Urban1 and roughly halved on SVMOT ([record](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)) |
 | MOT17 val-half, pedestrians | HOTA 47.78 → 47.97, ID switches 190 → 185 | Pedestrian guard passes for both candidates |
 
 *Correction, 2026-12-23: parts of the SVMOT test sequences had been opened

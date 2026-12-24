@@ -284,6 +284,17 @@ Source: the four test protocols above, and the
   - **Second detector** ([protocol](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md)):
     YOLOX-nano on the motorway pair. Gate off was supported again, but the gain
     shrank from 6 to 1, so the size of the effect depends on the detector.
+  - **Second detector on the hard scenes** ([protocol](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)):
+    YOLOX-nano on SVMOT (25 sequences) and Urban1, 828 crossings.
+    - Gate off supported on all three sets. Misses 489 → 381, so 108 recovered.
+      With YOLOX-X: 274 → 135, so 139.
+    - Split: Urban1 63 (YOLOX-X 57); SVMOT 45 (YOLOX-X 82). Quote both.
+    - False crossings 34 → 28; ID switches 1,708 → 801.
+    - Nano misses far more overall. Gate off removed 22% of its misses, against
+      51% of YOLOX-X's.
+    - The rules allow the abstract to say the cost appeared with both detectors
+      on the hard scenes, if both gains are given.
+    - Not a new venue: all these videos had been used before.
 - **Line placement** (fixed in advance, [GRAM-RTM protocol](GRAM_RTM_TEST_PROTOCOL.md)):
   - Sensitivity lines at 40% and 60% of the frame height.
   - Pooled misses 36 → 33 at 40%, and 38 → 30 at 60%.

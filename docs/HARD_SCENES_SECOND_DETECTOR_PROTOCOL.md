@@ -142,3 +142,83 @@ recorded so that it can be compared with the result.
 [`experiments/hard_scenes_second_detector.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/hard_scenes_second_detector.py),
 committed with this protocol and tested on made-up data. It calls the three
 earlier runners and swaps only the detector.
+
+## Result, 2026-12-24
+
+**Reading: holds.** Gate off was supported on all three sets. It recovered
+**108 crossings**, against 139 with YOLOX-X and a bar of 70. The owner's
+prediction, 70 or more, was right.
+
+Run once under the rules above, unchanged. All 22,700 SVMOT images and the
+Urban1 archive matched their download hashes first. The YOLOX-X control matched
+every published count on all three sets, and every tracker output hash on SVMOT.
+Detection took 62 minutes in two sessions (812,126 detections); the timing had
+predicted 60. Each variant ran twice with byte-identical output. Full numbers and
+detection hashes are in
+[`experiments/hard_scenes_second_detector_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/hard_scenes_second_detector_v1_result.json).
+
+Correct / false / missed crossings, and ID switches, with YOLOX-nano:
+
+| Set (reference) | Gate on | Gate off | Aspect-free gate |
+|---|---|---|---|
+| SVMOT test (99) | 60 / 6 / 39, 376 | 74 / 4 / 25, 184 | 74 / 5 / 25, 261 |
+| SVMOT extra (457) | 187 / 10 / 270, 744 | 218 / 7 / 239, 272 | 205 / 13 / 252, 380 |
+| Urban1 (272) | 92 / 18 / 180, 588 | 155 / 17 / 117, 345 | 121 / 20 / 151, 468 |
+| **Together (828)** | **339 / 34 / 489, 1,708** | **447 / 28 / 381, 801** | **400 / 38 / 428, 1,109** |
+
+Crossings recovered by gate off, with each detector:
+
+| Set | YOLOX-X | YOLOX-nano |
+|---|---:|---:|
+| SVMOT test | 23 → 4 (19) | 39 → 25 (14) |
+| SVMOT extra | 82 → 19 (63) | 270 → 239 (31) |
+| Urban1 | 169 → 112 (57) | 180 → 117 (63) |
+| **Together** | **274 → 135 (139)** | **489 → 381 (108)** |
+
+- **Gate off: supported on every set.** It also made fewer false crossings (34 →
+  28), and ID switches fell by more than half.
+- **Aspect-free gate: supported on SVMOT test and Urban1, no harm on SVMOT
+  extra.** It recovered 61 crossings, and false crossings rose from 34 to 38.
+- **Preference rule:** the aspect-free gate on both SVMOT sets, because gate off
+  was less than 10% better there in total errors (29 against 30, and 246 against
+  265). Gate off on Urban1 (134 against 171).
+
+**The gain is uneven.** The two halves of the total moved in opposite directions:
+
+- On **Urban1** the gain did not shrink (57 → 63).
+- On **SVMOT** it roughly halved (82 → 45). The extra scenes alone gave 31 of 63,
+  just under half. The bar was set on the total, so this does not change the
+  reading, but any text quoting 108 should give this split too.
+- Nano is a weak detector here. Even with the gate off it missed 381 of 828
+  crossings, against 135 for YOLOX-X. Gate off removed 22% of nano's misses and
+  51% of YOLOX-X's.
+
+**Could the detector see the vehicle?** Nano covered 643 of the 828 crossing
+vehicles, and YOLOX-X 803.
+
+| | Covered | Missed, gate on → off, covered | Missed, gate on → off, not covered |
+|---|---:|---:|---:|
+| YOLOX-X | 803 | 249 → 110 | 25 → 25 |
+| YOLOX-nano | 643 | 310 → 208 | 179 → 173 |
+
+In net counts, 102 of nano's 108 recovered crossings came from vehicles it could
+see. Most of the vehicles it could not see stayed missed either way.
+
+**Where the SVMOT gain went** (worked out after the result, so a description and
+not a test). Scene 2, one camera with 222 reference crossings, explains 29 of
+the 32 crossings by which the gain on the extra scenes fell. Nano covered only
+115 of its 222 vehicles and missed 198 with the gate on. YOLOX-X's gain there was
+46, and nano's was 17.
+
+**Against the November clips.** They pointed towards a small gain or none. They
+were too short to show this one.
+
+**Checked separately.** A second script worked out all six verdicts again from
+the saved counts and agreed. A fresh nano pass on 44 randomly chosen frames gave
+the same boxes as the saved ones.
+
+**What this allows.** By the frozen reading, the abstract may say that the gate
+cost crossings with both detectors on the hard scenes, giving both gains (139
+and 108 of 828). It still covers two sizes of one detector family, on videos used
+before. It changes no default and no published number. The partner-venue test and
+turning traffic remain open.

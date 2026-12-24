@@ -67,6 +67,8 @@ people tracking either.
   *2026-12-01:* a [second-detector check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)
   reran GRAM-RTM's motorway sequences with YOLOX nano. Gate off was again supported and did no
   harm, but its gain shrank from six crossings to one. The size of the benefit depends on the detector.
+  *2026-12-24:* on [SVMOT and Urban1](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24) the same small
+  detector recovered 108 crossings of 828 with the gate off, against 139 with YOLOX-X.
 
 ## What stayed the same
 
