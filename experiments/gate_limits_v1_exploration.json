@@ -1,0 +1,172 @@
+{
+ "method": "docs/GATE_LIMITS_PREDICTION.md#a-look-made-after-the-comparison",
+ "status": "exploration, chosen after seeing the comparison; tests nothing",
+ "windows": {
+  "0": {
+   "flagged_per_100": {
+    "c001": 94.3,
+    "c003": 75.0,
+    "c004": 55.3,
+    "M-30": 0.0,
+    "M-30-HD": 7.6,
+    "Urban1": 14.7,
+    "SVMOT scene 1": 8.0,
+    "SVMOT scene 2": 18.5,
+    "SVMOT scene 3": 15.0,
+    "SVMOT scene 4": 8.5,
+    "SVMOT scene 5": 6.2,
+    "SVMOT scene 6": 28.4
+   },
+   "between_cameras": {
+    "rank_correlation": 0.566,
+    "p": 0.0591,
+    "holds": false
+   },
+   "within_cameras": {
+    "flagged": 110,
+    "expected_if_unrelated": 65.2,
+    "group": 201,
+    "odds_ratio": 5.1,
+    "p": 2.9e-20,
+    "holds": true
+   },
+   "missed_by_both": {
+    "flagged": 40,
+    "expected_if_unrelated": 30.5,
+    "group": 172,
+    "odds_ratio": 1.76,
+    "p": 0.019,
+    "holds": true
+   }
+  },
+  "3": {
+   "flagged_per_100": {
+    "c001": 95.9,
+    "c003": 82.1,
+    "c004": 60.6,
+    "M-30": 0.4,
+    "M-30-HD": 19.1,
+    "Urban1": 20.2,
+    "SVMOT scene 1": 10.0,
+    "SVMOT scene 2": 26.1,
+    "SVMOT scene 3": 15.0,
+    "SVMOT scene 4": 9.1,
+    "SVMOT scene 5": 6.2,
+    "SVMOT scene 6": 29.9
+   },
+   "between_cameras": {
+    "rank_correlation": 0.49,
+    "p": 0.1094,
+    "holds": false
+   },
+   "within_cameras": {
+    "flagged": 124,
+    "expected_if_unrelated": 74.1,
+    "group": 201,
+    "odds_ratio": 5.31,
+    "p": 2.4e-22,
+    "holds": true
+   },
+   "missed_by_both": {
+    "flagged": 47,
+    "expected_if_unrelated": 39.7,
+    "group": 172,
+    "odds_ratio": 1.42,
+    "p": 0.11,
+    "holds": false
+   }
+  },
+  "10": {
+   "flagged_per_100": {
+    "c001": 98.4,
+    "c003": 92.9,
+    "c004": 74.5,
+    "M-30": 1.1,
+    "M-30-HD": 65.3,
+    "Urban1": 27.6,
+    "SVMOT scene 1": 12.0,
+    "SVMOT scene 2": 39.6,
+    "SVMOT scene 3": 15.0,
+    "SVMOT scene 4": 13.9,
+    "SVMOT scene 5": 6.2,
+    "SVMOT scene 6": 29.9
+   },
+   "between_cameras": {
+    "rank_correlation": 0.294,
+    "p": 0.3545,
+    "holds": false
+   },
+   "within_cameras": {
+    "flagged": 129,
+    "expected_if_unrelated": 89.4,
+    "group": 201,
+    "odds_ratio": 3.46,
+    "p": 9.2e-14,
+    "holds": true
+   },
+   "missed_by_both": {
+    "flagged": 67,
+    "expected_if_unrelated": 56.9,
+    "group": 172,
+    "odds_ratio": 1.5,
+    "p": 0.04,
+    "holds": true
+   }
+  },
+  "30": {
+   "flagged_per_100": {
+    "c001": 99.2,
+    "c003": 92.9,
+    "c004": 75.5,
+    "M-30": 1.1,
+    "M-30-HD": 98.7,
+    "Urban1": 32.4,
+    "SVMOT scene 1": 40.0,
+    "SVMOT scene 2": 65.3,
+    "SVMOT scene 3": 15.0,
+    "SVMOT scene 4": 41.2,
+    "SVMOT scene 5": 9.4,
+    "SVMOT scene 6": 43.3
+   },
+   "between_cameras": {
+    "rank_correlation": 0.175,
+    "p": 0.5892,
+    "holds": false
+   },
+   "within_cameras": {
+    "flagged": 140,
+    "expected_if_unrelated": 111.2,
+    "group": 201,
+    "odds_ratio": 2.76,
+    "p": 1.2e-07,
+    "holds": true
+   },
+   "missed_by_both": {
+    "flagged": 79,
+    "expected_if_unrelated": 71.8,
+    "group": 172,
+    "odds_ratio": 1.37,
+    "p": 0.14,
+    "holds": false
+   }
+  }
+ },
+ "one_second_by_source": {
+  "RoundaboutHD and SVMOT": {
+   "flagged": 127,
+   "expected_if_unrelated": 92.4,
+   "group": 136,
+   "odds_ratio": 9.85,
+   "p": 2e-17,
+   "holds": true
+  },
+  "GRAM-RTM": {
+   "flagged": 13,
+   "expected_if_unrelated": 18.8,
+   "group": 65,
+   "odds_ratio": 0.53,
+   "p": 0.087,
+   "holds": false
+  }
+ }
+}

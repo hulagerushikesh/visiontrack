@@ -16,7 +16,7 @@ paper on the same date. No rule, count, verdict or published number changed.
 | 5 | "The reference trackers do not use this gate, so who is affected?" | Partly | Related work, 4 January |
 | 6 | "You tested the gate on top of box overlap. DeepSORT uses it with appearance" | Yes, and it stays open | Stated as a limit |
 | 7 | "Where are the error bars?" | Yes | S3, answered 2026-12-24 |
-| 8 | "Your reason came after the results" | Yes, and the paper says so | S4 |
+| 8 | "Your reason came after the results" | Yes, and the paper says so | S4, answered in part 2026-12-24 |
 | 9 | "Why not widen the gate, and what happens at lower frame rates?" | Yes | S5 and S6 |
 | 10 | "You call pedestrians unaffected, but you never counted any" | Yes | Wording, 6 January |
 
@@ -110,6 +110,13 @@ protocol must say that this was known.
 per 100, with a 95% range of 5.0 to 19.7, and gate off was better at all nine
 ([result](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24)). It was computed after the results, so the paper
 labels it that way.
+
+*2026-12-24, objection 8 answered in part:* a prediction from the labelled boxes
+alone, committed before it was compared, picked out the lost crossings within a
+camera (140 of 201 flagged, 111 expected) but could not rank the cameras
+([result](GATE_LIMITS_PREDICTION.md#result-2026-12-24)). It also showed that the
+shape explanation does not reach GRAM-RTM. The paper now says both. The losses
+were known beforehand, so the objection is weaker but not gone.
 
 ## 10. Pedestrians
 

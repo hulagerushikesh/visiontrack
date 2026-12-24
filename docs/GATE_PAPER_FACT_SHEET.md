@@ -412,8 +412,12 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - These were large vehicles close to the camera.
 - **Across all refusals,** aspect was the largest part in 73% on SVMOT and 85%
   on GRAM-RTM.
-- **Scale:** a fixed aspect noise of 0.1 is about a quarter of an upright
-  pedestrian's aspect ratio, but only about a twentieth of a car's.
+- **What the gate allows** ([record](GATE_LIMITS_PREDICTION.md#what-the-gate-allows)):
+  - The aspect noise is the same for every object, so a settled track accepts a
+    sudden aspect change of up to 0.32, or a steady one of 0.03 a frame.
+  - The sudden limit is 79% of a standing person's ratio (0.41), but 22% of a
+    car's (1.5).
+  - For position, a sudden jump of about 0.26 box heights.
 - **Urban1, aspect-free gate:** 31 more misses than gate off.
   - 27 of the 31 had a refusal in the second before the crossing.
   - In 23, sideways position was the largest part, a median of 94%.
@@ -423,6 +427,21 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     size.
   - Position noise scales with box height, so a small vehicle gets a narrow
     allowance for a sideways jump.
+- **Check from labels alone** ([record](GATE_LIMITS_PREDICTION.md#result-2026-12-24)):
+  - Each labelled vehicle was followed by the filter alone: no detector, no
+    pairing. A crossing is flagged if its vehicle's labels broke the gate in the
+    second before it.
+  - Method and predicted camera order committed before comparing. The losses were
+    already known.
+  - **Between cameras it failed:** rank correlation 0.17, p = 0.59. It flagged 99%
+    on M-30-HD, where the gate cost none.
+  - **Within cameras it held:** gate off recovered 201 crossings (and lost 9, so
+    192 net). 140 of the 201 were flagged, against 111 by chance; odds ratio 2.8,
+    p about 0.0000001.
+  - Missed by both variants: 79 of 172 flagged, 72 by chance, p = 0.14.
+  - Aspect was the largest part in 776 of 811 flagged crossings.
+  - RoundaboutHD and SVMOT: 127 of 136 flagged. GRAM-RTM: 13 of 65, so no link
+    there.
 - **Limit:** these explanations came after the tests and are likely reasons,
   not proven ones. Refusal = the gate blocked a pairing; not proof the pairing
   would have won without the gate.
@@ -490,7 +509,8 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     so the size of the effect is known only roughly.
 - **Our own rules.** Fixed in advance, but not reviewed by anyone else.
 - **Post-hoc mechanism.** Section 7 explains results after the fact; it is not
-  an independent test.
+  an independent test. The check from labels cannot tell which camera will lose
+  crossings.
 
 ## 10. Conclusion: points to make
 

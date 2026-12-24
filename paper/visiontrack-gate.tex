@@ -500,9 +500,10 @@ On SVMOT, in all 19 crossings that switching the gate off recovered, the gate
 had refused that vehicle on the crossing frame itself, and the aspect-ratio
 change was the largest part each time (a median of 90\% of the distance).
 These were large vehicles close to the camera. Across all refusals the aspect
-part was largest in 73\% on SVMOT and 85\% on GRAM-RTM. A fixed aspect noise of
-0.1 is about a quarter of an upright pedestrian's aspect ratio but only about a
-twentieth of a car's.
+part was largest in 73\% on SVMOT and 85\% on GRAM-RTM. The aspect noise is the
+same for every object, so a settled track accepts a sudden aspect change of up
+to 0.32, or a steady one of 0.03 per frame, whatever it follows. The first is
+79\% of a standing person's aspect ratio (0.41) but 22\% of a car's (1.5).
 
 Removing aspect ratio from the gate does not remove the problem. On Urban1 the
 aspect-free gate missed 31 more crossings than gate off; for 23 of them the
@@ -512,6 +513,22 @@ scales with box height, a small vehicle gets a narrow allowance for a sideways
 jump. These explanations come after the tests and are likely reasons, not
 proven ones: a refusal shows the gate blocked a pairing, not that the pairing
 would have been chosen without it.
+
+\textbf{A check from labels alone.} We then asked whether the gate's limits
+predict its cost. We followed each labelled vehicle with the filter alone, with
+no detector and no association, and flagged a reference crossing if the
+vehicle's own labels broke the gate in the second before it. The method and the
+predicted order of the cameras were committed before the comparison, but the
+losses were already known. The prediction held in part. It did not rank the 12
+cameras (Spearman 0.17, $p=0.59$): it flagged 99\% of the crossings on M-30-HD,
+where the gate cost none. Within cameras it did separate crossings. Gate off
+recovered 201 and lost 9; of the 201, 140 were flagged, against 111 expected by
+chance (odds ratio 2.8, exact stratified $p<10^{-6}$). Crossings that both
+variants missed were not flagged significantly more often ($p=0.14$). Aspect
+ratio was the largest part in 776 of all 811 flagged crossings. The link comes
+from RoundaboutHD and SVMOT (127 of 136 flagged). On GRAM-RTM it is absent (13
+of 65), so the losses there need another cause, possibly detector jitter on
+small vehicles.
 
 \section{Discussion}
 \label{sec:discussion}
@@ -577,7 +594,8 @@ sites, so the size of the effect is known only roughly. \textbf{Our own rules.} 
 and allowances were written by us; they were fixed before each run but not
 reviewed by anyone else, and parts of SVMOT and RoundaboutHD had been seen by
 then (Section~\ref{sec:method}). \textbf{Post-hoc mechanism.} Section~\ref{sec:why} explains
-existing results and is not an independent test.
+existing results and is not an independent test. Its check from labels cannot
+tell which camera will lose crossings.
 
 \section{Conclusion}
 

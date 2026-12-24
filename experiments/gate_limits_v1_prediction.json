@@ -1,0 +1,200 @@
+{
+ "method": "docs/GATE_LIMITS_PREDICTION.md",
+ "uses": "labelled boxes and the filter's settings only",
+ "limits": {
+  "hand": {
+   "sudden": 0.32380694436961244,
+   "gain": 0.09512492197250393,
+   "steady_per_frame": 0.0308021103173143
+  },
+  "code": {
+   "sudden": 0.3238520432694878,
+   "steady_per_frame": 0.030855500139296055,
+   "position_heights": 0.2644431296920129
+  }
+ },
+ "predicted_order": [
+  "c001",
+  "M-30-HD",
+  "c003",
+  "c004",
+  "SVMOT scene 2",
+  "SVMOT scene 6",
+  "SVMOT scene 4",
+  "SVMOT scene 1",
+  "Urban1",
+  "SVMOT scene 3",
+  "SVMOT scene 5",
+  "M-30"
+ ],
+ "cameras": {
+  "c001": {
+   "reference": 123,
+   "flagged": 122,
+   "flagged_per_100": 99.2,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 120,
+    "height": 2
+   },
+   "frames_tested": 61447,
+   "frames_refused": 6700,
+   "frames_refused_per_100": 10.9
+  },
+  "c003": {
+   "reference": 28,
+   "flagged": 26,
+   "flagged_per_100": 92.9,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 26,
+    "height": 0
+   },
+   "frames_tested": 59526,
+   "frames_refused": 8800,
+   "frames_refused_per_100": 14.78
+  },
+  "c004": {
+   "reference": 94,
+   "flagged": 71,
+   "flagged_per_100": 75.5,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 58,
+    "height": 13
+   },
+   "frames_tested": 56460,
+   "frames_refused": 6839,
+   "frames_refused_per_100": 12.11
+  },
+  "M-30": {
+   "reference": 266,
+   "flagged": 3,
+   "flagged_per_100": 1.1,
+   "largest_part": {
+    "centre_x": 1,
+    "centre_y": 0,
+    "aspect": 2,
+    "height": 0
+   },
+   "frames_tested": 35331,
+   "frames_refused": 64,
+   "frames_refused_per_100": 0.18
+  },
+  "M-30-HD": {
+   "reference": 236,
+   "flagged": 233,
+   "flagged_per_100": 98.7,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 233,
+    "height": 0
+   },
+   "frames_tested": 33911,
+   "frames_refused": 4845,
+   "frames_refused_per_100": 14.29
+  },
+  "Urban1": {
+   "reference": 272,
+   "flagged": 88,
+   "flagged_per_100": 32.4,
+   "largest_part": {
+    "centre_x": 9,
+    "centre_y": 1,
+    "aspect": 78,
+    "height": 0
+   },
+   "frames_tested": 59450,
+   "frames_refused": 1870,
+   "frames_refused_per_100": 3.15
+  },
+  "SVMOT scene 1": {
+   "reference": 50,
+   "flagged": 20,
+   "flagged_per_100": 40.0,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 20,
+    "height": 0
+   },
+   "frames_tested": 22157,
+   "frames_refused": 2915,
+   "frames_refused_per_100": 13.16
+  },
+  "SVMOT scene 2": {
+   "reference": 222,
+   "flagged": 145,
+   "flagged_per_100": 65.3,
+   "largest_part": {
+    "centre_x": 3,
+    "centre_y": 0,
+    "aspect": 139,
+    "height": 3
+   },
+   "frames_tested": 55396,
+   "frames_refused": 9729,
+   "frames_refused_per_100": 17.56
+  },
+  "SVMOT scene 3": {
+   "reference": 20,
+   "flagged": 3,
+   "flagged_per_100": 15.0,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 3,
+    "height": 0
+   },
+   "frames_tested": 26331,
+   "frames_refused": 743,
+   "frames_refused_per_100": 2.82
+  },
+  "SVMOT scene 4": {
+   "reference": 165,
+   "flagged": 68,
+   "flagged_per_100": 41.2,
+   "largest_part": {
+    "centre_x": 2,
+    "centre_y": 0,
+    "aspect": 65,
+    "height": 1
+   },
+   "frames_tested": 29131,
+   "frames_refused": 7802,
+   "frames_refused_per_100": 26.78
+  },
+  "SVMOT scene 5": {
+   "reference": 32,
+   "flagged": 3,
+   "flagged_per_100": 9.4,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 3,
+    "height": 0
+   },
+   "frames_tested": 32874,
+   "frames_refused": 1129,
+   "frames_refused_per_100": 3.43
+  },
+  "SVMOT scene 6": {
+   "reference": 67,
+   "flagged": 29,
+   "flagged_per_100": 43.3,
+   "largest_part": {
+    "centre_x": 0,
+    "centre_y": 0,
+    "aspect": 29,
+    "height": 0
+   },
+   "frames_tested": 37089,
+   "frames_refused": 3520,
+   "frames_refused_per_100": 9.49
+  }
+ }
+}
