@@ -50,6 +50,9 @@ rule, default, verdict or published number.
 - Official ByteTrack code, with the gate added through its own unused
   function: it cost 180 crossings across the four sets, against 192 in
   VisionTrack, in the same direction on every set.
+- Size over all the data: 192 of 1,575 crossings, 12.2 per 100, with a 95% range
+  over nine sites of 5.0 to 19.7. Say that it was computed after the results.
+- Smaller detector on SVMOT and Urban1: 108 of 828 recovered, against 139.
 - Why: the refusals point to shape change and to small, fast vehicles.
   - A fixed aspect-ratio noise does not allow for shape change.
   - A height-scaled position noise does not allow for small, fast vehicles.
@@ -284,7 +287,7 @@ Source: the four test protocols above, and the
   - **Second detector** ([protocol](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md)):
     YOLOX-nano on the motorway pair. Gate off was supported again, but the gain
     shrank from 6 to 1, so the size of the effect depends on the detector.
-  - **Second detector on the hard scenes** ([protocol](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)):
+  - **Second detector on the hard scenes, Table V** ([protocol](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)):
     YOLOX-nano on SVMOT (25 sequences) and Urban1, 828 crossings.
     - Gate off supported on all three sets. Misses 489 → 381, so 108 recovered.
       With YOLOX-X: 274 → 135, so 139.
@@ -295,6 +298,19 @@ Source: the four test protocols above, and the
     - The rules allow the abstract to say the cost appeared with both detectors
       on the hard scenes, if both gains are given.
     - Not a new venue: all these videos had been used before.
+- **Spread over cameras, Table IV** ([record](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24), made after the results):
+  - 12 cameras; 9 sites, with RoundaboutHD's three cameras as one and the two
+    motorway sequences as one. 1,575 crossings, 192 recovered.
+  - Drop in missed crossings per 100, 95% range: cameras 12.2 (5.7 to 18.8);
+    sites 12.2 (5.0 to 19.7); sites with equal weight 12.4 (5.4 to 19.3).
+  - Drop in false plus missed: cameras 11.9 (5.9 to 18.2); sites 11.9 (5.3 to
+    18.9); equal weight 12.7 (6.7 to 18.8).
+  - Missed: 11 of 12 cameras better, M-30-HD tied. Total errors: 10 better,
+    M-30-HD tied, c003 worse. Sites: 9 of 9 better on both.
+  - Uneven: Urban1 and SVMOT scene 2 give 103 of the 192. Without them 8.2 (2.4
+    to 18.0). At three SVMOT sites the gain is one or two crossings.
+  - Method: whole units drawn with repeats, 100,000 times; Student-t range for
+    equal weight. Six of the nine sites come from one publisher.
 - **Line placement** (fixed in advance, [GRAM-RTM protocol](GRAM_RTM_TEST_PROTOCOL.md)):
   - Sensitivity lines at 40% and 60% of the frame height.
   - Pooled misses 36 → 33 at 40%, and 38 → 30 at 60%.
@@ -327,7 +343,7 @@ Source: [second-tracker protocol](SECOND_TRACKER_PROTOCOL.md).
   - Rules frozen before the run.
   - SVMOT here covers all 25 sequences, including the 16 supporting ones.
 
-**Table IV (missed crossings, ByteTrack gate on → off):**
+**Table VI (missed crossings, ByteTrack gate on → off):**
 
 | Test set (reference) | ByteTrack | Gap | VisionTrack gap |
 |---|---|---|---|
@@ -358,7 +374,7 @@ Sources: [label-boxes protocol](SVMOT_LABEL_BOXES_PROTOCOL.md) and
   - Identities removed, one shared class, boxes sorted by position.
   - Rules frozen in advance.
 
-**Table V (missed crossings, SVMOT, 25 sequences):**
+**Table VII (missed crossings, SVMOT, 25 sequences):**
 
 | Boxes given to the tracker | Gate on | Gate off | Aspect-free |
 |---|---|---|---|
@@ -467,11 +483,11 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     every frame.
   - RoundaboutHD: corrected detector proposals.
   - Leftover errors could favour either variant.
-- **Small tests, no intervals.**
-  - Each test has 99 to 502 reference crossings.
-  - The paper gives counts and frozen verdicts, not confidence intervals, so a
-    gap as small as the motorway's 6 could be chance.
-  - Consistency across datasets and trackers carries the weight.
+- **Small tests, wide ranges.**
+  - Each test has 99 to 502 reference crossings, and its verdict has no
+    interval, so a gap as small as the motorway's 6 could be chance.
+  - The ranges over sites were added after the results and rest on nine sites,
+    so the size of the effect is known only roughly.
 - **Our own rules.** Fixed in advance, but not reviewed by anyone else.
 - **Post-hoc mechanism.** Section 7 explains results after the fact; it is not
   an independent test.

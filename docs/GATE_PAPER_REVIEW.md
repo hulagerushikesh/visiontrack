@@ -15,7 +15,7 @@ paper on the same date. No rule, count, verdict or published number changed.
 | 4 | "Your gain nearly vanishes with a second detector" | Yes | S1 |
 | 5 | "The reference trackers do not use this gate, so who is affected?" | Partly | Related work, 4 January |
 | 6 | "You tested the gate on top of box overlap. DeepSORT uses it with appearance" | Yes, and it stays open | Stated as a limit |
-| 7 | "Where are the error bars?" | Yes | S3 |
+| 7 | "Where are the error bars?" | Yes | S3, answered 2026-12-24 |
 | 8 | "Your reason came after the results" | Yes, and the paper says so | S4 |
 | 9 | "Why not widen the gate, and what happens at lower frame rates?" | Yes | S5 and S6 |
 | 10 | "You call pedestrians unaffected, but you never counted any" | Yes | Wording, 6 January |
@@ -105,6 +105,11 @@ the gate cost three crossings at the original 10 frames a second and two or
 three at 5. On the other two the change was one crossing at most, in either
 direction, and it depended on which frame the sampling started from. So S6 must run every starting frame, and its
 protocol must say that this was known.
+
+*2026-12-24, objection 7 answered:* over nine sites the gate cost 12.2 crossings
+per 100, with a 95% range of 5.0 to 19.7, and gate off was better at all nine
+([result](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24)). It was computed after the results, so the paper
+labels it that way.
 
 ## 10. Pedestrians
 

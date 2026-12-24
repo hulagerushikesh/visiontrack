@@ -1,6 +1,8 @@
 """The camera-spread analysis: grouping, ranges and the reading, on made-up counts."""
 from __future__ import annotations
 
+import json
+
 import numpy as np
 import pytest
 
@@ -89,3 +91,9 @@ def test_published_counts_give_the_papers_totals():
     nano = cs.nano_cameras()
     assert len(nano) == 9 and len(cs.by_site(nano)) == 8
     assert sum(c["missed_on"] - c["missed_off"] for c in nano.values()) == 109
+
+
+def test_recorded_result_repeats_from_the_published_counts():
+    recorded = json.loads((cs.HERE / "camera_spread_v1_result.json").read_text())
+    assert json.loads(json.dumps(cs.run())) == recorded
+    assert recorded["post_hoc"] and recorded["reading"]["effect"] == "spread"
