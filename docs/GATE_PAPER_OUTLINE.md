@@ -34,7 +34,10 @@ Extra evidence, reported but not counted in the three-of-four tally:
 [second-detector check](GRAM_RTM_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-01)
 (the gain shrank from six crossings to one with a smaller detector).
 *2026-12-24:* the same smaller detector [on SVMOT and Urban1](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)
-recovered 108 crossings of 828, against 139 with YOLOX-X.
+recovered 108 crossings of 828, against 139 with YOLOX-X. The gain is
+[spread over all nine sites](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24):
+12.2 fewer missed crossings per 100, 95% range 5.0 to 19.7, computed after the
+results.
 
 ## Sections, one paragraph each in the draft
 

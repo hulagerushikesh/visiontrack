@@ -86,6 +86,10 @@ already on the laptop: **no download and no cost.**
 - **Still to do:** repeat it by site, because cameras on the same road are not
   independent; do the same for total errors, where one RoundaboutHD camera got
   worse; and label it clearly as an analysis made after the results.
+- **Done 2026-12-24, three days early:** the effect is **spread**. Gate off was
+  better at all nine sites on both measures: 12.2 fewer missed crossings per 100,
+  95% range 5.0 to 19.7 ([result](CAMERA_SPREAD_ANALYSIS.md#result-2026-12-24)). The paper has it since the
+  sixth draft.
 
 ### S4. What the gate allows, and a prediction (should do)
 

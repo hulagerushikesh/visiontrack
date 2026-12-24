@@ -1,4 +1,4 @@
-% Fifth draft (second detector on the hard scenes added), 2026-12-24. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Sixth draft (spread over cameras and sites added), 2026-12-24. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -29,16 +29,16 @@ crossings against human-labelled trajectories, under rules frozen before each
 run. On three of four test sets (GRAM-RTM motorway, SVMOT and
 GRAM-RTM Urban1), switching the gate off reduced missed crossings (30 to 24,
 23 to 4 and 169 to 112) within a prespecified false-count allowance. On the
-fourth (RoundaboutHD) misses also fell, from 69 to 22, but one camera
-gained one error, which its frozen rule did not allow. Three further
+fourth (RoundaboutHD) misses fell from 69 to 22, but one camera
+gained one error, which its rule forbade. Three further
 checks repeated the loss. With SVMOT's labelled boxes in place of detections,
-the gate still added 71 missed crossings out of 556. With a much smaller
+the gate still cost 71 of 556 crossings. With a much smaller
 detector on SVMOT and Urban1, switching it off recovered 108 of 828 crossings,
 against 139 with the main one; the gain held on Urban1 and roughly halved on
-SVMOT. In the authors' official ByteTrack code the same gate cost 180
-crossings across the four test sets, against 192 in our tracker. Refusals
-point to vehicle shape change and small, fast vehicles, which a fixed
-aspect-ratio noise and a height-scaled position noise do not accommodate. On
+SVMOT. In all, the gate cost our tracker 192 of 1,575 crossings, or 12.2 per 100
+(95\% range over nine sites, computed afterwards, 5.0 to 19.7), and cost the
+authors' official ByteTrack code 180. The refusals point to vehicle shape change
+and small, fast vehicles, which the noise settings do not accommodate. On
 MOT17 pedestrians the change was negligible. The evidence covers one tracker
 family, mainly one detector family and mostly straight roads; turning traffic is
 untested.
@@ -300,6 +300,41 @@ crossings from 5 to 2. Because SVMOT was chosen again knowing its first
 result, we report this as supporting evidence only. Clips from two of the 16
 had also been opened before; without those two the counts are the same.
 
+\begin{table}[t]
+\centering
+\caption{Fewer errors per 100 reference crossings with the gate off (95\%
+range from resampling whole units). Computed after all results were known.}
+\label{tab:spread}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Units & Missed & False plus missed \\
+\midrule
+12 cameras & 12.2 (5.7--18.8) & 11.9 (5.9--18.2) \\
+9 sites & 12.2 (5.0--19.7) & 11.9 (5.3--18.9) \\
+9 sites, equal weight & 12.4 (5.4--19.3) & 12.7 (6.7--18.8) \\
+7 sites, top two removed & 8.2 (2.4--18.0) & 8.3 (2.8--17.4) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Spread over cameras.} A pooled count can hide one dominant camera. We
+therefore added up the counts of the four tests and the 16 further sequences
+(1,575 crossings) by camera, and by site, where the three RoundaboutHD cameras
+count as one site and the two motorway sequences as another. We then drew whole
+units with replacement 100,000 times; for the equal-weight row we used a
+Student-$t$ range instead. Table~\ref{tab:spread} shows the drop in errors.
+Gate off missed fewer crossings on 11 of 12 cameras and tied on one, M-30-HD;
+counting false crossings too, it was better on ten, tied on that one and worse
+on c003. By site it was better at all nine on both measures, though at three of
+them it missed only one or two fewer. The gain is uneven: the two sites
+whose removal lowers the drop most, Urban1 and SVMOT scene 2, supply 103 of the
+192 recovered crossings, but without them the drop is still 8.2 per 100. This analysis was made after the results, and six of the nine sites
+come from one publisher, so it describes how the effect is spread and is not a
+further test.
+% Added 2026-12-24. Record: docs/CAMERA_SPREAD_ANALYSIS.md and
+% experiments/camera_spread_v1_result.json.
+
 \textbf{Line placement.} The GRAM-RTM protocol also fixed two sensitivity
 lines in advance, at 40\% and 60\% of the frame height. Gate off missed fewer
 crossings at both: pooled misses went from 36 to 33 at the 40\% line and from
@@ -534,11 +569,11 @@ and suitable terms, and none was available within this study.
 untested. \textbf{Labels began with machines.} SVMOT's labels were produced by
 a detector and tracker and then checked and corrected by people on every
 frame, and RoundaboutHD's by correcting detector proposals; leftover errors
-could favour either variant. \textbf{Small tests, no intervals.} Each test has
-99 to 502 reference crossings, and we report counts and frozen verdicts rather
-than confidence intervals, so small differences such as the motorway's six
-crossings could arise by chance; the consistency across datasets and trackers
-matters more than any single gap. \textbf{Our own rules.} The decision rules
+could favour either variant. \textbf{Small tests, wide ranges.} Each test has
+99 to 502 reference crossings and its verdict carries no interval, so small
+differences such as the motorway's six crossings could arise by chance. The
+ranges in Table~\ref{tab:spread} were added after the results and rest on nine
+sites, so the size of the effect is known only roughly. \textbf{Our own rules.} The decision rules
 and allowances were written by us; they were fixed before each run but not
 reviewed by anyone else, and parts of SVMOT and RoundaboutHD had been seen by
 then (Section~\ref{sec:method}). \textbf{Post-hoc mechanism.} Section~\ref{sec:why} explains
@@ -550,7 +585,8 @@ On fixed traffic cameras, switching off a Kalman motion gate tuned for
 pedestrians reduced missed line crossings in all four pre-registered tests and
 met the frozen decision rule in three. The gate cost crossings again in the
 authors' official ByteTrack code and with a much smaller detector, and on SVMOT
-it did so even with labelled boxes. Practitioners counting vehicles with a DeepSORT-style gate should check whether it refuses their vehicles, starting
+it did so even with labelled boxes. Added up by site, it cost crossings at all
+nine. Practitioners counting vehicles with a DeepSORT-style gate should check whether it refuses their vehicles, starting
 with the aspect-ratio component. Whether the gate helps at busy junctions, and
 whether the effect holds in other tracker families, remain open.
 

@@ -1,0 +1,800 @@
+{
+ "method": "docs/CAMERA_SPREAD_ANALYSIS.md",
+ "post_hoc": true,
+ "draws": 100000,
+ "seed": 20261224,
+ "sources": {
+  "visiontrack": [
+   "count_reliability_part_a_v1_result.json",
+   "svmot_gate_v1_result.json",
+   "svmot_extra_scenes_v1_result.json"
+  ],
+  "bytetrack": [
+   "second_tracker_v1_result.json"
+  ],
+  "yolox_nano": [
+   "gram_rtm_second_detector_v1_result.json",
+   "hard_scenes_second_detector_v1_result.json"
+  ]
+ },
+ "visiontrack": {
+  "per_camera": {
+   "c001": {
+    "reference": 123,
+    "missed_on": 33,
+    "missed_off": 5,
+    "false_on": 0,
+    "false_off": 2
+   },
+   "c003": {
+    "reference": 28,
+    "missed_on": 3,
+    "missed_off": 2,
+    "false_on": 2,
+    "false_off": 4
+   },
+   "c004": {
+    "reference": 94,
+    "missed_on": 33,
+    "missed_off": 15,
+    "false_on": 1,
+    "false_off": 0
+   },
+   "M-30": {
+    "reference": 266,
+    "missed_on": 18,
+    "missed_off": 12,
+    "false_on": 2,
+    "false_off": 1
+   },
+   "M-30-HD": {
+    "reference": 236,
+    "missed_on": 12,
+    "missed_off": 12,
+    "false_on": 0,
+    "false_off": 0
+   },
+   "Urban1": {
+    "reference": 272,
+    "missed_on": 169,
+    "missed_off": 112,
+    "false_on": 8,
+    "false_off": 13
+   },
+   "SVMOT scene 1": {
+    "reference": 50,
+    "missed_on": 6,
+    "missed_off": 4,
+    "false_on": 4,
+    "false_off": 2
+   },
+   "SVMOT scene 2": {
+    "reference": 222,
+    "missed_on": 57,
+    "missed_off": 11,
+    "false_on": 0,
+    "false_off": 0
+   },
+   "SVMOT scene 3": {
+    "reference": 20,
+    "missed_on": 1,
+    "missed_off": 0,
+    "false_on": 0,
+    "false_off": 0
+   },
+   "SVMOT scene 4": {
+    "reference": 165,
+    "missed_on": 18,
+    "missed_off": 4,
+    "false_on": 1,
+    "false_off": 0
+   },
+   "SVMOT scene 5": {
+    "reference": 32,
+    "missed_on": 4,
+    "missed_off": 2,
+    "false_on": 2,
+    "false_off": 1
+   },
+   "SVMOT scene 6": {
+    "reference": 67,
+    "missed_on": 19,
+    "missed_off": 2,
+    "false_on": 0,
+    "false_off": 1
+   }
+  },
+  "cameras": {
+   "missed": {
+    "units": 12,
+    "saved": 192,
+    "reference": 1575,
+    "drop_per_100": 12.2,
+    "range": [
+     5.7,
+     18.8
+    ],
+    "equal_weight": {
+     "drop_per_100": 11.5,
+     "range": [
+      5.6,
+      17.5
+     ]
+    },
+    "direction": {
+     "better": 11,
+     "worse": 0,
+     "tied": 1,
+     "sign_test_p": 0.00098
+    },
+    "dependence": {
+     "without_one": {
+      "lowest": 10.4,
+      "highest": 14.3,
+      "lowest_without": "Urban1"
+     },
+     "without_two": {
+      "removed": [
+       "Urban1",
+       "SVMOT scene 2"
+      ],
+      "drop_per_100": 8.2,
+      "range": [
+       3.2,
+       16.5
+      ],
+      "saved": 89,
+      "reference": 1081
+     }
+    }
+   },
+   "total_errors": {
+    "units": 12,
+    "saved": 188,
+    "reference": 1575,
+    "drop_per_100": 11.9,
+    "range": [
+     5.9,
+     18.2
+    ],
+    "equal_weight": {
+     "drop_per_100": 11.3,
+     "range": [
+      5.3,
+      17.3
+     ]
+    },
+    "direction": {
+     "better": 10,
+     "worse": 1,
+     "tied": 1,
+     "sign_test_p": 0.01172
+    },
+    "dependence": {
+     "without_one": {
+      "lowest": 10.4,
+      "highest": 14.0,
+      "lowest_without": "Urban1"
+     },
+     "without_two": {
+      "removed": [
+       "Urban1",
+       "SVMOT scene 2"
+      ],
+      "drop_per_100": 8.3,
+      "range": [
+       3.4,
+       16.2
+      ],
+      "saved": 90,
+      "reference": 1081
+     }
+    }
+   }
+  },
+  "sites": {
+   "missed": {
+    "units": 9,
+    "saved": 192,
+    "reference": 1575,
+    "drop_per_100": 12.2,
+    "range": [
+     5.0,
+     19.7
+    ],
+    "equal_weight": {
+     "drop_per_100": 12.4,
+     "range": [
+      5.4,
+      19.3
+     ]
+    },
+    "direction": {
+     "better": 9,
+     "worse": 0,
+     "tied": 0,
+     "sign_test_p": 0.00391
+    },
+    "dependence": {
+     "without_one": {
+      "lowest": 10.4,
+      "highest": 17.3,
+      "lowest_without": "Urban1"
+     },
+     "without_two": {
+      "removed": [
+       "Urban1",
+       "SVMOT scene 2"
+      ],
+      "drop_per_100": 8.2,
+      "range": [
+       2.4,
+       18.0
+      ],
+      "saved": 89,
+      "reference": 1081
+     }
+    }
+   },
+   "total_errors": {
+    "units": 9,
+    "saved": 188,
+    "reference": 1575,
+    "drop_per_100": 11.9,
+    "range": [
+     5.3,
+     18.9
+    ],
+    "equal_weight": {
+     "drop_per_100": 12.7,
+     "range": [
+      6.7,
+      18.8
+     ]
+    },
+    "direction": {
+     "better": 9,
+     "worse": 0,
+     "tied": 0,
+     "sign_test_p": 0.00391
+    },
+    "dependence": {
+     "without_one": {
+      "lowest": 10.4,
+      "highest": 16.9,
+      "lowest_without": "Urban1"
+     },
+     "without_two": {
+      "removed": [
+       "Urban1",
+       "SVMOT scene 2"
+      ],
+      "drop_per_100": 8.3,
+      "range": [
+       2.8,
+       17.4
+      ],
+      "saved": 90,
+      "reference": 1081
+     }
+    }
+   }
+  }
+ },
+ "reported_only": {
+  "bytetrack": {
+   "per_camera": {
+    "M-30": {
+     "reference": 266,
+     "missed_on": 10,
+     "missed_off": 7,
+     "false_on": 1,
+     "false_off": 2
+    },
+    "M-30-HD": {
+     "reference": 236,
+     "missed_on": 1,
+     "missed_off": 0,
+     "false_on": 0,
+     "false_off": 0
+    },
+    "Urban1": {
+     "reference": 272,
+     "missed_on": 138,
+     "missed_off": 67,
+     "false_on": 8,
+     "false_off": 13
+    },
+    "SVMOT scene 5": {
+     "reference": 32,
+     "missed_on": 4,
+     "missed_off": 2,
+     "false_on": 3,
+     "false_off": 1
+    },
+    "SVMOT scene 6": {
+     "reference": 67,
+     "missed_on": 12,
+     "missed_off": 2,
+     "false_on": 0,
+     "false_off": 1
+    },
+    "SVMOT scene 1": {
+     "reference": 50,
+     "missed_on": 5,
+     "missed_off": 3,
+     "false_on": 4,
+     "false_off": 2
+    },
+    "SVMOT scene 2": {
+     "reference": 222,
+     "missed_on": 53,
+     "missed_off": 6,
+     "false_on": 2,
+     "false_off": 2
+    },
+    "SVMOT scene 3": {
+     "reference": 20,
+     "missed_on": 1,
+     "missed_off": 0,
+     "false_on": 0,
+     "false_off": 0
+    },
+    "SVMOT scene 4": {
+     "reference": 165,
+     "missed_on": 16,
+     "missed_off": 1,
+     "false_on": 0,
+     "false_off": 0
+    },
+    "c001": {
+     "reference": 123,
+     "missed_on": 18,
+     "missed_off": 1,
+     "false_on": 1,
+     "false_off": 1
+    },
+    "c003": {
+     "reference": 28,
+     "missed_on": 1,
+     "missed_off": 1,
+     "false_on": 2,
+     "false_off": 4
+    },
+    "c004": {
+     "reference": 94,
+     "missed_on": 13,
+     "missed_off": 2,
+     "false_on": 1,
+     "false_off": 0
+    }
+   },
+   "cameras": {
+    "missed": {
+     "units": 12,
+     "saved": 180,
+     "reference": 1575,
+     "drop_per_100": 11.4,
+     "range": [
+      4.3,
+      18.6
+     ],
+     "equal_weight": {
+      "drop_per_100": 9.5,
+      "range": [
+       4.2,
+       14.8
+      ]
+     },
+     "direction": {
+      "better": 11,
+      "worse": 0,
+      "tied": 1,
+      "sign_test_p": 0.00098
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 8.4,
+       "highest": 13.5,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "Urban1",
+        "SVMOT scene 2"
+       ],
+       "drop_per_100": 5.7,
+       "range": [
+        2.3,
+        10.8
+       ],
+       "saved": 62,
+       "reference": 1081
+      }
+     }
+    },
+    "total_errors": {
+     "units": 12,
+     "saved": 176,
+     "reference": 1575,
+     "drop_per_100": 11.2,
+     "range": [
+      4.3,
+      18.0
+     ],
+     "equal_weight": {
+      "drop_per_100": 9.5,
+      "range": [
+       3.9,
+       15.1
+      ]
+     },
+     "direction": {
+      "better": 11,
+      "worse": 1,
+      "tied": 0,
+      "sign_test_p": 0.00635
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 8.4,
+       "highest": 13.3,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "Urban1",
+        "SVMOT scene 2"
+       ],
+       "drop_per_100": 5.8,
+       "range": [
+        2.3,
+        11.2
+       ],
+       "saved": 63,
+       "reference": 1081
+      }
+     }
+    }
+   },
+   "sites": {
+    "missed": {
+     "units": 9,
+     "saved": 180,
+     "reference": 1575,
+     "drop_per_100": 11.4,
+     "range": [
+      4.1,
+      20.4
+     ],
+     "equal_weight": {
+      "drop_per_100": 11.0,
+      "range": [
+       4.5,
+       17.4
+      ]
+     },
+     "direction": {
+      "better": 9,
+      "worse": 0,
+      "tied": 0,
+      "sign_test_p": 0.00391
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 8.4,
+       "highest": 16.4,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "Urban1",
+        "SVMOT scene 2"
+       ],
+       "drop_per_100": 5.7,
+       "range": [
+        1.9,
+        11.2
+       ],
+       "saved": 62,
+       "reference": 1081
+      }
+     }
+    },
+    "total_errors": {
+     "units": 9,
+     "saved": 176,
+     "reference": 1575,
+     "drop_per_100": 11.2,
+     "range": [
+      4.1,
+      19.8
+     ],
+     "equal_weight": {
+      "drop_per_100": 11.7,
+      "range": [
+       6.0,
+       17.4
+      ]
+     },
+     "direction": {
+      "better": 9,
+      "worse": 0,
+      "tied": 0,
+      "sign_test_p": 0.00391
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 8.4,
+       "highest": 16.1,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "Urban1",
+        "SVMOT scene 2"
+       ],
+       "drop_per_100": 5.8,
+       "range": [
+        1.9,
+        11.3
+       ],
+       "saved": 63,
+       "reference": 1081
+      }
+     }
+    }
+   }
+  },
+  "yolox_nano": {
+   "per_camera": {
+    "M-30": {
+     "reference": 266,
+     "missed_on": 20,
+     "missed_off": 20,
+     "false_on": 0,
+     "false_off": 0
+    },
+    "M-30-HD": {
+     "reference": 236,
+     "missed_on": 7,
+     "missed_off": 6,
+     "false_on": 0,
+     "false_off": 0
+    },
+    "SVMOT scene 5": {
+     "reference": 32,
+     "missed_on": 12,
+     "missed_off": 11,
+     "false_on": 1,
+     "false_off": 0
+    },
+    "SVMOT scene 6": {
+     "reference": 67,
+     "missed_on": 27,
+     "missed_off": 14,
+     "false_on": 5,
+     "false_off": 4
+    },
+    "SVMOT scene 1": {
+     "reference": 50,
+     "missed_on": 14,
+     "missed_off": 12,
+     "false_on": 1,
+     "false_off": 1
+    },
+    "SVMOT scene 2": {
+     "reference": 222,
+     "missed_on": 198,
+     "missed_off": 181,
+     "false_on": 3,
+     "false_off": 2
+    },
+    "SVMOT scene 3": {
+     "reference": 20,
+     "missed_on": 7,
+     "missed_off": 7,
+     "false_on": 1,
+     "false_off": 2
+    },
+    "SVMOT scene 4": {
+     "reference": 165,
+     "missed_on": 51,
+     "missed_off": 39,
+     "false_on": 5,
+     "false_off": 2
+    },
+    "Urban1": {
+     "reference": 272,
+     "missed_on": 180,
+     "missed_off": 117,
+     "false_on": 18,
+     "false_off": 17
+    }
+   },
+   "cameras": {
+    "missed": {
+     "units": 9,
+     "saved": 109,
+     "reference": 1330,
+     "drop_per_100": 8.2,
+     "range": [
+      2.0,
+      16.1
+     ],
+     "equal_weight": {
+      "drop_per_100": 7.2,
+      "range": [
+       0.7,
+       13.8
+      ]
+     },
+     "direction": {
+      "better": 7,
+      "worse": 0,
+      "tied": 2,
+      "sign_test_p": 0.01562
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 4.3,
+       "highest": 10.2,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "SVMOT scene 6",
+        "Urban1"
+       ],
+       "drop_per_100": 3.3,
+       "range": [
+        0.5,
+        6.9
+       ],
+       "saved": 33,
+       "reference": 991
+      }
+     }
+    },
+    "total_errors": {
+     "units": 9,
+     "saved": 115,
+     "reference": 1330,
+     "drop_per_100": 8.6,
+     "range": [
+      2.2,
+      16.6
+     ],
+     "equal_weight": {
+      "drop_per_100": 7.5,
+      "range": [
+       0.2,
+       14.7
+      ]
+     },
+     "direction": {
+      "better": 7,
+      "worse": 1,
+      "tied": 1,
+      "sign_test_p": 0.07031
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 4.8,
+       "highest": 10.8,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "SVMOT scene 6",
+        "Urban1"
+       ],
+       "drop_per_100": 3.7,
+       "range": [
+        0.4,
+        7.8
+       ],
+       "saved": 37,
+       "reference": 991
+      }
+     }
+    }
+   },
+   "sites": {
+    "missed": {
+     "units": 8,
+     "saved": 109,
+     "reference": 1330,
+     "drop_per_100": 8.2,
+     "range": [
+      1.8,
+      18.0
+     ],
+     "equal_weight": {
+      "drop_per_100": 8.1,
+      "range": [
+       0.9,
+       15.3
+      ]
+     },
+     "direction": {
+      "better": 7,
+      "worse": 0,
+      "tied": 1,
+      "sign_test_p": 0.01562
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 4.3,
+       "highest": 13.0,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "SVMOT scene 6",
+        "Urban1"
+       ],
+       "drop_per_100": 3.3,
+       "range": [
+        0.5,
+        7.2
+       ],
+       "saved": 33,
+       "reference": 991
+      }
+     }
+    },
+    "total_errors": {
+     "units": 8,
+     "saved": 115,
+     "reference": 1330,
+     "drop_per_100": 8.6,
+     "range": [
+      2.0,
+      18.6
+     ],
+     "equal_weight": {
+      "drop_per_100": 8.4,
+      "range": [
+       0.3,
+       16.5
+      ]
+     },
+     "direction": {
+      "better": 7,
+      "worse": 1,
+      "tied": 0,
+      "sign_test_p": 0.07031
+     },
+     "dependence": {
+      "without_one": {
+       "lowest": 4.8,
+       "highest": 13.8,
+       "lowest_without": "Urban1"
+      },
+      "without_two": {
+       "removed": [
+        "SVMOT scene 6",
+        "Urban1"
+       ],
+       "drop_per_100": 3.7,
+       "range": [
+        0.4,
+        8.2
+       ],
+       "saved": 37,
+       "reference": 991
+      }
+     }
+    }
+   }
+  }
+ },
+ "reading": {
+  "conditions_met": {
+   "missed": true,
+   "total_errors": true
+  },
+  "effect": "spread"
+ }
+}
