@@ -1,5 +1,6 @@
 """Second detector on the hard scenes: pinned choices, control, coverage and reading."""
 import json
+from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
@@ -173,3 +174,15 @@ def test_check_finds_a_changed_image(data):
                                            "passed": True}
     (folder / "0007.jpg").write_bytes(b"changed")
     assert h.check(data, "svmot_test")["wrong"] == [f"{SEQ}/img/0007.jpg"]
+
+
+def test_recorded_result_follows_from_its_own_counts():
+    path = Path("experiments/hard_scenes_second_detector_v1_result.json")
+    result = json.loads(path.read_text())
+    again = h.read(list(result["sets"].values()))
+    assert again == result
+    assert result["reading"] == "holds"
+    assert set(result["verdicts"]["gate_off"].values()) == {"supported"}
+    assert result["gain_gate_off"]["nano"] == {
+        "svmot_test": 14, "svmot_extra": 31, "urban1": 63, "pooled": 108}
+    assert result["gain_gate_off"]["yolox_x"]["pooled"] == 139

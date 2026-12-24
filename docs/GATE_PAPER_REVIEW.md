@@ -77,6 +77,11 @@ clips, gate off changed no count on the two clips where it was tried, and the
 aspect-free gate changed none on 12 lines fixed in advance. A small gain, or
 none, is a real possibility.
 
+*2026-12-24, answered:* the cost appeared with the small detector too. Gate off
+recovered 108 of 828 crossings, against 139 with YOLOX-X, and was supported on all
+three sets ([result](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)).
+The gain roughly halved on SVMOT, so its size still depends on the detector.
+
 ## 5. Who still uses the gate
 
 Official ByteTrack and BoT-SORT leave it out, so a reviewer may call this a
