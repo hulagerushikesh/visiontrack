@@ -102,6 +102,11 @@ already on the laptop: **no download and no cost.**
   vehicles would break those limits. Write down the predicted order of the
   cameras, then compare it with the measured loss.
 - **Limit:** twelve cameras are few, so only a strong pattern would show.
+- **Done 2026-12-24, four days early:** the limits predict the loss **in part**.
+  They pick out the lost crossings within a camera, but they cannot rank the
+  cameras ([result](GATE_LIMITS_PREDICTION.md#result-2026-12-24)). The planned
+  person-against-car figure became one sentence in the paper, to stay within six
+  pages. The paper has the result since the seventh draft.
 
 ### S5. Gate width (should do)
 

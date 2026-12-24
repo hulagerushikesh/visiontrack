@@ -7,11 +7,13 @@ already published, so this checks an explanation; it is not a frozen test.
 flags the reference crossings whose vehicle breaks the gate's limit. It never
 reads a detection or a tracker result. ``replay`` repeats the published gate-on
 and gate-off runs to learn which crossings each one missed. ``compare`` puts the
-two side by side. Rows that name label frames stay owner-local.
+two side by side. ``explore`` was added after the comparison: it asks whether the
+timing of the refusals matters. Rows that name label frames stay owner-local.
 
   python -m experiments.gate_limits predict --data <folder of the intakes> --rows <local dir>
   python -m experiments.gate_limits replay  --data <...> --rows <local dir> [--venue svmot]
   python -m experiments.gate_limits compare --rows <local dir>
+  python -m experiments.gate_limits explore --data <...> --rows <local dir>
 """
 from __future__ import annotations
 
@@ -48,12 +50,14 @@ from visiontrack.tracking.config import TrackerConfig
 HERE = Path(__file__).resolve().parent
 PREDICTION = HERE / "gate_limits_v1_prediction.json"
 RESULT = HERE / "gate_limits_v1_result.json"
+EXPLORATION = HERE / "gate_limits_v1_exploration.json"
 GATE = chi2_gating_threshold(4)
 MIN_IOU = TrackerConfig().match_iou_thresh
 MAX_GAP = TrackerConfig().max_age  # frames without a label before the filter starts again
 VARIANTS = ("gate_on", "gate_off")
 SHUFFLES, SEED = 100_000, 20261224
 LEVEL = 0.05
+WINDOWS = (0, 3, 10, 30)  # exploration only: frames before the line that count as a flag
 
 
 # --- what the gate allows ------------------------------------------------------------
@@ -219,15 +223,19 @@ VENUES = {"roundabouthd": roundabouthd, "motorway": motorway, "urban1": urban,
 
 # --- the three steps -----------------------------------------------------------------------
 
-def predict_venue(name: str, data: Path) -> dict:
-    """Owner-local rows: per unit, one flag per reference crossing, in counting order."""
+def predict_venue(name: str, data: Path, window: int | None = None) -> dict:
+    """Owner-local rows: per unit, one flag per reference crossing, in counting order.
+
+    ``window`` replaces the one-second look-back, for the exploration only.
+    """
     out = {}
     for unit in VENUES[name](data):
         found, tested, refused = {}, 0, 0
         for ident, boxes in by_vehicle(unit["labels"]).items():
             found[ident], n = refusals(boxes)
             tested, refused = tested + n, refused + len(found[ident])
-        flags = [[flag(e, found, unit["lookback"]) for e in events]
+        lookback = unit["lookback"] if window is None else min(window, unit["lookback"])
+        flags = [[flag(e, found, lookback) for e in events]
                  for events in unit["count"](centres_of(unit["labels"]))]
         out[unit["unit"]] = {"camera": unit["camera"], "flags": flags,
                              "frames_tested": tested, "frames_refused": refused}
@@ -327,9 +335,12 @@ def within_camera(tables: list[tuple[int, int, int, int]]) -> dict:
             "p": float(f"{p:.2g}"), "holds": bool(observed > expected and p < LEVEL)}
 
 
-def compare(rows: dict, replays: dict, prediction: dict) -> dict:
-    measured = camera_spread.visiontrack_cameras()
-    digests = published_digests()
+def paired(rows: dict, replays: dict) -> dict:
+    """Per camera, (flagged, found with the gate, found without) for every crossing.
+
+    Stops unless each replay is the published run and its counts match.
+    """
+    measured, digests = camera_spread.visiontrack_cameras(), published_digests()
     crossing_rows: dict[str, list[tuple[bool, bool, bool]]] = {c: [] for c in measured}
     for unit, row in replays.items():
         for variant in VARIANTS:
@@ -342,19 +353,32 @@ def compare(rows: dict, replays: dict, prediction: dict) -> dict:
     for camera, items in crossing_rows.items():
         got = (len(items), sum(not a for _, a, _ in items), sum(not b for _, _, b in items))
         want = tuple(measured[camera][k] for k in ("reference", "missed_on", "missed_off"))
-        if got != want or prediction[camera]["reference"] != want[0]:
+        if got != want:
             raise ValueError(f"{camera}: {got} differs from the published {want}")
+    return crossing_rows
 
+
+GROUPS = {"recovered": lambda a, b: not a and b, "missed_by_both": lambda a, b: not a and not b,
+          "found_only_with_gate": lambda a, b: a and not b}
+
+
+def tables_of(crossing_rows: dict) -> dict:
+    """{group: {camera: (crossings, flagged, in group, flagged in group)}}."""
     def table(items, test):
         group = [f for f, a, b in items if test(a, b)]
         return len(items), sum(f for f, _, _ in items), len(group), sum(group)
+    return {k: {c: table(v, test) for c, v in crossing_rows.items()}
+            for k, test in GROUPS.items()}
 
-    groups = {"recovered": lambda a, b: not a and b, "missed_by_both": lambda a, b: not a and not b,
-              "found_only_with_gate": lambda a, b: a and not b}
-    tables = {k: {c: table(v, test) for c, v in crossing_rows.items()}
-              for k, test in groups.items()}
-    drop = {c: 100 * (m["missed_on"] - m["missed_off"]) / m["reference"]
+
+def missed_drop(measured: dict) -> dict:
+    return {c: 100 * (m["missed_on"] - m["missed_off"]) / m["reference"]
             for c, m in measured.items()}
+
+
+def compare(rows: dict, replays: dict, prediction: dict) -> dict:
+    measured = camera_spread.visiontrack_cameras()
+    tables, drop = tables_of(paired(rows, replays)), missed_drop(measured)
     share = {c: 100 * p["flagged"] / p["reference"] for c, p in prediction.items()}
     frames = {c: p["frames_refused"] / p["frames_tested"] for c, p in prediction.items()}
     names = list(measured)
@@ -392,6 +416,29 @@ def compare(rows: dict, replays: dict, prediction: dict) -> dict:
             "found_only_with_gate": within_camera(list(tables["found_only_with_gate"].values()))}}
 
 
+def explore(by_window: dict, replays: dict) -> dict:
+    """Written after the comparison: does it matter how close to the line the refusal is?"""
+    drop = missed_drop(camera_spread.visiontrack_cameras())
+    out: dict = {"method": "docs/GATE_LIMITS_PREDICTION.md#a-look-made-after-the-comparison",
+                 "status": "exploration, chosen after seeing the comparison; tests nothing",
+                 "windows": {}, "one_second_by_source": {}}
+    for window, rows in by_window.items():
+        tables = tables_of(paired(rows, replays))
+        share = {c: round(100 * t[1] / t[0], 1) for c, t in tables["recovered"].items()}
+        out["windows"][str(window)] = {
+            "flagged_per_100": share,
+            "between_cameras": order_check([t[1] / t[0] for t in tables["recovered"].values()],
+                                           [drop[c] for c in share]),
+            "within_cameras": within_camera(list(tables["recovered"].values())),
+            "missed_by_both": within_camera(list(tables["missed_by_both"].values()))}
+        if window == max(by_window):
+            for name, wanted in (("RoundaboutHD and SVMOT", ("c0", "SVMOT")),
+                                 ("GRAM-RTM", ("M-30", "Urban1"))):
+                out["one_second_by_source"][name] = within_camera(
+                    [t for c, t in tables["recovered"].items() if c.startswith(wanted)])
+    return out
+
+
 def merge(folder: Path, stem: str) -> dict:
     out: dict = {}
     for name in VENUES:
@@ -405,7 +452,8 @@ def dump(path: Path, value: dict) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("step", choices=("limits", "predict", "replay", "compare"))
+    parser.add_argument("step", choices=("limits", "predict", "replay", "compare",
+                                         "explore"))
     parser.add_argument("--data", type=Path, help="folder that holds the dataset intakes")
     parser.add_argument("--rows", type=Path, help="owner-local folder for per-crossing rows")
     parser.add_argument("--venue", choices=tuple(VENUES), help="one venue only")
@@ -419,6 +467,12 @@ def main() -> None:
             raise ValueError("the local rows are not the ones behind the committed prediction")
         result = compare(rows, merge(args.rows, "replay"), prediction)
         dump(RESULT, result)
+        print(json.dumps(result, indent=1))
+    elif args.step == "explore":
+        by_window = {w: {k: v for name in VENUES
+                         for k, v in predict_venue(name, args.data, w).items()} for w in WINDOWS}
+        result = explore(by_window, merge(args.rows, "replay"))
+        dump(EXPLORATION, result)
         print(json.dumps(result, indent=1))
     else:
         step = {"predict": predict_venue, "replay": replay_venue}[args.step]

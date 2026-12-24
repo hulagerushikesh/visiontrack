@@ -136,3 +136,104 @@ explained by one camera being harder than another.
 
 Runner:
 [`experiments/gate_limits.py`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/gate_limits.py).
+
+## Result (2026-12-24)
+
+**Reading: the limits predict the loss in part.** They do not tell which cameras
+lose the most. Within a camera, they do tell which crossings are lost.
+
+| Comparison | Result | Holds? |
+|---|---|---|
+| Between the 12 cameras | rank correlation **0.17**; shuffling gives one as strong 59% of the time | **No** |
+| Between crossings of the same camera | **140 of 201** recovered crossings were flagged, against 111 if the two were unrelated; odds 2.8 times higher, about 1 chance in 8 million | **Yes** |
+
+The prediction was committed before the comparison ran, in the order shown.
+
+| Predicted order | Flagged per 100 crossings | Measured drop in missed crossings per 100 | Recovered crossings that were flagged |
+|---|---:|---:|---:|
+| RoundaboutHD c001 | 99.2 | 22.8 | 30 of 30 |
+| GRAM-RTM M-30-HD | 98.7 | 0.0 | none recovered |
+| RoundaboutHD c003 | 92.9 | 3.6 | 1 of 1 |
+| RoundaboutHD c004 | 75.5 | 19.1 | 20 of 23 |
+| SVMOT scene 2 | 65.3 | 20.7 | 43 of 46 |
+| SVMOT scene 6 | 43.3 | 25.4 | 16 of 17 |
+| SVMOT scene 4 | 41.2 | 8.5 | 13 of 14 |
+| SVMOT scene 1 | 40.0 | 4.0 | 1 of 2 |
+| GRAM-RTM Urban1 | 32.4 | 21.0 | 13 of 58 |
+| SVMOT scene 3 | 15.0 | 5.0 | 1 of 1 |
+| SVMOT scene 5 | 9.4 | 6.2 | 2 of 2 |
+| GRAM-RTM M-30 | 1.1 | 2.3 | 0 of 7 |
+
+The gate-off tracker recovered 201 crossings and lost 9 that the gate-on tracker
+had found, which gives the published net gain of 192.
+
+**What the other checks showed:**
+
+- **Ratio is the limit that real vehicles break.** It was the largest part in 776
+  of the 811 flagged crossings. No detector was run, so this is mostly how the
+  vehicles' own shapes change in the picture. The SVMOT and RoundaboutHD labels
+  began as machine output, but M-30-HD was labelled by hand and shows the same.
+- **The flag marks the gate's work more than it marks hard vehicles.** Crossings
+  missed with the gate on *and* off were flagged about as often as the rest: 79 of
+  172, against 72 expected (p = 0.14).
+- **Nine sites** give no order either (0.22, p = 0.58). Nor does the share of
+  labelled frames refused (−0.04, p = 0.92).
+
+## A look made after the comparison
+
+These two were chosen after seeing the result. They suggest reasons and test
+nothing.
+
+**A refusal costs a crossing only if it comes close to the line.** On M-30-HD
+almost every vehicle breaks the limit in the second before the line, yet the gate
+cost nothing there. Its last refusal came a median of 8 frames before the line, and
+only 8% of vehicles were refused on the crossing frame itself. The tracker had
+time to pick them up again. A shorter look-back fits better, but the order of the
+cameras still does not pass:
+
+| Look-back | Between cameras | Within cameras: odds for recovered | Odds for missed by both |
+|---|---|---:|---:|
+| One second (the method above) | 0.17, p = 0.59 | 2.8 | 1.4 |
+| 10 frames | 0.29, p = 0.35 | 3.5 | 1.5 |
+| 3 frames | 0.49, p = 0.11 | 5.3 | 1.4 |
+| The crossing frame only | 0.57, p = 0.06 | 5.1 | 1.8 |
+
+With the shorter look-backs, the crossings missed by both are also flagged
+somewhat more often than chance (p = 0.04 at 10 frames and 0.02 on the crossing
+frame). So part of the link is simply that some vehicles are hard to follow, though
+a much smaller part than for the recovered ones.
+
+**The shape explanation fits two data sets and not the third.** On RoundaboutHD
+and SVMOT, 127 of 136 recovered crossings were flagged, against 92 expected. On
+GRAM-RTM it was 13 of 65, against 19 expected, so the flag says nothing there. Those
+vehicles are small, and the earlier record found sideways position behind many of
+the Urban1 refusals. The likely cause is the detector's boxes jumping about, which
+labels cannot show. That part remains unproven.
+
+## Checks
+
+- The gate-on and gate-off runs were repeated. Every output matched its published
+  fingerprint and every count its published total.
+- The filter was written a second time, one box part at a time, without the
+  library. It gave the same flagged crossings and refused frames on all 12
+  cameras.
+- SciPy gives the same rank correlation, and 20,000 random draws give the same
+  expected count.
+- The hand limits agree with the library's filter: 0.3238 and 0.3239 for a sudden
+  change, 0.0308 and 0.0309 a frame for a steady one.
+
+## What this changes
+
+- The paper can say that vehicles' own shape changes break the gate, measured
+  without a detector, and that this goes with the crossings lost on RoundaboutHD
+  and SVMOT.
+- It must also say that the limits **do not** predict which camera will suffer, and
+  that GRAM-RTM needs another explanation.
+- Nobody should use this to decide whether their camera is safe with the gate on.
+
+Records:
+[`gate_limits_v1_prediction.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/gate_limits_v1_prediction.json),
+[`gate_limits_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/gate_limits_v1_result.json)
+and
+[`gate_limits_v1_exploration.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/gate_limits_v1_exploration.json).
+They hold totals only, with no label frames or vehicle IDs.

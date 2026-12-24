@@ -1,0 +1,130 @@
+{
+ "method": "docs/GATE_LIMITS_PREDICTION.md",
+ "status": "checks an explanation against losses already published; not a frozen test",
+ "reading": "the limits predict the loss in part",
+ "between_cameras": {
+  "rank_correlation": 0.175,
+  "p": 0.5892,
+  "holds": false
+ },
+ "within_cameras": {
+  "flagged": 140,
+  "expected_if_unrelated": 111.2,
+  "group": 201,
+  "odds_ratio": 2.76,
+  "p": 1.2e-07,
+  "holds": true
+ },
+ "cameras": {
+  "c001": {
+   "flagged_per_100": 99.2,
+   "missed_drop_per_100": 22.8,
+   "recovered": 30,
+   "recovered_and_flagged": 30
+  },
+  "c003": {
+   "flagged_per_100": 92.9,
+   "missed_drop_per_100": 3.6,
+   "recovered": 1,
+   "recovered_and_flagged": 1
+  },
+  "c004": {
+   "flagged_per_100": 75.5,
+   "missed_drop_per_100": 19.1,
+   "recovered": 23,
+   "recovered_and_flagged": 20
+  },
+  "M-30": {
+   "flagged_per_100": 1.1,
+   "missed_drop_per_100": 2.3,
+   "recovered": 7,
+   "recovered_and_flagged": 0
+  },
+  "M-30-HD": {
+   "flagged_per_100": 98.7,
+   "missed_drop_per_100": 0.0,
+   "recovered": 0,
+   "recovered_and_flagged": 0
+  },
+  "Urban1": {
+   "flagged_per_100": 32.4,
+   "missed_drop_per_100": 21.0,
+   "recovered": 58,
+   "recovered_and_flagged": 13
+  },
+  "SVMOT scene 1": {
+   "flagged_per_100": 40.0,
+   "missed_drop_per_100": 4.0,
+   "recovered": 2,
+   "recovered_and_flagged": 1
+  },
+  "SVMOT scene 2": {
+   "flagged_per_100": 65.3,
+   "missed_drop_per_100": 20.7,
+   "recovered": 46,
+   "recovered_and_flagged": 43
+  },
+  "SVMOT scene 3": {
+   "flagged_per_100": 15.0,
+   "missed_drop_per_100": 5.0,
+   "recovered": 1,
+   "recovered_and_flagged": 1
+  },
+  "SVMOT scene 4": {
+   "flagged_per_100": 41.2,
+   "missed_drop_per_100": 8.5,
+   "recovered": 14,
+   "recovered_and_flagged": 13
+  },
+  "SVMOT scene 5": {
+   "flagged_per_100": 9.4,
+   "missed_drop_per_100": 6.2,
+   "recovered": 2,
+   "recovered_and_flagged": 2
+  },
+  "SVMOT scene 6": {
+   "flagged_per_100": 43.3,
+   "missed_drop_per_100": 25.4,
+   "recovered": 17,
+   "recovered_and_flagged": 16
+  }
+ },
+ "pooled": {
+  "reference": 1575,
+  "flagged": 811,
+  "largest_part": {
+   "centre_x": 15,
+   "centre_y": 1,
+   "aspect": 776,
+   "height": 19
+  }
+ },
+ "reported_only": {
+  "between_sites": {
+   "rank_correlation": 0.217,
+   "p": 0.5813,
+   "holds": false
+  },
+  "share_of_frames_between_cameras": {
+   "rank_correlation": -0.035,
+   "p": 0.92,
+   "holds": false
+  },
+  "missed_by_both": {
+   "flagged": 79,
+   "expected_if_unrelated": 71.8,
+   "group": 172,
+   "odds_ratio": 1.37,
+   "p": 0.14,
+   "holds": false
+  },
+  "found_only_with_gate": {
+   "flagged": 7,
+   "expected_if_unrelated": 6.1,
+   "group": 9,
+   "odds_ratio": 3.7,
+   "p": 0.74,
+   "holds": false
+  }
+ }
+}
