@@ -199,8 +199,8 @@ endorsement request from 24 to 28 December, so that it goes out with the S1
 result in the paper. S1 was started and finished two days early. **The finding
 holds**: with the small detector, gate off recovered 108 of 828 crossings, against
 139 with YOLOX-X, and was supported on all three sets
-([result](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)). The paper text
-still has to be updated with it.
+([result](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)). The paper has
+it since the fifth draft, in a section of its own.
 
 ## Dates that cannot slip
 

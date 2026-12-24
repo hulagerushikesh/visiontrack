@@ -54,7 +54,7 @@ rule, default, verdict or published number.
   - A fixed aspect-ratio noise does not allow for shape change.
   - A height-scaled position noise does not allow for small, fast vehicles.
 - MOT17 pedestrians: negligible change.
-- Limits: one tracker family; mainly one detector; mostly straight roads;
+- Limits: one tracker family; mainly one detector family; mostly straight roads;
   turning traffic at junctions untested.
 
 ## 1. Introduction
@@ -450,11 +450,12 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
 
 ## 9. Limitations
 
-- **One tracker family, mainly one detector.**
+- **One tracker family, mainly one detector family.**
   - The ByteTrack replication shares VisionTrack's design and data, and the
     gate's placement in it was our choice.
-  - Other designs and other detectors are untested, and the second detector
-    shrank the benefit.
+  - The two detectors are sizes of one model and differ in input size too, so
+    neither can be blamed alone for the smaller gain. Other tracker and detector
+    designs are untested.
 - **No turning traffic.**
   - All views are elevated roads with mostly straight paths. Busy junctions,
     where the gate may help, are untested.

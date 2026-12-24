@@ -1,4 +1,4 @@
-% Fourth draft (own hostile review, docs/GATE_PAPER_REVIEW.md), 2026-12-23. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Fifth draft (second detector on the hard scenes added), 2026-12-24. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -22,25 +22,26 @@ Pre-registered Line-Crossing Tests on Fixed Traffic Cameras}
 \begin{abstract}
 Many online multi-object trackers inherit a Kalman-filter motion gate that
 rejects detection--track pairings whose Mahalanobis distance exceeds a fixed
-chi-square limit. The gate was designed with pedestrian video in mind. We ask
+chi-square limit. It was designed with pedestrian video in mind; we ask
 whether it helps or harms vehicle counting on fixed traffic cameras. In one
-ByteTrack-style tracker we switch only this gate off and count directed line
+ByteTrack-style tracker we switch only this gate off and count line
 crossings against human-labelled trajectories, under rules frozen before each
 run. On three of four test sets (GRAM-RTM motorway, SVMOT and
 GRAM-RTM Urban1), switching the gate off reduced missed crossings (30 to 24,
 23 to 4 and 169 to 112) within a prespecified false-count allowance. On the
-fourth (RoundaboutHD) missed crossings also fell, from 69 to 22, but one camera
-gained a single error, which its frozen rule did not allow. When the tracker
-was given SVMOT's labelled boxes instead of detector output, the gate still
-added 71 missed crossings out of 556, with uniform scores and with the publisher's original
-scores alike. Adding the same gate to the authors' official ByteTrack code,
-through their own unused gate function, cost 180 crossings across the four
-test sets against 192 in our tracker, in the same direction on every set. A
-decomposition of gate refusals points to vehicle shape change
-and to small, fast vehicles, which a fixed aspect-ratio noise and a
-height-scaled position noise do not accommodate. On MOT17 pedestrians the
-change was negligible. The evidence covers one tracker family, mainly one detector and
-mostly straight roads; turning traffic at junctions remains untested.
+fourth (RoundaboutHD) misses also fell, from 69 to 22, but one camera
+gained one error, which its frozen rule did not allow. Three further
+checks repeated the loss. With SVMOT's labelled boxes in place of detections,
+the gate still added 71 missed crossings out of 556. With a much smaller
+detector on SVMOT and Urban1, switching it off recovered 108 of 828 crossings,
+against 139 with the main one; the gain held on Urban1 and roughly halved on
+SVMOT. In the authors' official ByteTrack code the same gate cost 180
+crossings across the four test sets, against 192 in our tracker. Refusals
+point to vehicle shape change and small, fast vehicles, which a fixed
+aspect-ratio noise and a height-scaled position noise do not accommodate. On
+MOT17 pedestrians the change was negligible. The evidence covers one tracker
+family, mainly one detector family and mostly straight roads; turning traffic is
+untested.
 \end{abstract}
 
 \section{Introduction}
@@ -62,7 +63,7 @@ and change aspect ratio quickly as they approach and pass.
 
 We test one narrow question: \emph{in a ByteTrack-style tracker, does turning
 the motion gate off change how many vehicle line crossings are missed?} We make
-five contributions:
+six contributions:
 \begin{itemize}
 \item Four line-crossing tests on public fixed-camera traffic data, each with
 its counting line, matching rule and decision rule frozen before its run
@@ -70,6 +71,8 @@ its counting line, matching rule and decision rule frozen before its run
 one does not; we report all four at equal weight.
 \item A replication in the authors' official ByteTrack code, with the gate
 added through their own function (Section~\ref{sec:second}).
+\item A repeat with a much smaller detector on the two datasets where switching
+the gate off had recovered the most crossings (Section~\ref{sec:nano}).
 \item A check with labelled boxes, with uniform and with original detection
 scores, showing that the loss does not need detector errors to occur
 (Section~\ref{sec:clean}).
@@ -171,7 +174,8 @@ developed on RoundaboutHD, so only its GRAM-RTM results are fully fresh.
 
 \textbf{Detections.} GRAM-RTM and SVMOT use one pinned YOLOX-X~\cite{ge2021yolox}
 model at 640-pixel input, with a confidence floor of 0.1 and the four COCO
-vehicle classes. RoundaboutHD's archive includes raw detector output for every
+vehicle classes. The repeats in Section~\ref{sec:nano} swap in YOLOX-nano at
+416-pixel input and change nothing else. RoundaboutHD's archive includes raw detector output for every
 frame (scores from 0.30, about 21 boxes per frame), which we used unchanged;
 the publisher does not document the detector. Because its labels were made by
 correcting detector proposals, these detections and the reference may share
@@ -207,7 +211,9 @@ crossings from 53 to 6 of 93; that camera is therefore not among the three we
 test. On SVMOT, 1,058 of the 8,250 test frames, from eight of the nine
 sequences and none later than frame 300, had been opened a week earlier for
 exploratory checks, some of which compared gates; switching the gate off
-recovered no crossing in those clips. On GRAM-RTM and Urban1 only the labels'
+recovered no crossing in those clips. The smaller detector had also run on short
+clips of ten of the 25 SVMOT sequences, with other settings and lines; gate off
+was tried on two of them and changed no count. On GRAM-RTM and Urban1 only the labels'
 completeness had been checked. To see how much the SVMOT result rests on what
 had been seen, we split it at frame 300 after the fact. In the later frames,
 missed crossings fell from 16 to 1 of 74, with no false crossings either way.
@@ -293,10 +299,6 @@ from four other scenes (457 crossings), misses fell from 82 to 19 and false
 crossings from 5 to 2. Because SVMOT was chosen again knowing its first
 result, we report this as supporting evidence only. Clips from two of the 16
 had also been opened before; without those two the counts are the same.
-Re-running the GRAM-RTM
-motorway sequences with the much smaller YOLOX-nano detector, gate off was
-again supported, but its gain shrank from six crossings to one: the size of the
-effect depends on the detector.
 
 \textbf{Line placement.} The GRAM-RTM protocol also fixed two sensitivity
 lines in advance, at 40\% and 60\% of the frame height. Gate off missed fewer
@@ -306,8 +308,8 @@ did not depend on which of the three lines was used.
 
 \textbf{The aspect-free gate.} With YOLOX-X detections, dropping aspect ratio
 from the gate never did better than switching the gate off, and on the motorway
-pair it did not help at all. (With YOLOX-nano on that pair it missed one fewer,
-25 against 26.) It matched
+pair it did not help at all. (With YOLOX-nano it missed one fewer on that pair,
+25 against 26, and more over SVMOT and Urban1, 428 against 381.) It matched
 gate off on SVMOT's test scenes (4 misses each, though with two more false
 crossings), recovered none of the six motorway misses, and on Urban1 recovered
 26 of the 57 that gate off recovered. On the SVMOT extra scenes it missed 33
@@ -318,10 +320,57 @@ GRAM-RTM and Urban1.
 switching the gate off changed HOTA from 47.78 to 47.97 and ID switches from
 190 to 185, a negligible change.
 
+\section{A smaller detector}
+\label{sec:nano}
+
+The gate might matter only with one particular detector. We therefore repeated
+the runs with YOLOX-nano, a much smaller model, keeping every line, matching
+limit and decision rule. On the GRAM-RTM motorway pair gate off was again
+supported, but its gain shrank from six crossings to one. We then froze a rule
+for SVMOT (all 25 sequences) and Urban1, where gate off had recovered the most
+crossings: the finding would hold if gate off was supported on every set and
+kept at least half of its earlier gain of 139. RoundaboutHD, whose test used the
+publisher's detections, was not repeated.
+
+\begin{table}[t]
+\centering
+\caption{Missed crossings with two detectors, gate on $\rightarrow$ off.}
+\label{tab:nano}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Test set (reference) & YOLOX-X & YOLOX-nano \\
+\midrule
+SVMOT, 2 test scenes (99) & 23 $\rightarrow$ 4 & 39 $\rightarrow$ 25 \\
+SVMOT, 4 further scenes (457) & 82 $\rightarrow$ 19 & 270 $\rightarrow$ 239 \\
+GRAM-RTM Urban1 (272) & 169 $\rightarrow$ 112 & 180 $\rightarrow$ 117 \\
+\midrule
+Pooled (828) & 274 $\rightarrow$ 135 & 489 $\rightarrow$ 381 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+It held (Table~\ref{tab:nano}). Gate off was supported on all three sets and
+recovered 108 crossings, while false crossings fell from 34 to 28 and ID
+switches from 1,708 to 801. The gain was uneven: 63 crossings on Urban1 against
+57 before, but 45 on SVMOT against 82. The small detector is also much weaker
+here. Even with the gate off it missed 381 crossings, so removing the gate cut
+its misses by 22\%, against 51\% with YOLOX-X.
+
+To separate the detector from the gate, we counted a vehicle as \emph{covered}
+if a detection overlapped its labelled box (IoU at least 0.5) in at least half
+of its labelled frames within 15 frames of the crossing. YOLOX-nano covered 643
+of the 828 vehicles and YOLOX-X 803. Among covered vehicles, gate off cut
+misses from 310 to 208 with YOLOX-nano and from 249 to 110 with YOLOX-X; among
+the rest it changed little (179 to 173, and 25 to 25). The size of the effect
+therefore depends on the detector, but the loss itself appeared with both.
+% Added 2026-12-24. Record: docs/HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md and
+% experiments/hard_scenes_second_detector_v1_result.json.
+
 \section{A second implementation}
 \label{sec:second}
 
-All results above come from VisionTrack's code. To test whether the loss
+All results so far come from VisionTrack's code. To test whether the loss
 belongs to the gate rather than to our implementation, we repeated the four
 comparisons in the authors' official ByteTrack code at a pinned commit. Its
 matching module already contains a Mahalanobis gate function that its tracker
@@ -473,10 +522,11 @@ rather than matters of interpretation.
 
 \section{Limitations}
 
-\textbf{One tracker family, mainly one detector.} The official ByteTrack
+\textbf{One tracker family, mainly one detector family.} The official ByteTrack
 replication shares VisionTrack's design and data, and we chose where to place
-its gate. Trackers of other designs, and other detectors, are untested; the
-second detector shrank the benefit. \textbf{No turning traffic.} All views are elevated
+its gate. Our two detectors are sizes of the same model, and they also differ in
+input size, so we cannot say which of the two shrank the benefit. Trackers and
+detectors of other designs are untested. \textbf{No turning traffic.} All views are elevated
 roads with mostly straight paths; busy junctions, where the gate may help, are
 untested. We asked for a public junction dataset with complete vehicle labels
 and suitable terms, and none was available within this study.
@@ -499,8 +549,8 @@ existing results and is not an independent test.
 On fixed traffic cameras, switching off a Kalman motion gate tuned for
 pedestrians reduced missed line crossings in all four pre-registered tests and
 met the frozen decision rule in three. The gate cost crossings again in the
-authors' official ByteTrack code, and on SVMOT it did so even with labelled
-boxes. Practitioners counting vehicles with a DeepSORT-style gate should check whether it refuses their vehicles, starting
+authors' official ByteTrack code and with a much smaller detector, and on SVMOT
+it did so even with labelled boxes. Practitioners counting vehicles with a DeepSORT-style gate should check whether it refuses their vehicles, starting
 with the aspect-ratio component. Whether the gate helps at busy junctions, and
 whether the effect holds in other tracker families, remain open.
 

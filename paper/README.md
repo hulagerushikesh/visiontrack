@@ -18,14 +18,15 @@ The manuscript is licensed under
 repository stays under the MIT license. The study's evidence and replay command
 are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 
-# Gate paper — first draft
+# Gate paper — fifth draft
 
-*A Motion Gate Tuned for Pedestrians Loses Vehicles.* First draft,
-2026-12-18, not submitted anywhere. Plan and timeline:
+*A Motion Gate Tuned for Pedestrians Loses Vehicles.* First draft
+2026-12-18, fifth 2026-12-24, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — about four and a half IEEE two-column pages
-  (third draft after a full reread, 2026-12-20); conference limits are usually six. Lines marked
+- `visiontrack-gate.tex` — six IEEE two-column pages, the last one part-filled
+  (fifth draft, with the second detector on the hard scenes); conference limits
+  are usually six. Lines marked
   `VERIFY` must be checked before posting, and `UPDATE` marks the GraphiCon
   citation, which waits on its proceedings. Figures are read from
   `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings
