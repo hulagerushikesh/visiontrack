@@ -58,7 +58,10 @@ recovered 108 crossings of 828, against 139 with YOLOX-X.
 - **L1.** One tracker and mainly one detector. The second detector shrank the
   benefit. *Narrowed 2026-12-19:* the gate's loss
   [replicated in official ByteTrack](SECOND_TRACKER_PROTOCOL.md#result-2026-12-19)
-  (gap 180 against 192), so the limit is now one tracker family.
+  (gap 180 against 192), so the limit is now one tracker family. *Narrowed
+  2026-12-24:* the loss also [appeared with YOLOX-nano](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)
+  (108 recovered of 828, against 139), so the limit is now mainly one detector
+  family.
 - **L2.** Turning traffic at busy junctions is untested. That is where the
   gate is most likely to help, and no source has met our terms. *Fixed
   2026-12-19:* no junction venue was in reach by the 2026-12-18 reading, so
