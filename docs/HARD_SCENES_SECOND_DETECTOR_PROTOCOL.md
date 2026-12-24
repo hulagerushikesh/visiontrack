@@ -132,7 +132,10 @@ runs must give byte-identical output. No download and no cost.
 
 ## Owner's prediction
 
-*To be written here before the detector runs.*
+Given on 2026-12-24, before the detector ran, choosing from four ranges (70 or
+more, 20 to 69, 1 to 19, none or worse): **70 or more of the 139 crossings**,
+so at least half of the gain survives. The prediction decides nothing. It is
+recorded so that it can be compared with the result.
 
 ## Runner
 
