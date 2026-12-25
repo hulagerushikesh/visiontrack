@@ -483,6 +483,18 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
       at 28.
   - **A minimum position allowance in pixels:** tried in development only; no
     crossing changed.
+- **Raising the limit recovers most of the loss, not all of it**
+  ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet: read
+  Lu et al. (AI City 2021) first.*
+  - RoundaboutHD (3 cameras) and SVMOT (25 sequences), 801 crossings. Gate off
+    gains 129.
+  - Recovered at 13.28, 18.47 and 50: 32, 71 and **114** (25%, 55%, 88%).
+  - Total errors from 9.4877 to no gate: 184, 154, 114, 70, 55. No limit beat no
+    gate.
+  - The sets differ: at 18.47, 38 of 47 on RoundaboutHD but 33 of 82 on SVMOT.
+  - Rules fixed before the run, but on data already used, with both ends known. Give
+    the whole curve and recommend no value.
+  - 50 is Liu et al.'s number only. They also added a fixed term to the uncertainty.
 - **Removing the gate can expose the counter.**
   - The RoundaboutHD failure was one wobbling track, and RoundaboutHD was the
     only test with the plain counter.

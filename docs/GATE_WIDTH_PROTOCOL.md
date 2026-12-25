@@ -181,3 +181,80 @@ go-ahead. Only counts, totals and fingerprints are published.
 published settings each) matched the published fingerprints and crossing counts, and
 the ID-switch totals where they exist. Each was replayed twice. It took about six
 minutes. **No new limit has been run.**
+
+## Result, 2026-12-25
+
+Run once, with the owner's approval, after these rules were merged. Both published
+settings matched again for every camera and sequence before any new limit ran, and
+every replay was byte-identical. Full counts:
+[`experiments/gate_width_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/gate_width_v1_result.json).
+
+**The reading is "both".** The widest limit, 50, brought back 114 of the 129
+crossings (88%). "Only the limit" needed 117, so it missed that bar by three.
+
+| 801 crossings | Correct / false / missed | Total errors | Recovered, of 129 | Refused per 1,000 judged |
+|---|---|---:|---:|---:|
+| 9.4877 | 627 / 10 / 174 | 184 | 0 | 113.5 |
+| 13.28 | 659 / 12 / 142 | 154 | 32 (25%) | 81.9 |
+| 18.47 | 698 / 11 / 103 | 114 | 71 (55%) | 60.4 |
+| 50 | 741 / 10 / 60 | 70 | **114 (88%)** | 26.0 |
+| No gate | 756 / 10 / 45 | **55** | 129 (100%) | none |
+
+1. **Main reading: both.** Widening helps at every step, and at 50 the tracker still
+   misses 15 more crossings than with no gate.
+2. **Is a textbook limit enough? Yes by the rule,** 71 against the 65 needed. But
+   RoundaboutHD carries it, with 38 of its 47. On SVMOT, 18.47 recovered 33 of 82
+   (40%), under half.
+3. **Does any limit beat no gate? No.** The closest, 50, makes 70 errors against 55.
+
+**The sets disagree, narrowly:**
+
+| Recovered | 13.28 | 18.47 | 50 | Reading at 50 |
+|---|---:|---:|---:|---|
+| RoundaboutHD, 3 cameras (47) | 5 | 38 | 43 (91%) | only the limit |
+| SVMOT test (19) | 7 | 9 | 17 (89%) | both |
+| SVMOT extra scenes (63) | 20 | 24 | 54 (86%) | both |
+
+One crossing either way would change the first two labels, so the shares say more
+than the labels do.
+
+**Against the prediction:** 18.47 and 50 fell inside their ranges. 13.28 came out
+just below its range, with 32 crossings where at least 33 were expected. Missed
+crossings fell at every step in total, as predicted, though not in every sequence: at
+18.47 they rose by one in c003, seq_22_morning and seq_12_morning.
+
+**ID switches on the 25 SVMOT sequences:** 2,803, 2,457, 2,058, 1,208 and 814 from
+the first row to the last.
+
+**Development camera c002, shown apart:** the wider limits recovered 1, 11 and 32 of
+its 60 crossings. Even 50 brought back only about half (53%), the weakest result of
+any camera with a large loss. It was left out of the totals before the run, and
+adding it would not change the main reading (146 of 189, 77%).
+
+### How to read it
+
+- **"Why not simply raise the number?" It helps, a lot.** On these roads most of the
+  loss comes from how strict the usual limit is for vehicles.
+- **It does not finish the job.** At more than five times the usual limit the gate
+  still refuses 26 of every 1,000 pairings it judges, and crossings are still lost.
+- **No limit from this table is recommended.** Five settings were compared on data
+  that had been used before, so choosing one here would be tuning.
+- **Next to the shape fix, looked at after the result:** on the 16 extra SVMOT
+  sequences the [scaled-ratio gate](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md#result-2026-12-24)
+  recovered 56 of 63 with 3 false crossings and 848 ID switches. Limit 50 recovered 54
+  with 4 and 906. That is too close to rank them.
+
+### Checks
+
+A second calculation gave the same crossings for all 87 new-limit results (29 cameras
+and sequences, three limits each), and the same ID switches on SVMOT. Its filter,
+crossing counter and matching step were written separately from the project's code, and
+it set the limit a different way, by shrinking the distance. It used the project's own
+association step and ID-switch scorer.
+
+### What this changes
+
+No default, preset, earlier verdict or proposal. The paper may say that raising the
+limit recovers part of the loss, with the whole curve, and that even 50 leaves some.
+It waits for one source, [Lu et al.](PAPER_SPRINT_2027_01.md#new-reading-that-changes-the-paper),
+to be read first.
