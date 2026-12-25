@@ -495,6 +495,24 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - Rules fixed before the run, but on data already used, with both ends known. Give
     the whole curve and recommend no value.
   - 50 is Liu et al.'s number only. They also added a fixed term to the uncertainty.
+- **At lower frame rates the gate costs more**
+  ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet.*
+  - SVMOT, 25 sequences, 30 frames a second thinned to 15, 10 and 5. Every starting
+    frame ran, and the labelled crossings were recounted.
+  - Extra errors with the gate, per 100 labelled crossings: 15.3 at 30, **45.7** at 15,
+    **67.5** at 10.
+  - Crossings counted correctly, gate on and off: 81% and 96% at 30, 49% and 94% at
+    15, 23% and 90% at 10.
+  - 5 is **not readable**: 37% correct even with the gate off. Say so in the same
+    sentence as the result.
+  - Same reading when the tracker's waiting times are kept in seconds: 40.6 and 65.6.
+  - The aspect-free gate brings back 83%, 19% and 13% of the gain at 30, 15 and 10.
+  - All six scenes cost more at 15 and at 10 than at 30.
+  - Refusals grow in new tracks (171, 418, 576 per 1,000) and hardly in confirmed ones
+    (144, 153, 163). The speed explanation came after the result.
+  - Rules fixed before the run. Old footage, thinned; starting frames are repeats, not
+    extra evidence. A small November check on three other clips saw no clear growth.
+  - Closest work: StableTrack (people only, no counts, gate never switched off alone).
 - **Removing the gate can expose the counter.**
   - The RoundaboutHD failure was one wobbling track, and RoundaboutHD was the
     only test with the plain counter.
@@ -530,6 +548,9 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     interval, so a gap as small as the motorway's 6 could be chance.
   - The ranges over sites were added after the results and rest on nine sites,
     so the size of the effect is known only roughly.
+- **Usual settings at lower frame rates.** The tracker's allowed error is set per frame,
+  as in DeepSORT and ByteTrack, and was not widened for slower video. That might remove
+  much of the extra loss, and it is untested. Thinned video is not a real slow camera.
 - **Our own rules.** Fixed in advance, but not reviewed by anyone else.
 - **Post-hoc mechanism.** Section 7 explains results after the fact; it is not
   an independent test. The check from labels cannot tell which camera will lose

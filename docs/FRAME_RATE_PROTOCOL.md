@@ -231,3 +231,104 @@ go-ahead. Only counts, totals and fingerprints are published.
 `check` ran on both sets. All 75 results (25 sequences, three published settings each)
 matched the published fingerprints, crossing counts and ID-switch totals, through the
 new counting code. Each was replayed twice. **No lower rate has been run.**
+
+## Result, 2026-12-25
+
+Run once, with the owner's approval, after these rules were merged. All three
+published settings matched again for every sequence before any lower rate ran, and
+every replay was byte-identical. Full counts:
+[`experiments/frame_rate_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/frame_rate_v1_result.json).
+
+**The reading is "costs more" at 15 and 10 frames a second. 5 is not readable,**
+because there the tracker counts only 37% of the crossings even with the gate off.
+
+| Frames a second | The gate's cost per 100 | Each starting frame | Readable? | Against 15.3 at 30 |
+|---:|---:|---|---|---|
+| 15 | **45.7** | 44.0, 47.5 | Yes | **Costs more** |
+| 10 | **67.5** | 67.2, 68.6, 66.7 | Yes | **Costs more** |
+| 5 | 30.5 | 29.9 to 31.6 | **No** | No reading |
+
+**What the tracker counts,** as a share of the labelled crossings:
+
+| Frames a second | Correct, gate on | Correct, aspect-free gate | Correct, gate off |
+|---:|---:|---:|---:|
+| 30 | 81.1% | 93.3% | 95.9% |
+| 15 | 49.4% | 58.1% | 94.4% |
+| 10 | **22.8%** | 31.2% | **90.0%** |
+| 5 | 5.8% | 9.5% | 36.8% |
+
+Correct / false / missed, added over all starting frames. The same vehicles appear
+once per starting frame, so these are repeats and not a larger sample.
+
+| Frames a second | Labelled | Gate on | Aspect-free gate | Gate off |
+|---:|---:|---|---|---|
+| 30 | 556 | 451 / 7 / 105 | 519 / 7 / 37 | 533 / 4 / 23 |
+| 15 | 1,107 | 547 / 14 / 560 | 643 / 12 / 464 | 1,045 / 6 / 62 |
+| 10 | 1,648 | 375 / 14 / 1,273 | 514 / 18 / 1,134 | 1,483 / 10 / 165 |
+| 5 | 3,236 | 188 / 6 / 3,048 | 308 / 19 / 2,928 | 1,190 / 22 / 2,046 |
+
+1. **The loss with the gate grows quickly. Without it, the count barely changes** down
+   to 10 frames a second.
+2. **The gate does not buy fewer false crossings** at 15 or 10. It has 14 at each, against
+   6 and 10 without it.
+3. **Settings in seconds give the same reading:** 40.6 at 15 and 65.6 at 10. So the
+   tracker's waiting times do not explain it.
+4. **Ignoring shape no longer repairs the gate.** The aspect-free gate brings back 83%
+   of the gate-off gain at 30 frames a second, 19% at 15 and 13% at 10.
+5. **Every scene agrees.** The cost at 15 and at 10 is above the cost at 30 in all six:
+
+   | Cost per 100 | Scene 1 | 2 | 3 | 4 | 5 | 6 |
+   |---:|---:|---:|---:|---:|---:|---:|
+   | 30 | 8.0 | 20.7 | 5.0 | 9.1 | 9.4 | 23.9 |
+   | 15 | 11.1 | 59.8 | 25.0 | 47.0 | 19.0 | 40.3 |
+   | 10 | 37.0 | 76.1 | 32.2 | 81.8 | 12.0 | 62.0 |
+
+   Scene 5 is the exception in size: 12.0 at 10 frames a second.
+
+**ID switches per starting frame,** gate on and gate off: 2,803 and 814 at 30, 1,521 and
+492 at 15, 1,253 and 382 at 10.
+
+**Against the prediction:** the direction, the peak at 10 and the aspect-free gate's
+small share came out as predicted. The size did not. Both readable rates are **above**
+their ranges (18 to 35, and 30 to 55), so the forecast was too low.
+
+### Where the refusals grow
+
+This was among the figures promised beforehand, but the explanation was put together
+**after** seeing it.
+
+| Pairings refused per 1,000 judged | 30 | 15 | 10 |
+|---|---:|---:|---:|
+| New tracks | 171 | 418 | 576 |
+| Confirmed tracks | 144 | 153 | 163 |
+
+Almost all of the growth is in new tracks. That fits the label-only look above: a new
+track does not know its vehicle's speed, the vehicle has moved too far by the next
+frame, and the track never gets started.
+
+### How to read it
+
+- **The 30-frame figure is not the worst case.** On these roads, slower video made the
+  gate's cost about three times as large at 15 and more than four times at 10.
+- **It is a finding about usual settings, not about every possible gate.** The tracker's
+  allowed error is set per frame, as in DeepSORT and ByteTrack, and we did not widen it
+  for wider frame spacing. Doing that might remove much of the loss. **It was not
+  tested**, and the paper must say so.
+- **It may not carry to other roads.** The November check, on three small clips, saw no
+  clear growth. These 25 sequences come from one publisher.
+- **Nothing is claimed at 5 frames a second** beyond "the tracker does not work well
+  enough there to judge the gate".
+
+### Checks
+
+A second calculation gave the same crossings and ID switches for **all 1,375 lower-rate
+results** (25 sequences, 11 starting frames, five runs), and the same cost at every
+starting frame. Its filter, frame picking, crossing counter, time limits and matching step
+were written separately. It used the project's own association step, file readers and
+ID-switch scorer, so an error in those would not show up here.
+
+### What this changes
+
+No default, preset, earlier verdict or proposal. The paper may say that on these roads
+the gate's cost grows as frames get further apart, with the figures for each rate, and
+that 5 frames a second could not be read.

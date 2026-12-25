@@ -206,6 +206,43 @@ def test_reading_needs_every_set_sequence_start_run_and_label():
         f.read(parts)
 
 
+# --- the recorded result --------------------------------------------------------------------
+
+def _recorded() -> dict:
+    return json.loads((f.HERE / "frame_rate_v1_result.json").read_text())
+
+
+def test_recorded_result_follows_from_its_own_counts():
+    result = _recorded()
+    again = f.read([{"set": name, "units": {seq: result["units"][seq] for seq in sequences}}
+                    for name, (_, sequences) in f.SETS.items()])
+    assert json.loads(json.dumps(again)) == result
+    assert result["reading"] == "costs more" == result["settings_in_seconds"]["reading"]
+    by_rate = result["by_rate"]
+    assert [by_rate[str(r)]["cost_per_100"] for r in f.LOW] == [45.7, 67.5, 30.5]
+    assert [by_rate[str(r)]["readable"] for r in f.LOW] == [True, True, False]
+    assert result["against_expectation"] == {"15": "above", "10": "above", "5": "as expected"}
+    counts = {rate: [[pooled["runs"][run][k] for k in f.COUNTS] for run in (f.ON, f.OFF)]
+              for rate, pooled in result["pooled"].items()}
+    assert counts == {"30": [[451, 7, 105], [533, 4, 23]],
+                      "15": [[547, 14, 560], [1045, 6, 62]],
+                      "10": [[375, 14, 1273], [1483, 10, 165]],
+                      "5": [[188, 6, 3048], [1190, 22, 2046]]}
+    for scene in result["cost_by_scene"].values():
+        assert min(scene["15"], scene["10"]) > scene["30"]
+
+
+def test_recorded_full_rate_is_the_published_run():
+    units = _recorded()["units"]
+    for file, sequences in f.SETS.values():
+        saved = json.loads((f.HERE / file).read_text())["sequences"]
+        for seq in sequences:
+            for run, row in units[seq]["30"][0]["runs"].items():
+                assert {k: row[k] for k in f.COUNTS} == {
+                    k: saved[seq]["crossings"][run][k] for k in f.COUNTS}
+                assert row["output_sha256"] == saved[seq]["output_sha256"][run]
+
+
 # --- the tracker on made-up frames ----------------------------------------------------------
 
 def _frames(step: float, n: int = 20) -> list[list[Detection]]:

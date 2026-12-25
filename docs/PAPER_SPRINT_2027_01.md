@@ -148,7 +148,14 @@ already on the laptop: **no download and no cost.**
   The labels alone suggest a second way to lose vehicles at 10 frames a second: a new
   track does not know a vehicle's speed yet, so the gate may refuse its second box.
   The forecast is that the gate costs more at 15 and 10. At 5 the tracker may fail
-  with or without it. **Not run yet.**
+  with or without it.
+- **Result 2026-12-25: the gate costs more** at 15 and 10 frames a second, and 5 is
+  not readable ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). Extra errors per
+  100 crossings went from 15.3 at 30 to 45.7 at 15 and 67.5 at 10. With the gate off
+  the tracker still counted 90% at 10, against 23% with it.
+- **The question a reviewer will ask next:** the tracker's allowed error is set per
+  frame. Would widening it for slower video remove the loss? Not tested. It would need
+  its own rules, and results freeze on 4 January.
 
 **Cut order if time runs short:** S6 first, then S5, then S4. S1, S2 and S3
 stay.
