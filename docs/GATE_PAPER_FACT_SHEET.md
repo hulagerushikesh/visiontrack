@@ -496,7 +496,7 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     the whole curve and recommend no value.
   - 50 is Liu et al.'s number only. They also added a fixed term to the uncertainty.
 - **At lower frame rates the gate costs more**
-  ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet.*
+  ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). In the paper since the ninth draft.
   - SVMOT, 25 sequences, 30 frames a second thinned to 15, 10 and 5. Every starting
     frame ran, and the labelled crossings were recounted.
   - Extra errors with the gate, per 100 labelled crossings: 15.3 at 30, **45.7** at 15,

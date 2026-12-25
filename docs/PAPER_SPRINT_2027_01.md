@@ -155,8 +155,18 @@ already on the laptop: **no download and no cost.**
   the tracker still counted 90% at 10, against 23% with it.
   In the paper since the ninth draft.
 - **The question a reviewer will ask next:** the tracker's allowed error is set per
-  frame. Would widening it for slower video remove the loss? Not tested. It would need
-  its own rules, and results freeze on 4 January.
+  frame. Would widening it for slower video remove the loss? That is S7.
+
+### S7. A gate that allows for slower video (added 2026-12-25)
+
+- **Question:** if the gate is widened to match the gap between frames, does it still
+  lose vehicles? A "no" would limit our own finding.
+- **Why it was added:** S6 left the settings alone, and a reviewer will ask. The owner
+  asked for it on 2026-12-25, after S1 to S6 had finished early.
+- **Method:** two fixed ways to widen the gate, nothing tuned, on S6's own frames at 15
+  and 10 frames a second. The headline uses the one that does best.
+- **Rules written 2026-12-25** ([protocol](SLOW_VIDEO_GATE_PROTOCOL.md)). The forecast is
+  that the growth goes away with the wider of the two.
 
 **Cut order if time runs short:** S6 first, then S5, then S4. S1, S2 and S3
 stay.

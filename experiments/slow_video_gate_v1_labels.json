@@ -1,0 +1,46 @@
+{
+ "protocol": "docs/SLOW_VIDEO_GATE_PROTOCOL.md",
+ "sequences": 25,
+ "new_track_at_the_line": {
+  "15": {
+   "gate_on": {
+    "accepted": 478,
+    "only the gate refuses": 74,
+    "overlap refuses": 1,
+    "no earlier label": 3
+   },
+   "timed_gate_on": {
+    "accepted": 512,
+    "only the gate refuses": 40,
+    "overlap refuses": 1,
+    "no earlier label": 3
+   },
+   "wide_gate_on": {
+    "accepted": 549,
+    "only the gate refuses": 3,
+    "overlap refuses": 1,
+    "no earlier label": 3
+   }
+  },
+  "10": {
+   "gate_on": {
+    "accepted": 268,
+    "only the gate refuses": 276,
+    "overlap refuses": 6,
+    "no earlier label": 6
+   },
+   "timed_gate_on": {
+    "accepted": 472,
+    "only the gate refuses": 72,
+    "overlap refuses": 6,
+    "no earlier label": 6
+   },
+   "wide_gate_on": {
+    "accepted": 542,
+    "only the gate refuses": 2,
+    "overlap refuses": 6,
+    "no earlier label": 6
+   }
+  }
+ }
+}

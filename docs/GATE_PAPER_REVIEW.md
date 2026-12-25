@@ -131,6 +131,7 @@ tracker fails with or without the gate, so nothing is claimed there. **This open
 objection:** "you did not widen the allowed error for slower video." That is true. The
 usual settings are per frame, and a scaled version was not tested. The paper must say
 so, or test it under its own rules before 4 January. The ninth draft says so.
+[Rules for that test](SLOW_VIDEO_GATE_PROTOCOL.md) were written the same day (S7).
 
 ## 10. Pedestrians
 
