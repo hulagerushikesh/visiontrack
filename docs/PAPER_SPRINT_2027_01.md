@@ -171,7 +171,7 @@ already on the laptop: **no download and no cost.**
   ([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). Extra errors per 100
   crossings at 15 and 10 frames a second: 45.7 and 67.5 with the usual gate, 21.0 and
   25.1 with the timed one, 10.3 and 5.6 with the wide one. No gate is still best. The
-  paper's section on slower video and its abstract must change to say so.
+  tenth draft says so, in the abstract too.
 
 **Cut order if time runs short:** S6 first, then S5, then S4. S1, S2 and S3
 stay.

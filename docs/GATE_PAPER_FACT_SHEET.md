@@ -514,7 +514,8 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
     extra evidence. A small November check on three other clips saw no clear growth.
   - Closest work: StableTrack (people only, no counts, gate never switched off alone).
 - **Widening the gate for slower video removes that growth, not the whole loss**
-  ([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet.*
+  ([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). In the paper since the tenth
+  draft.
   - Same videos at 15 and 10 frames a second, two fixed ways to widen, nothing tuned.
   - Extra errors per 100 crossings: usual gate 45.7 and 67.5. Filter told the time that
     passed: 21.0 and 25.1. Limit times the square of the gap: **10.3 and 5.6**.

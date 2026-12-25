@@ -137,7 +137,8 @@ so, or test it under its own rules before 4 January. The ninth draft says so.
 ([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). Widening the gate to match the
 gap removes the growth: 10.3 and 5.6 extra errors per 100 crossings at 15 and 10 frames a
 second, against 45.7 and 67.5. The gate still costs vehicles, and no gate is still best.
-The ninth draft says "untested" and must be corrected before 8 January.
+The ninth draft said "untested". The tenth draft, written the same day, corrects it in the
+abstract, the section on lower frame rates, the limits and the conclusion.
 
 ## 10. Pedestrians
 
