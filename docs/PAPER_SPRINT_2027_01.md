@@ -124,6 +124,11 @@ already on the laptop: **no download and no cost.**
 - **Data:** RoundaboutHD and SVMOT only. GRAM-RTM and Urban1 stay out, because
   their authors agreed to testing, not tuning.
 - **Rule:** the paper reports the whole curve and recommends no value from it.
+- **Rules written 2026-12-25, six days early**
+  ([protocol](GATE_WIDTH_PROTOCOL.md)). They add one group of numbers to read the
+  curve by: the share of the lost crossings that each limit brings back. The
+  forecast is that 50 brings back 70–90%, so both the limit and the gate matter. No
+  new limit has run yet.
 
 ### S6. Lower frame rates (should do)
 
@@ -157,6 +162,11 @@ Found on 2026-12-23. Each source is read again in full before it is cited.
   distance can reject correct matches when frames are far apart, and replaces
   it. It tests people only, and never the gate on against off. It is the
   closest work to S6.
+- **[Lu et al. (AI City 2021)](https://openaccess.thecvf.com/content/CVPR2021W/AICity/papers/Lu_Robust_and_Online_Vehicle_Counting_at_Crowded_Intersections_CVPRW_2021_paper.pdf)**
+  count vehicles at crowded intersections. A search summary on 2026-12-25 says they
+  find a fixed gate limit hard to set for vehicles. **The paper itself has not been
+  read yet,** because the site refused our reader. Read it before S5 goes into the
+  paper.
 - **Who still uses the gate.** The original
   [DeepSORT](https://github.com/nwojke/deep_sort) and
   [FairMOT](https://github.com/ifzhang/FairMOT) code apply it by default. A

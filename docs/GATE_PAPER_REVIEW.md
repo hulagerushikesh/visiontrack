@@ -118,6 +118,10 @@ camera (140 of 201 flagged, 111 expected) but could not rank the cameras
 shape explanation does not reach GRAM-RTM. The paper now says both. The losses
 were known beforehand, so the objection is weaker but not gone.
 
+*2026-12-25, objection 9, first half:* the rules for trying wider limits are
+[written](GATE_WIDTH_PROTOCOL.md): 13.28, 18.47 and 50, beside today's 9.4877 and no
+gate. No new limit has run yet. The second half, lower frame rates, is S6.
+
 ## 10. Pedestrians
 
 "Negligible" rests on tracking scores for MOT17, not on counted crossings, and
