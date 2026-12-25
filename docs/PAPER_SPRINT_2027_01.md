@@ -144,6 +144,11 @@ already on the laptop: **no download and no cost.**
   clear growth in the gate's cost at lower rates. On one clip it cost three
   crossings at the original 10 frames a second and two or three at 5. On the
   other two it changed one crossing at most, in either direction.
+- **Rules written 2026-12-25** ([protocol](FRAME_RATE_PROTOCOL.md)), nine days early.
+  The labels alone suggest a second way to lose vehicles at 10 frames a second: a new
+  track does not know a vehicle's speed yet, so the gate may refuse its second box.
+  The forecast is that the gate costs more at 15 and 10. At 5 the tracker may fail
+  with or without it. **Not run yet.**
 
 **Cut order if time runs short:** S6 first, then S5, then S4. S1, S2 and S3
 stay.

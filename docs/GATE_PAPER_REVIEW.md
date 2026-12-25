@@ -124,6 +124,10 @@ crossings, limits of 13.28, 18.47 and 50 brought back 32, 71 and 114. No limit m
 fewer errors than no gate. The data had been used before, so the paper shows the curve
 and recommends no value. The second half, lower frame rates, is S6.
 
+*2026-12-25, objection 9, second half:* the rules for S6 are written
+([protocol](FRAME_RATE_PROTOCOL.md)). They run every starting frame at 15, 10 and 5
+frames a second and state what the November check saw. No result yet.
+
 ## 10. Pedestrians
 
 "Negligible" rests on tracking scores for MOT17, not on counted crossings, and

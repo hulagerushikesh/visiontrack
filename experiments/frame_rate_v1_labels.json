@@ -1,0 +1,52 @@
+{
+ "protocol": "docs/FRAME_RATE_PROTOCOL.md",
+ "sequences": 25,
+ "crossings_left": {
+  "30": [
+   556
+  ],
+  "15": [
+   555,
+   552
+  ],
+  "10": [
+   551,
+   551,
+   546
+  ],
+  "5": [
+   540,
+   538,
+   535,
+   543,
+   542,
+   538
+  ]
+ },
+ "new_track_at_the_line": {
+  "30": {
+   "accepted": 548,
+   "only the gate refuses": 8,
+   "overlap refuses": 0,
+   "no earlier label": 0
+  },
+  "15": {
+   "accepted": 478,
+   "only the gate refuses": 74,
+   "overlap refuses": 1,
+   "no earlier label": 3
+  },
+  "10": {
+   "accepted": 268,
+   "only the gate refuses": 276,
+   "overlap refuses": 6,
+   "no earlier label": 6
+  },
+  "5": {
+   "accepted": 83,
+   "only the gate refuses": 212,
+   "overlap refuses": 246,
+   "no earlier label": 15
+  }
+ }
+}
