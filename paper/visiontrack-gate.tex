@@ -1,4 +1,4 @@
-% Ninth draft (lower frame rates added), 2026-12-25. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Tenth draft (gate widened for slower video), 2026-12-25. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -20,28 +20,28 @@ Pre-registered Line-Crossing Tests on Fixed Traffic Cameras}
 \maketitle
 
 \begin{abstract}
-Many online multi-object trackers inherit a Kalman-filter motion gate that
+Many online trackers inherit a Kalman-filter motion gate that
 rejects pairings whose Mahalanobis distance exceeds a fixed
-chi-square limit. It was designed with pedestrian video in mind; we ask
-whether it helps or harms vehicle counting on fixed traffic cameras. In one
+chi-square limit. We ask whether this gate, designed with pedestrian video in
+mind, helps or harms vehicle counting on fixed traffic cameras. In one
 ByteTrack-style tracker we switch only this gate off and count line
 crossings against human-labelled trajectories, under rules frozen before each
 run. On three of four test sets (GRAM-RTM motorway, SVMOT and
-GRAM-RTM Urban1), this reduced missed crossings (30 to 24,
+GRAM-RTM Urban1), this cut misses (30 to 24,
 23 to 4 and 169 to 112) within a prespecified false-count allowance. On the
 fourth (RoundaboutHD) misses fell from 69 to 22, but one camera
-gained one error, which its rule forbade. With SVMOT's labelled boxes, the
+gained one error, breaking its rule. With SVMOT's labelled boxes, the
 gate still cost 71 of 556 crossings. With a much smaller
-detector, switching it off recovered 108 of 828 crossings, against 139 with the
-main one. Pooled, the gate cost our tracker 192 of 1,575 crossings, or 12.2
-per 100 (95\% range over nine sites, computed afterwards, 5.0 to 19.7), and
-official ByteTrack 180. With SVMOT thinned from 30 to 10 frames a second and
-settings unchanged, its extra errors rose from 15 to 68 per 100. Refusals point to vehicle shape change
-and small, fast vehicles. Scaling the shape allowance recovered 56 of
-63 on further SVMOT roads but 36 of 63 on GRAM-RTM. On
+detector, gate off recovered 108 of 828 crossings, against 139 with the
+main one. Pooled, the gate cost our tracker 192 of 1,575 crossings (12.2
+per 100; 95\% range over nine sites, computed afterwards, 5.0 to 19.7) and
+official ByteTrack 180. With SVMOT thinned from 30 to 10 frames a second, its
+extra errors rose from 15 to 68 per 100 because its limit was not adjusted;
+widened to match, it refused little and cost 6. Refusals point to
+shape change and small, fast vehicles. Scaling the shape allowance
+recovered 56 of 63 on further SVMOT roads but 36 of 63 on GRAM-RTM. On
 MOT17 pedestrians tracking scores barely changed. We test one tracker
-family, mainly one detector family and mostly straight roads, not turning
-traffic.
+family, mainly one detector family and no turning traffic.
 \end{abstract}
 
 \section{Introduction}
@@ -78,8 +78,8 @@ errors to occur (Section~\ref{sec:clean}).
 vehicles (Section~\ref{sec:why}).
 \item A gate with a scaled shape allowance, which recovered 89\% of the loss
 on further SVMOT roads and 57\% on GRAM-RTM (Section~\ref{sec:fix}).
-\item A test at lower frame rates, where the gate cost more
-(Section~\ref{sec:rate}).
+\item A test at lower frame rates, where the gate cost more until it was
+widened to match (Section~\ref{sec:rate}).
 \item Released code, per-sequence results and hashes for every run.
 \end{itemize}
 
@@ -571,26 +571,29 @@ starting frame.
 \begin{table}[t]
 \centering
 \caption{SVMOT at lower frame rates: crossings counted correctly (\%), and the
-gate's cost in errors per 100 reference crossings.}
+gate's cost in errors per 100 reference crossings, as usual and widened in two
+ways. At 30 frames a second widening changes nothing.}
 \label{tab:rate}
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lrrrr@{}}
+\begin{tabular}{@{}lrrrrrr@{}}
 \toprule
-Frames a second & Gate on & Aspect-free & Gate off & Cost \\
+Frames & \multicolumn{3}{c}{Counted correctly} & \multicolumn{3}{c}{Cost of the gate} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+a second & On & Aspect-free & Off & Usual & Timed & Wide \\
 \midrule
-30 & 81.1 & 93.3 & 95.9 & 15.3 \\
-15 & 49.4 & 58.1 & 94.4 & 45.7 \\
-10 & 22.8 & 31.2 & 90.0 & 67.5 \\
-5 (not readable) & 5.8 & 9.5 & 36.8 & 30.5 \\
+30 & 81.1 & 93.3 & 95.9 & 15.3 & 15.3 & 15.3 \\
+15 & 49.4 & 58.1 & 94.4 & 45.7 & 21.0 & 10.3 \\
+10 & 22.8 & 31.2 & 90.0 & 67.5 & 25.1 & 5.6 \\
+5 (not readable) & 5.8 & 9.5 & 36.8 & 30.5 & -- & -- \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The gate cost more at 15 and 10 frames a second, and did so in all six scenes,
+With its usual settings the gate cost more at 15 and 10 frames a second, and did so in all six scenes,
 all from one publisher; 5 was not readable (Table~\ref{tab:rate}). We had predicted
 growth, but less of it (18 to 35 at 15, 30 to 55 at 10). Keeping the tracker's
 time limits in seconds instead of frames gave the same reading (40.6 and 65.6).
-At these rates shape no longer explains most of the loss: the aspect-free gate brought back
+With these settings shape no longer explains most of the loss: the aspect-free gate brought back
 83\% of the crossings that gate off gained at 30 frames a second, 19\% at 15 and
 13\% at 10. The
 refusals grew in new tracks, from 171 per 1,000 pairings judged at 30 to 418 at
@@ -599,13 +602,26 @@ is assumed to stand still, so a fast vehicle's second box can fall outside the
 gate before its speed is known. We put this explanation together after seeing
 the result.
 
-The gate's allowed error is set per frame, as in DeepSORT and ByteTrack, and we
-did not widen it for slower video. Doing so might remove much of the loss and is
-untested. Thinned video is also not a slow camera, runs from different starting
+\textbf{Widening the gate to match.} The gate's allowed error is set per frame,
+as in DeepSORT and ByteTrack, so slower video makes it stricter. After seeing
+this result we froze rules for two adjustments on the same videos and tuned
+neither. With $n$ original frames between two kept ones, the \emph{timed} gate
+steps the filter $n$ times, and the \emph{wide} gate multiplies the limit by
+$n^2$, so that a prediction may miss by $n$ times as much. Each was compared with gate off
+under the same filter. The timed gate's cost was 21.0 at 15 and 25.1 at 10; the
+wide gate's was 10.3 and 5.6, below the 15.3 at 30. With the timed filter,
+an aspect-free gate cost 6.5 and 10.7, so shape matters again. The growth therefore came from
+settings that were not adjusted for frame spacing. Neither beat gate off. The
+wide gate costs little partly because it refuses little: at 10 frames a second,
+53 of 1,000 pairings for new tracks, against 171 for the usual gate at 30. We
+recommend neither setting.
+
+Thinned video is not a slow camera, runs from different starting
 frames repeat the same vehicles, and an earlier check on three small clips from
-other roads saw no clear growth.
-% Added 2026-12-25. Record: docs/FRAME_RATE_PROTOCOL.md and
-% experiments/frame_rate_v1_result.json.
+other roads saw no clear growth with the usual settings.
+% Added 2026-12-25. Records: docs/FRAME_RATE_PROTOCOL.md and
+% docs/SLOW_VIDEO_GATE_PROTOCOL.md; experiments/frame_rate_v1_result.json and
+% experiments/slow_video_gate_v1_result.json.
 
 \section{Discussion}
 \label{sec:discussion}
@@ -643,8 +659,8 @@ untested; we found no public junction dataset with complete vehicle labels and
 suitable terms within this study.
 \textbf{Fixed cameras only.} Moving, drone and in-vehicle cameras are
 untested. \textbf{Lower frame rates on one dataset.} Those runs use thinned
-SVMOT video and a gate not adjusted for frame spacing
-(Section~\ref{sec:rate}). \textbf{Labels began with machines.} SVMOT's labels were produced by
+SVMOT video, and we chose the two ways of widening the gate after seeing the
+first result (Section~\ref{sec:rate}). \textbf{Labels began with machines.} SVMOT's labels were produced by
 a detector and tracker and then checked and corrected by people on every
 frame, and RoundaboutHD's by correcting detector proposals; leftover errors
 could favour either variant. \textbf{Small tests, wide ranges.} Each test has
@@ -667,9 +683,11 @@ authors' official ByteTrack code and with a much smaller detector, and on SVMOT
 it did so even with labelled boxes. It cost crossings at all nine sites.
 Scaling the gate's shape allowance recovered 89\% of the loss on further
 SVMOT roads but 57\% on GRAM-RTM. With SVMOT thinned to 15 and 10 frames a
-second and the settings unchanged, the gate cost more. Practitioners counting vehicles with a
+second the gate cost more, because its limit is set per frame; widening it for
+the longer gap removed that growth but still did not beat gate off.
+Practitioners counting vehicles with a
 DeepSORT-style gate should check whether it refuses their vehicles, starting
-with the aspect-ratio component. Whether the gate helps at busy junctions, and
+with the aspect-ratio component and, on slower video, the frame spacing. Whether the gate helps at busy junctions, and
 whether the effect holds in other tracker families, remain open.
 
 \section*{Reproducibility}
