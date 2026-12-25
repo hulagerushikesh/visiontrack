@@ -513,6 +513,19 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - Rules fixed before the run. Old footage, thinned; starting frames are repeats, not
     extra evidence. A small November check on three other clips saw no clear growth.
   - Closest work: StableTrack (people only, no counts, gate never switched off alone).
+- **Widening the gate for slower video removes that growth, not the whole loss**
+  ([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet.*
+  - Same videos at 15 and 10 frames a second, two fixed ways to widen, nothing tuned.
+  - Extra errors per 100 crossings: usual gate 45.7 and 67.5. Filter told the time that
+    passed: 21.0 and 25.1. Limit times the square of the gap: **10.3 and 5.6**.
+  - Correct at 10: 23% usual gate, 68% timed, 84% wide, 90% gate off (93% with the timed
+    filter and no gate).
+  - So the growth in S6 came from settings that were not adjusted. Say this wherever the
+    45.7 and 67.5 appear.
+  - The wide gate refuses little: 53 per 1,000 pairings for new tracks at 10, against 171
+    at 30. Always say so beside its low cost.
+  - The timed gate at 15 is only just over the bar (21.0 against 20.3).
+  - Designed after seeing the slower-video result, on the same vehicles.
 - **Removing the gate can expose the counter.**
   - The RoundaboutHD failure was one wobbling track, and RoundaboutHD was the
     only test with the plain counter.

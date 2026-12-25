@@ -313,7 +313,9 @@ frame, and the track never gets started.
 - **It is a finding about usual settings, not about every possible gate.** The tracker's
   allowed error is set per frame, as in DeepSORT and ByteTrack, and we did not widen it
   for wider frame spacing. Doing that might remove much of the loss. **It was not
-  tested**, and the paper must say so.
+  tested**, and the paper must say so. *Tested later the same day in
+  [S7](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25): it removes the growth, not the
+  whole loss.*
 - **It may not carry to other roads.** The November check, on three small clips, saw no
   clear growth. These 25 sequences come from one publisher.
 - **Nothing is claimed at 5 frames a second** beyond "the tracker does not work well

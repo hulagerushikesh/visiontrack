@@ -1,0 +1,6667 @@
+{
+ "protocol": "docs/SLOW_VIDEO_GATE_PROTOCOL.md",
+ "reading": "growth gone",
+ "best_by_rate": {
+  "15": {
+   "readable": true,
+   "gate": "wide",
+   "reading": "growth gone"
+  },
+  "10": {
+   "readable": true,
+   "gate": "wide",
+   "reading": "growth gone"
+  }
+ },
+ "against_expectation": {
+  "timed": {
+   "15": "as expected",
+   "10": "as expected"
+  },
+  "wide": {
+   "15": "above",
+   "10": "as expected"
+  }
+ },
+ "views": {
+  "timed": {
+   "reading": "at most half",
+   "by_rate": {
+    "15": {
+     "cost_per_100": 21.0,
+     "cost_by_start": [
+      20.4,
+      21.7
+     ],
+     "readable": true,
+     "reading": "at most half",
+     "reading_by_start": [
+      "at most half",
+      "at most half"
+     ],
+     "share_of_s6_cost": 0.46
+    },
+    "10": {
+     "cost_per_100": 25.1,
+     "cost_by_start": [
+      25.6,
+      24.7,
+      24.9
+     ],
+     "readable": true,
+     "reading": "at most half",
+     "reading_by_start": [
+      "at most half",
+      "at most half",
+      "at most half"
+     ],
+     "share_of_s6_cost": 0.37
+    }
+   }
+  },
+  "wide": {
+   "reading": "growth gone",
+   "by_rate": {
+    "15": {
+     "cost_per_100": 10.3,
+     "cost_by_start": [
+      9.7,
+      10.9
+     ],
+     "readable": true,
+     "reading": "growth gone",
+     "reading_by_start": [
+      "growth gone",
+      "growth gone"
+     ],
+     "share_of_s6_cost": 0.23
+    },
+    "10": {
+     "cost_per_100": 5.6,
+     "cost_by_start": [
+      5.8,
+      6.0,
+      5.1
+     ],
+     "readable": true,
+     "reading": "growth gone",
+     "reading_by_start": [
+      "growth gone",
+      "growth gone",
+      "growth gone"
+     ],
+     "share_of_s6_cost": 0.08
+    }
+   }
+  },
+  "timed_against_usual_gate_off": {
+   "reading": "at most half",
+   "by_rate": {
+    "15": {
+     "cost_per_100": 20.6,
+     "cost_by_start": [
+      20.0,
+      21.2
+     ],
+     "readable": true,
+     "reading": "at most half",
+     "reading_by_start": [
+      "growth gone",
+      "at most half"
+     ],
+     "share_of_s6_cost": 0.45
+    },
+    "10": {
+     "cost_per_100": 22.3,
+     "cost_by_start": [
+      22.1,
+      22.5,
+      22.3
+     ],
+     "readable": true,
+     "reading": "at most half",
+     "reading_by_start": [
+      "at most half",
+      "at most half",
+      "at most half"
+     ],
+     "share_of_s6_cost": 0.33
+    }
+   }
+  },
+  "timed_aspect_free": {
+   "reading": "growth gone",
+   "by_rate": {
+    "15": {
+     "cost_per_100": 6.5,
+     "cost_by_start": [
+      7.4,
+      5.6
+     ],
+     "readable": true,
+     "reading": "growth gone",
+     "reading_by_start": [
+      "growth gone",
+      "growth gone"
+     ],
+     "share_of_s6_cost": 0.14
+    },
+    "10": {
+     "cost_per_100": 10.7,
+     "cost_by_start": [
+      10.0,
+      10.3,
+      11.9
+     ],
+     "readable": true,
+     "reading": "growth gone",
+     "reading_by_start": [
+      "growth gone",
+      "growth gone",
+      "growth gone"
+     ],
+     "share_of_s6_cost": 0.16
+    }
+   }
+  }
+ },
+ "cost_by_scene": {
+  "timed": {
+   "SVMOT scene 1": {
+    "15": 11.1,
+    "10": 13.0
+   },
+   "SVMOT scene 2": {
+    "15": 30.0,
+    "10": 36.4
+   },
+   "SVMOT scene 3": {
+    "15": 15.0,
+    "10": 23.7
+   },
+   "SVMOT scene 4": {
+    "15": 10.4,
+    "10": 13.9
+   },
+   "SVMOT scene 5": {
+    "15": 6.3,
+    "10": 5.4
+   },
+   "SVMOT scene 6": {
+    "15": 33.6,
+    "10": 33.0
+   }
+  },
+  "wide": {
+   "SVMOT scene 1": {
+    "15": 5.1,
+    "10": 2.1
+   },
+   "SVMOT scene 2": {
+    "15": 15.1,
+    "10": 8.3
+   },
+   "SVMOT scene 3": {
+    "15": 2.5,
+    "10": 0.0
+   },
+   "SVMOT scene 4": {
+    "15": 5.8,
+    "10": 3.5
+   },
+   "SVMOT scene 5": {
+    "15": 4.8,
+    "10": 0.0
+   },
+   "SVMOT scene 6": {
+    "15": 14.2,
+    "10": 9.0
+   }
+  }
+ },
+ "pooled": {
+  "15": {
+   "reference": 1107,
+   "runs": {
+    "timed_gate_on": {
+     "tp": 822,
+     "fp": 11,
+     "fn": 285,
+     "id_switches": 2759,
+     "new_judged": 14083,
+     "new_refused": 3749,
+     "confirmed_judged": 241949,
+     "confirmed_refused": 31736,
+     "errors": 296,
+     "new_refused_per_1000": 266.2,
+     "confirmed_refused_per_1000": 131.2
+    },
+    "timed_gate_off": {
+     "tp": 1050,
+     "fp": 6,
+     "fn": 57,
+     "id_switches": 1064,
+     "new_judged": 0,
+     "new_refused": 0,
+     "confirmed_judged": 0,
+     "confirmed_refused": 0,
+     "errors": 63,
+     "new_refused_per_1000": null,
+     "confirmed_refused_per_1000": null
+    },
+    "timed_aspect_free_gate": {
+     "tp": 978,
+     "fp": 6,
+     "fn": 129,
+     "id_switches": 1379,
+     "new_judged": 7257,
+     "new_refused": 743,
+     "confirmed_judged": 229367,
+     "confirmed_refused": 10513,
+     "errors": 135,
+     "new_refused_per_1000": 102.4,
+     "confirmed_refused_per_1000": 45.8
+    },
+    "wide_gate_on": {
+     "tp": 937,
+     "fp": 12,
+     "fn": 170,
+     "id_switches": 1713,
+     "new_judged": 8621,
+     "new_refused": 816,
+     "confirmed_judged": 233313,
+     "confirmed_refused": 15069,
+     "errors": 182,
+     "new_refused_per_1000": 94.7,
+     "confirmed_refused_per_1000": 64.6
+    },
+    "gate_on": {
+     "tp": 547,
+     "fp": 14,
+     "fn": 560,
+     "id_switches": 3042,
+     "new_judged": 20805,
+     "new_refused": 8701,
+     "confirmed_judged": 241152,
+     "confirmed_refused": 36782,
+     "errors": 574,
+     "new_refused_per_1000": 418.2,
+     "confirmed_refused_per_1000": 152.5
+    },
+    "gate_off": {
+     "tp": 1045,
+     "fp": 6,
+     "fn": 62,
+     "id_switches": 983,
+     "new_judged": 0,
+     "new_refused": 0,
+     "confirmed_judged": 0,
+     "confirmed_refused": 0,
+     "errors": 68,
+     "new_refused_per_1000": null,
+     "confirmed_refused_per_1000": null
+    }
+   }
+  },
+  "10": {
+   "reference": 1648,
+   "runs": {
+    "timed_gate_on": {
+     "tp": 1117,
+     "fp": 12,
+     "fn": 531,
+     "id_switches": 2481,
+     "new_judged": 17345,
+     "new_refused": 5320,
+     "confirmed_judged": 229746,
+     "confirmed_refused": 27058,
+     "errors": 543,
+     "new_refused_per_1000": 306.7,
+     "confirmed_refused_per_1000": 117.8
+    },
+    "timed_gate_off": {
+     "tp": 1533,
+     "fp": 15,
+     "fn": 115,
+     "id_switches": 1294,
+     "new_judged": 0,
+     "new_refused": 0,
+     "confirmed_judged": 0,
+     "confirmed_refused": 0,
+     "errors": 130,
+     "new_refused_per_1000": null,
+     "confirmed_refused_per_1000": null
+    },
+    "timed_aspect_free_gate": {
+     "tp": 1358,
+     "fp": 17,
+     "fn": 290,
+     "id_switches": 1645,
+     "new_judged": 10447,
+     "new_refused": 1340,
+     "confirmed_judged": 222926,
+     "confirmed_refused": 9945,
+     "errors": 307,
+     "new_refused_per_1000": 128.3,
+     "confirmed_refused_per_1000": 44.6
+    },
+    "wide_gate_on": {
+     "tp": 1391,
+     "fp": 11,
+     "fn": 257,
+     "id_switches": 1507,
+     "new_judged": 9502,
+     "new_refused": 506,
+     "confirmed_judged": 225466,
+     "confirmed_refused": 6349,
+     "errors": 268,
+     "new_refused_per_1000": 53.3,
+     "confirmed_refused_per_1000": 28.2
+    },
+    "gate_on": {
+     "tp": 375,
+     "fp": 14,
+     "fn": 1273,
+     "id_switches": 3758,
+     "new_judged": 30282,
+     "new_refused": 17437,
+     "confirmed_judged": 228893,
+     "confirmed_refused": 37261,
+     "errors": 1287,
+     "new_refused_per_1000": 575.8,
+     "confirmed_refused_per_1000": 162.8
+    },
+    "gate_off": {
+     "tp": 1483,
+     "fp": 10,
+     "fn": 165,
+     "id_switches": 1146,
+     "new_judged": 0,
+     "new_refused": 0,
+     "confirmed_judged": 0,
+     "confirmed_refused": 0,
+     "errors": 175,
+     "new_refused_per_1000": null,
+     "confirmed_refused_per_1000": null
+    }
+   }
+  }
+ },
+ "units": {
+  "seq_22_morning": {
+   "15": [
+    {
+     "reference": 14,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 1,
+       "fn": 4,
+       "id_switches": 84,
+       "new_judged": 362,
+       "new_refused": 62,
+       "confirmed_judged": 7700,
+       "confirmed_refused": 1448,
+       "output_sha256": "ac9c6a3c290f9d7578f8db57e2cad7f1fb613332cc5bd2db1750016ef295e5bf"
+      },
+      "timed_gate_off": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 41,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "cc870d2a83e29468f148ecd299ea2b18e1fbb1030fb72f38a8bf6a77c5f877d2"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 1,
+       "fn": 4,
+       "id_switches": 42,
+       "new_judged": 204,
+       "new_refused": 10,
+       "confirmed_judged": 7268,
+       "confirmed_refused": 870,
+       "output_sha256": "7749ad209ec98276734e5910feec39c63d101bcbe75917aa07abbc7c881e343c"
+      },
+      "wide_gate_on": {
+       "tp": 11,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 52,
+       "new_judged": 226,
+       "new_refused": 10,
+       "confirmed_judged": 7494,
+       "confirmed_refused": 1060,
+       "output_sha256": "79eb7ffa3609133f26f6990a8588a5dbcda047ae66748bef1d4494b2cbeca9da"
+      }
+     }
+    },
+    {
+     "reference": 14,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 11,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 73,
+       "new_judged": 334,
+       "new_refused": 60,
+       "confirmed_judged": 7529,
+       "confirmed_refused": 1347,
+       "output_sha256": "434401c51230690e8e348c1b687ac3a978a4e2bc404d0e3ee0e0e66f603037ba"
+      },
+      "timed_gate_off": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 36,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "457191d2db77ba5a76c1932cd7487bac4e6aaf61f396072123b6b7959e551c27"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 36,
+       "new_judged": 195,
+       "new_refused": 13,
+       "confirmed_judged": 7254,
+       "confirmed_refused": 861,
+       "output_sha256": "84d13a2592b34e30b6ea9cc90d9321941b3cc7b6cdbe51a13ab4d9f57f04784b"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 48,
+       "new_judged": 222,
+       "new_refused": 12,
+       "confirmed_judged": 7421,
+       "confirmed_refused": 991,
+       "output_sha256": "a1359f88d9b95d67b244b7a37e7dae4a5185a03a4f52bc0da3c60c4be9913280"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 14,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 52,
+       "new_judged": 270,
+       "new_refused": 62,
+       "confirmed_judged": 4876,
+       "confirmed_refused": 825,
+       "output_sha256": "7a1d158fbd8f0b5162b83d331e4f1b8339c1d5e87cd8fb93e53770d8555082b3"
+      },
+      "timed_gate_off": {
+       "tp": 13,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 36,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "11deefa202c824381afc11402cede0a817fca8229f13a79c1fce0c30da4bc4da"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 13,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 37,
+       "new_judged": 174,
+       "new_refused": 7,
+       "confirmed_judged": 4763,
+       "confirmed_refused": 571,
+       "output_sha256": "bcfc55e2a79abd0f6f0b5f5e767b944e1c1d4cfc24355bd6d0bf7a7849d4f3df"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 179,
+       "new_refused": 5,
+       "confirmed_judged": 4805,
+       "confirmed_refused": 46,
+       "output_sha256": "c0b64a2503fd1551a7cfbb654936b5f1351f11eab82f676947a1548c69768af8"
+      }
+     }
+    },
+    {
+     "reference": 14,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 59,
+       "new_judged": 274,
+       "new_refused": 56,
+       "confirmed_judged": 4907,
+       "confirmed_refused": 846,
+       "output_sha256": "64bafa226e6712c1e5a6911ede6502d46b586137496bdb045c31c9ec51700925"
+      },
+      "timed_gate_off": {
+       "tp": 11,
+       "fp": 2,
+       "fn": 3,
+       "id_switches": 39,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b0c8b6f12cf56ca538867d8b59c1dad5660c1333eada079e5804162149ac5ef9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 11,
+       "fp": 2,
+       "fn": 3,
+       "id_switches": 40,
+       "new_judged": 184,
+       "new_refused": 13,
+       "confirmed_judged": 4746,
+       "confirmed_refused": 566,
+       "output_sha256": "c8cbd8111b051539dfaff7948557f7f2d08a9dbf7d261f35ff5cd04ee44a2d67"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 163,
+       "new_refused": 1,
+       "confirmed_judged": 4830,
+       "confirmed_refused": 64,
+       "output_sha256": "7019f20ceffa72143b0492d0891dbea6a72cd6705b0ec89de666f332ab00fd3b"
+      }
+     }
+    },
+    {
+     "reference": 13,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 57,
+       "new_judged": 294,
+       "new_refused": 62,
+       "confirmed_judged": 4894,
+       "confirmed_refused": 883,
+       "output_sha256": "3a0e02747530c8359b60d5c74e7549ee8ed536d2b7039130eeca586c999e3412"
+      },
+      "timed_gate_off": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 37,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "1384db609f10709b15e2680c94cb444ccf7be550323339fafe7bbcbd71528f5e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 37,
+       "new_judged": 191,
+       "new_refused": 15,
+       "confirmed_judged": 4709,
+       "confirmed_refused": 566,
+       "output_sha256": "6fe03a26ea197be0d9dabb782df949fb283506e4fb931c31738f0005a06f3970"
+      },
+      "wide_gate_on": {
+       "tp": 11,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 167,
+       "new_refused": 3,
+       "confirmed_judged": 4904,
+       "confirmed_refused": 65,
+       "output_sha256": "ece952ff58085bb5bfe4e0b27272b22036ab55c4d1a690aa431f77a7850410a6"
+      }
+     }
+    }
+   ]
+  },
+  "seq_23_morning": {
+   "15": [
+    {
+     "reference": 4,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 49,
+       "new_judged": 122,
+       "new_refused": 8,
+       "confirmed_judged": 4710,
+       "confirmed_refused": 340,
+       "output_sha256": "9bd5bc01c420bce8bee3f7f39ad2293fc30ab61306725bcf79874413b80d9d75"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 37,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "e312aa65c2cd13c9796eb1c88841606bc19a51731a9d6dc9d4a070615292cb5a"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 36,
+       "new_judged": 83,
+       "new_refused": 5,
+       "confirmed_judged": 4572,
+       "confirmed_refused": 149,
+       "output_sha256": "d21fc7d0761981a5ae531e25a12868c67199d0ac6ced4abad875fb007cfdccc8"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 37,
+       "new_judged": 82,
+       "new_refused": 2,
+       "confirmed_judged": 4581,
+       "confirmed_refused": 141,
+       "output_sha256": "60ebba99e551d8e84434d88651020cf99942cc8b80f3105620e740928e791fab"
+      }
+     }
+    },
+    {
+     "reference": 3,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 60,
+       "new_judged": 123,
+       "new_refused": 7,
+       "confirmed_judged": 4723,
+       "confirmed_refused": 385,
+       "output_sha256": "4c0203d67286ed8e22bdec517f52eade9a0f57fedb2b94a77a804480a17633ba"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 43,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c48b04e85d2dd309024b8c1c15bb495d0dbe86b0a465b2a7ff6dcd5d3b20f9a2"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 43,
+       "new_judged": 82,
+       "new_refused": 3,
+       "confirmed_judged": 4564,
+       "confirmed_refused": 167,
+       "output_sha256": "29a1e558afe0b9a1b25a35e9ee0475be1fa72357ff6c1329b1624c56fafedd80"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 45,
+       "new_judged": 85,
+       "new_refused": 2,
+       "confirmed_judged": 4552,
+       "confirmed_refused": 154,
+       "output_sha256": "eba2dec798e84bd9ce926d67d37fcd35881d90710e3dd3faf14f49ed82fd81cb"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 4,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 46,
+       "new_judged": 102,
+       "new_refused": 5,
+       "confirmed_judged": 3164,
+       "confirmed_refused": 266,
+       "output_sha256": "17c35b37d108e2bbdddb743693578d2fad33dc17db8f423cede2b0c9d5184f9f"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 35,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "3da8f1639b2371a9c23b6381ad71337d687702c1b34d4832dfb50a662b9aecc4"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 35,
+       "new_judged": 73,
+       "new_refused": 2,
+       "confirmed_judged": 3031,
+       "confirmed_refused": 109,
+       "output_sha256": "e4a306e20d236bc436b74c29e1108d75e48f9e8eb0bb7806f623de84152064e3"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 35,
+       "new_judged": 74,
+       "new_refused": 0,
+       "confirmed_judged": 3025,
+       "confirmed_refused": 55,
+       "output_sha256": "f6b377ca92744db9f0dd7a9d0687d084142aa84691decb351857dc0c897f4fc3"
+      }
+     }
+    },
+    {
+     "reference": 3,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 45,
+       "new_judged": 114,
+       "new_refused": 14,
+       "confirmed_judged": 3088,
+       "confirmed_refused": 235,
+       "output_sha256": "1ea9fe9ff8714cecddbbeec6e3c4447c70d274d774696be5b08185ada8854617"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 31,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "38b1d510d035b63dadfe654d8cf8ed08c027c4f69995028b4a3e5dc5d7726137"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 31,
+       "new_judged": 73,
+       "new_refused": 3,
+       "confirmed_judged": 2985,
+       "confirmed_refused": 95,
+       "output_sha256": "d98914ebc5cb20bf0f87fefecaef244f3e2b9effc65d9372820b9e112a6cddc7"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 31,
+       "new_judged": 75,
+       "new_refused": 1,
+       "confirmed_judged": 2987,
+       "confirmed_refused": 53,
+       "output_sha256": "8146972367f8b967c0c9bd73d1df5d4d65a32b52f12e891b28242ef24b41ecbe"
+      }
+     }
+    },
+    {
+     "reference": 3,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 48,
+       "new_judged": 118,
+       "new_refused": 13,
+       "confirmed_judged": 3105,
+       "confirmed_refused": 250,
+       "output_sha256": "d736b7092d0ccf25b25c12dddc5b82cf005c29c3272eb9a82628dfd0519bd0e1"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 35,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ae8658118d21dd444b227aa1a92bd10f5f270cd2b2de40464b5934719fc487b8"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 35,
+       "new_judged": 77,
+       "new_refused": 3,
+       "confirmed_judged": 3020,
+       "confirmed_refused": 102,
+       "output_sha256": "6758121a053ed7f449ae91d07f22051e9e205ddc4504fb8ea8985bd293056fcf"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 0,
+       "id_switches": 35,
+       "new_judged": 77,
+       "new_refused": 0,
+       "confirmed_judged": 3001,
+       "confirmed_refused": 56,
+       "output_sha256": "96b11692d026a8c59b7a5448122128715dccfb88aae64bf1a521b2d1f73d50b4"
+      }
+     }
+    }
+   ]
+  },
+  "seq_24_morning": {
+   "15": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 172,
+       "new_refused": 24,
+       "confirmed_judged": 6288,
+       "confirmed_refused": 512,
+       "output_sha256": "d79db189b1252f75cc0673b5238b891b6db473bd3c0e35045d548427098eff5f"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 21,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d081e2b1571d04f8cb7a5da21d4f8148f9e38b3f2bfed52e4f353da729fbfbf1"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 21,
+       "new_judged": 100,
+       "new_refused": 0,
+       "confirmed_judged": 6120,
+       "confirmed_refused": 203,
+       "output_sha256": "dcfcd7d0d767e5829e9e7de6395bb15f05a6baaf7b222332349953f6105b2118"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 29,
+       "new_judged": 124,
+       "new_refused": 4,
+       "confirmed_judged": 6095,
+       "confirmed_refused": 248,
+       "output_sha256": "378bc549c85e304f4e0d03d14f38bd84e54c41422a08ac3917b7be3a94a541d4"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 33,
+       "new_judged": 175,
+       "new_refused": 30,
+       "confirmed_judged": 6065,
+       "confirmed_refused": 297,
+       "output_sha256": "cc385519668d5e75eb1c9ce9497d89c7ef1e0f4bf87be2b46c0a9a4f57d374f6"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 25,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "85162a25be2e9f5d18335a0b467d8ecda9140bdaf69c6e2df285455391b8a848"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 25,
+       "new_judged": 105,
+       "new_refused": 0,
+       "confirmed_judged": 5970,
+       "confirmed_refused": 113,
+       "output_sha256": "f98cb7e56d569dbc7bd22ab67d0c3316748bdc06575de2d726cc359f21357dc6"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 30,
+       "new_judged": 124,
+       "new_refused": 3,
+       "confirmed_judged": 6040,
+       "confirmed_refused": 174,
+       "output_sha256": "678f80914b01c259a9971818114f0262ec57d5b19ac9ef1ed50dba0f17a9079f"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 4,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 30,
+       "new_judged": 141,
+       "new_refused": 34,
+       "confirmed_judged": 3934,
+       "confirmed_refused": 169,
+       "output_sha256": "e9699a86c93637498065a8eb83b9d0d30fadcbac11685e865e6083986d178a15"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 25,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8711ed2a22bfb327daa22598905311617eba334089947f2667f04455c3941f4d"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 25,
+       "new_judged": 95,
+       "new_refused": 0,
+       "confirmed_judged": 3993,
+       "confirmed_refused": 89,
+       "output_sha256": "d050fbe7697d505de491b08442135bfa8dfc1e2b7d7646de0cc32c9df602f7ed"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 26,
+       "new_judged": 97,
+       "new_refused": 2,
+       "confirmed_judged": 3914,
+       "confirmed_refused": 27,
+       "output_sha256": "6bf1931b10d5f62331d7f3e0a32ec6efd44b17dd87c4c99767f81d53dc9e66bd"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 29,
+       "new_judged": 148,
+       "new_refused": 32,
+       "confirmed_judged": 3943,
+       "confirmed_refused": 129,
+       "output_sha256": "ffd4a4af298f8655f9b8e39ed40149be573282c84808a9da6851cc4de5e92ac1"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 25,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ef540ff0eca40730af08a5fee4e24a1666d3e4eb338f662b65b9b8e509584c94"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 27,
+       "new_judged": 98,
+       "new_refused": 0,
+       "confirmed_judged": 3915,
+       "confirmed_refused": 68,
+       "output_sha256": "f138265956faa757f90bdccd1cb004c0000587681acf0d3a68a658bedc2c995c"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 26,
+       "new_judged": 98,
+       "new_refused": 3,
+       "confirmed_judged": 3935,
+       "confirmed_refused": 28,
+       "output_sha256": "be40fba1b2258fcd2774479884ea65af2350c974f7a4969949762d604ba4dba4"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 28,
+       "new_judged": 147,
+       "new_refused": 22,
+       "confirmed_judged": 3978,
+       "confirmed_refused": 216,
+       "output_sha256": "ef4c9c514964f80835234701395938b415c4c34d221152b963f87007c9d5e9d2"
+      },
+      "timed_gate_off": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 23,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0e0ecb1d80d0735911f2f88a1aaf111a528ce9f7fb1d33e01663929f02a61f51"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 23,
+       "new_judged": 99,
+       "new_refused": 0,
+       "confirmed_judged": 3936,
+       "confirmed_refused": 65,
+       "output_sha256": "a9ed1027705f98a9b49511bf91878871e0d559dedca7a1548a6ab25871bad006"
+      },
+      "wide_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 24,
+       "new_judged": 106,
+       "new_refused": 1,
+       "confirmed_judged": 3989,
+       "confirmed_refused": 92,
+       "output_sha256": "d60fb4bff7c21332cf8542d1e88c98855facfb085c01dacb5f3f658d46151142"
+      }
+     }
+    }
+   ]
+  },
+  "seq_25_morning": {
+   "15": [
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 23,
+       "new_judged": 240,
+       "new_refused": 41,
+       "confirmed_judged": 5047,
+       "confirmed_refused": 311,
+       "output_sha256": "120a741affac3319f123cf71f80331cee9696f6816153df127e552661ea327c1"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d6d30ceb0181cc846e819660e09c5c7934dc3a50d51b3e3b092a45f042e78185"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 150,
+       "new_refused": 2,
+       "confirmed_judged": 4931,
+       "confirmed_refused": 64,
+       "output_sha256": "549575ead649783c0b81dba4af787a6dc76aabb9f8c053326c178cfe419c339b"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 14,
+       "new_judged": 168,
+       "new_refused": 8,
+       "confirmed_judged": 4923,
+       "confirmed_refused": 98,
+       "output_sha256": "def691658c6f5dc1dc1090ca448459102f7a2add6ef168c7711504e6f38fabdd"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 24,
+       "new_judged": 253,
+       "new_refused": 45,
+       "confirmed_judged": 4948,
+       "confirmed_refused": 276,
+       "output_sha256": "a2f3b93f0632809964d51254eae060cb0fda5ceb55b3a473a3981e671bcf6edb"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 9,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "a2677ca3a4d7d9200b759409d0bfa4a9888bc4aec5b29316e0860ff2880e1d56"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 9,
+       "new_judged": 153,
+       "new_refused": 6,
+       "confirmed_judged": 4915,
+       "confirmed_refused": 71,
+       "output_sha256": "3b51346cfc43404ce31f17ffed9c8996cc4ea4bd79dc8fab8efaab722b451f43"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 174,
+       "new_refused": 11,
+       "confirmed_judged": 4962,
+       "confirmed_refused": 119,
+       "output_sha256": "ab2a42b36600b24fd95ae0b96622196d3f5a0eca69ec58bc123cd349369b5bd3"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 16,
+       "new_judged": 187,
+       "new_refused": 38,
+       "confirmed_judged": 3204,
+       "confirmed_refused": 160,
+       "output_sha256": "25ddf19be2cf539de45f9c527520ef0c57dcf5423bd79b473e49a54bedfb0634"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "1411e8a8e36d8b271d5f0582c34684dfb1e2ba8005247ab7e314c4e5046c9247"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 121,
+       "new_refused": 2,
+       "confirmed_judged": 3175,
+       "confirmed_refused": 19,
+       "output_sha256": "263c072f03e7c8e229463627669166da6c4892b5a21d8414fa1a6a5f315de058"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 132,
+       "new_refused": 4,
+       "confirmed_judged": 3172,
+       "confirmed_refused": 25,
+       "output_sha256": "9853ebaf0028a8bfc9f3a4831c5002aa9cd44d692e8d1f5164b8f4d2bca8e5cb"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 17,
+       "new_judged": 218,
+       "new_refused": 56,
+       "confirmed_judged": 3171,
+       "confirmed_refused": 155,
+       "output_sha256": "53832b8e94fe6df9d386775e7167ecf435f8a9cddc85b8a997e0efcb9e4b30f4"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b15dafd0c7b91e2f4ab6dacf75af332a46fa08d51bee86a3ace66c5e45dbc7a8"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 138,
+       "new_refused": 2,
+       "confirmed_judged": 3176,
+       "confirmed_refused": 37,
+       "output_sha256": "f015698ccc630711f82736a63b02c357c328a8ac77a3d52802ccdccda98c3a06"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 138,
+       "new_refused": 6,
+       "confirmed_judged": 3183,
+       "confirmed_refused": 17,
+       "output_sha256": "a6836086aa9527c7ca0ef3a50b8b57082845e61cd806a4ff09dff2705102869e"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 14,
+       "new_judged": 224,
+       "new_refused": 62,
+       "confirmed_judged": 3226,
+       "confirmed_refused": 186,
+       "output_sha256": "9bd0ba91270e46069002a44ecd93ec8d1d8cfbeff5365d676e57b0e84947e55d"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "88402273ba6c45778e80b07bdadc07bcc50a9a59f1463485a704b72cdc2f5d2b"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 6,
+       "new_judged": 136,
+       "new_refused": 3,
+       "confirmed_judged": 3229,
+       "confirmed_refused": 45,
+       "output_sha256": "9385df8d9206184e36de96b95aa7b38f7f09d9d8fca2cbafbcdc0f773c5bf09b"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 135,
+       "new_refused": 5,
+       "confirmed_judged": 3260,
+       "confirmed_refused": 29,
+       "output_sha256": "23baf51758d5fb277350b8d9bb24fb907c65a1752ba64054966f055da38a8761"
+      }
+     }
+    }
+   ]
+  },
+  "seq_26_evening": {
+   "15": [
+    {
+     "reference": 15,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 44,
+       "new_judged": 179,
+       "new_refused": 43,
+       "confirmed_judged": 4481,
+       "confirmed_refused": 308,
+       "output_sha256": "6e387fb3e38120946603cd8151e5444fddf511fc644fe96954cb5e555d3439ac"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 18,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "36355a4506812afab46d219c250094de140c7010e845bbe6ca7f5134a8591749"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 23,
+       "new_judged": 92,
+       "new_refused": 2,
+       "confirmed_judged": 4308,
+       "confirmed_refused": 16,
+       "output_sha256": "f5ef4c68d35d6705a9183f330b63820f21b1aca3e8198a0f1427e3aa4f31a5ce"
+      },
+      "wide_gate_on": {
+       "tp": 11,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 31,
+       "new_judged": 135,
+       "new_refused": 22,
+       "confirmed_judged": 4407,
+       "confirmed_refused": 107,
+       "output_sha256": "cc1b425d5b042a676a2dfbe9d8155bb04df1874d003f88f5b99339ba6b8accfc"
+      }
+     }
+    },
+    {
+     "reference": 15,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 44,
+       "new_judged": 190,
+       "new_refused": 48,
+       "confirmed_judged": 4608,
+       "confirmed_refused": 415,
+       "output_sha256": "19c582266d735e4705af5afaef9065486740a9ccb97efde805a639c5fba6cc6e"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c26a833ef2d10bd37a783d27ae0aee4fa230f04fe9927eaa8658ba99887d9a4c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 19,
+       "new_judged": 92,
+       "new_refused": 3,
+       "confirmed_judged": 4333,
+       "confirmed_refused": 23,
+       "output_sha256": "b2a59259bf15362a53a5ff1de584ff1c9555321b31c8eb4c99fc91984f363e4f"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 25,
+       "new_judged": 133,
+       "new_refused": 25,
+       "confirmed_judged": 4375,
+       "confirmed_refused": 93,
+       "output_sha256": "c60160f8195c021a0fc3ba71eb402c75d55c20359452a1d5cbf876e2fbdc48ab"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 15,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 13,
+       "new_judged": 146,
+       "new_refused": 37,
+       "confirmed_judged": 2869,
+       "confirmed_refused": 129,
+       "output_sha256": "57f8538dce3832fcbf054cc8db51d2ef75690127a2b375ef5478dc6e07409aee"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b585d38010b698ce46c8fd2e17d94d9d6fb8aa1b11a2f908317aa0669c31a752"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 14,
+       "new_judged": 87,
+       "new_refused": 1,
+       "confirmed_judged": 2803,
+       "confirmed_refused": 11,
+       "output_sha256": "5527c242d9444571d7456d5108e3f249abc3211fa8cfa7e508597e08f3a01ae4"
+      },
+      "wide_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 5,
+       "new_judged": 81,
+       "new_refused": 6,
+       "confirmed_judged": 2825,
+       "confirmed_refused": 23,
+       "output_sha256": "a3f980b00c5422cb4dae546e97349f5460aeb770f9ad99a842b8bdc25663c6c3"
+      }
+     }
+    },
+    {
+     "reference": 15,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 22,
+       "new_judged": 151,
+       "new_refused": 37,
+       "confirmed_judged": 2896,
+       "confirmed_refused": 177,
+       "output_sha256": "e319004719ab383b065b481163956b8eefa24d52edc7a5175ce250eebea6d456"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "52437822146f782b7d0e7073f146547249621ad8b56804d8c7d718396d357eac"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 17,
+       "new_judged": 90,
+       "new_refused": 1,
+       "confirmed_judged": 2813,
+       "confirmed_refused": 13,
+       "output_sha256": "fe8e7344db6378a2cf9f24fc0247d48cb328b5d885d3828ae0dfe9ac20a3d190"
+      },
+      "wide_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 6,
+       "new_judged": 87,
+       "new_refused": 7,
+       "confirmed_judged": 2824,
+       "confirmed_refused": 22,
+       "output_sha256": "a5b9c4dfd6f04a4a208720345744e80935116cad7740957e708d7d805700c946"
+      }
+     }
+    },
+    {
+     "reference": 15,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 6,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 31,
+       "new_judged": 149,
+       "new_refused": 34,
+       "confirmed_judged": 2940,
+       "confirmed_refused": 191,
+       "output_sha256": "489eadb376722453f04957ed56f8f1921118ae6447510c12db41624513ae39d0"
+      },
+      "timed_gate_off": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 18,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b6160c79d9a02e4533223d6c08681c38c0278a0ba7aa8d69330faa39a5d0d7fe"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 20,
+       "new_judged": 82,
+       "new_refused": 0,
+       "confirmed_judged": 2823,
+       "confirmed_refused": 11,
+       "output_sha256": "8764257f3ea6094b22eb5435789405857b5aa0d932ab3b7acceebcaaddd8aebb"
+      },
+      "wide_gate_on": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 90,
+       "new_refused": 8,
+       "confirmed_judged": 2844,
+       "confirmed_refused": 22,
+       "output_sha256": "09b1de9153ee05c446bedd5966ad3f01706dada2244bb4e789bfd68329141c20"
+      }
+     }
+    }
+   ]
+  },
+  "seq_27_evening": {
+   "15": [
+    {
+     "reference": 21,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 31,
+       "new_judged": 219,
+       "new_refused": 37,
+       "confirmed_judged": 4888,
+       "confirmed_refused": 727,
+       "output_sha256": "69ba61b4da5f558947ad59af98d53735072b030c053ada044e2ad2e28703954d"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 8,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "cc840bf88099d069a1f3a0ffcf1a40b0eb6542df8d53b3900ef0b2aea8a0b259"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 8,
+       "new_judged": 99,
+       "new_refused": 3,
+       "confirmed_judged": 4444,
+       "confirmed_refused": 84,
+       "output_sha256": "856a6a3e2d401f0a60ec6b18b3ab25d18fe05cc24727e7d1cfdb8812e6b08515"
+      },
+      "wide_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 12,
+       "new_judged": 122,
+       "new_refused": 8,
+       "confirmed_judged": 4549,
+       "confirmed_refused": 173,
+       "output_sha256": "d05b4d9a0d2cb64603a3afc0f5677cbb1b1bb656195219e932c2d2e4b71f3027"
+      }
+     }
+    },
+    {
+     "reference": 21,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 37,
+       "new_judged": 225,
+       "new_refused": 27,
+       "confirmed_judged": 4914,
+       "confirmed_refused": 736,
+       "output_sha256": "6511382126fdef6971c21f023c0cae12e163d1773f59db61fbfa6c41f20e5342"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8554603fd69d9112f7ecef4076170cbd67519388eeb520f4f34b196a873c5e94"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 9,
+       "new_judged": 110,
+       "new_refused": 3,
+       "confirmed_judged": 4441,
+       "confirmed_refused": 76,
+       "output_sha256": "5e4c4754e59d615350ae75e5d13aeb73be4e6d9b981b09265375076b6fba27b4"
+      },
+      "wide_gate_on": {
+       "tp": 19,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 122,
+       "new_refused": 6,
+       "confirmed_judged": 4597,
+       "confirmed_refused": 182,
+       "output_sha256": "961b6a25b1a353cd342ba0982b55a4c0165450258b12688a534fd69b38d41df6"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 21,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 23,
+       "new_judged": 181,
+       "new_refused": 28,
+       "confirmed_judged": 3154,
+       "confirmed_refused": 415,
+       "output_sha256": "1b788e53290a25b5813c3eabaa647785cd1409bbf02386fabdae935ab443896d"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 5,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "6b625128a0717585bcce7ccca087688b670d14f79496a5cddbec40831046fde3"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 7,
+       "new_judged": 96,
+       "new_refused": 2,
+       "confirmed_judged": 2948,
+       "confirmed_refused": 51,
+       "output_sha256": "d67dbf17ee382e2ac23687a98a86326cb3c2b8f5306811df548675988112d2ff"
+      },
+      "wide_gate_on": {
+       "tp": 19,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 6,
+       "new_judged": 93,
+       "new_refused": 0,
+       "confirmed_judged": 2902,
+       "confirmed_refused": 55,
+       "output_sha256": "7255e78f4d3199ee5a63231e8ca26e09a0dfe033318c744e43886e7985b5d71c"
+      }
+     }
+    },
+    {
+     "reference": 21,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 23,
+       "new_judged": 195,
+       "new_refused": 31,
+       "confirmed_judged": 3197,
+       "confirmed_refused": 492,
+       "output_sha256": "871a7ed0640413533917b723aa3b1477e11c5b20c3cb74632e399d1a7a3ad02d"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "dfc05e0703ce4dc9b4254c7d27bcd60b8e9438ba155a336fb892c39485dc279d"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 6,
+       "new_judged": 95,
+       "new_refused": 1,
+       "confirmed_judged": 2961,
+       "confirmed_refused": 49,
+       "output_sha256": "c968f7d7ee19cec6b45b63540afb1fee837547e5579a7801e6b1d496819a88e9"
+      },
+      "wide_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 7,
+       "new_judged": 98,
+       "new_refused": 2,
+       "confirmed_judged": 2976,
+       "confirmed_refused": 46,
+       "output_sha256": "65089f43a667b48ac5b8dfc03e8d4eaf8949751bdc8d914ff1f8d6407967f4c1"
+      }
+     }
+    },
+    {
+     "reference": 21,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 26,
+       "new_judged": 190,
+       "new_refused": 29,
+       "confirmed_judged": 3147,
+       "confirmed_refused": 461,
+       "output_sha256": "423562d6df7e28a37a6e1bd02d36b28bf0d21c2960482a796c90ecc94969c456"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "4e4627cb28c5c5a7fb044c2e24b4628f8a04d16ca9873c0a8130bc2686d9b9a2"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 10,
+       "new_judged": 101,
+       "new_refused": 1,
+       "confirmed_judged": 2904,
+       "confirmed_refused": 37,
+       "output_sha256": "65259184666bc986ffa873906855b9f11d550952dcc316c7d87793fa23a09d03"
+      },
+      "wide_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 95,
+       "new_refused": 3,
+       "confirmed_judged": 2982,
+       "confirmed_refused": 55,
+       "output_sha256": "f0f2e5f229800ba8744dbc79647dbda74b95e9dd72b414d03891911ad83d2e32"
+      }
+     }
+    }
+   ]
+  },
+  "seq_28_evening": {
+   "15": [
+    {
+     "reference": 16,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 1,
+       "fn": 7,
+       "id_switches": 22,
+       "new_judged": 134,
+       "new_refused": 28,
+       "confirmed_judged": 5878,
+       "confirmed_refused": 334,
+       "output_sha256": "59aefe3c90c03f8249d67c72502fac94934d0bf6c614ffda4f7b1a7d84a1d521"
+      },
+      "timed_gate_off": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "85fb01f879c0f606890b4d85997d241c7724bb0603d963c51b1ba45488fbff99"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 17,
+       "new_judged": 105,
+       "new_refused": 2,
+       "confirmed_judged": 5691,
+       "confirmed_refused": 99,
+       "output_sha256": "1d578620f52cdcf190fe9b76bf671731981ce89f35b75cff87154c02edda6099"
+      },
+      "wide_gate_on": {
+       "tp": 11,
+       "fp": 1,
+       "fn": 5,
+       "id_switches": 4,
+       "new_judged": 90,
+       "new_refused": 10,
+       "confirmed_judged": 5688,
+       "confirmed_refused": 76,
+       "output_sha256": "a54d12f435c05319de25de3bb2e43732ed20b06f95e2c611b2fea7579c4e5998"
+      }
+     }
+    },
+    {
+     "reference": 16,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 23,
+       "new_judged": 148,
+       "new_refused": 27,
+       "confirmed_judged": 5909,
+       "confirmed_refused": 327,
+       "output_sha256": "86297a12fcf8c711f2330503415e3641ab8c317a6b1a437c7c414e86a6a32502"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "fd7e896ff2f27e69231dba2c3b9673e0cf06c0d3bd34b8eb3cb7adf66644fdea"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 12,
+       "new_judged": 104,
+       "new_refused": 5,
+       "confirmed_judged": 5657,
+       "confirmed_refused": 79,
+       "output_sha256": "4209c0e3f800296e1c7b4b83d5e1a6cd40bc8dc6dbb824dbf0d44ea815859611"
+      },
+      "wide_gate_on": {
+       "tp": 13,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 1,
+       "new_judged": 88,
+       "new_refused": 12,
+       "confirmed_judged": 5649,
+       "confirmed_refused": 53,
+       "output_sha256": "e53cc5755c26f93c18c095ac5c2d3b8de319538a63c7ea657a72b381e080328b"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 16,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 12,
+       "new_judged": 119,
+       "new_refused": 21,
+       "confirmed_judged": 3848,
+       "confirmed_refused": 212,
+       "output_sha256": "cd3969c9fa9a797b72e6fbbe74c5a23befdae3fd7dfa870c401a07c75b925553"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5e04aa696693e54babcb734cf676b1086b77a84e7faf8a0327898a66417fcb2a"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 10,
+       "new_judged": 97,
+       "new_refused": 4,
+       "confirmed_judged": 3731,
+       "confirmed_refused": 54,
+       "output_sha256": "d6f440d86aefa2f671f8eb176521b581f73a8c3e3083a388d0a4d71658b5f162"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 4,
+       "id_switches": 0,
+       "new_judged": 64,
+       "new_refused": 5,
+       "confirmed_judged": 3768,
+       "confirmed_refused": 9,
+       "output_sha256": "d12223f23ee9e441b10274ade4f0cde74a7ec2ee1756b26cb4369823f0577f02"
+      }
+     }
+    },
+    {
+     "reference": 16,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 1,
+       "fn": 7,
+       "id_switches": 11,
+       "new_judged": 111,
+       "new_refused": 21,
+       "confirmed_judged": 3838,
+       "confirmed_refused": 173,
+       "output_sha256": "5cb90786671a6ff74220e77d46065422e118b2987b9ab49d7e8cf935ed13c286"
+      },
+      "timed_gate_off": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "fed5daa19407c41cf9d9f3559e936400136b68a363f0aeaa37ee5cd5d821e353"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 96,
+       "new_refused": 1,
+       "confirmed_judged": 3746,
+       "confirmed_refused": 54,
+       "output_sha256": "270b35535c551e476f5df62ce8030b805aca26a754f6e0c764b2d92dc3bd4808"
+      },
+      "wide_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 1,
+       "new_judged": 70,
+       "new_refused": 5,
+       "confirmed_judged": 3746,
+       "confirmed_refused": 6,
+       "output_sha256": "75a8d6c2c668b93c8571f09c79c716c164a4c78a25e4cfba92c8882c1139e2d0"
+      }
+     }
+    },
+    {
+     "reference": 16,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 18,
+       "new_judged": 108,
+       "new_refused": 14,
+       "confirmed_judged": 3854,
+       "confirmed_refused": 204,
+       "output_sha256": "0431dac6e17c7bd292baabdb77bf43161ab27156fe6791db77315b57cc327db7"
+      },
+      "timed_gate_off": {
+       "tp": 14,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 5,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b284af2b0c25d7fa823c6191fdcede82fe7541cc6f7b334cddc23bd1d59f6874"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 4,
+       "id_switches": 10,
+       "new_judged": 87,
+       "new_refused": 2,
+       "confirmed_judged": 3746,
+       "confirmed_refused": 49,
+       "output_sha256": "2ebe0df16eafb6d99c24d5be679d0257003808a42dfd9cb427439368701affc0"
+      },
+      "wide_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 0,
+       "new_judged": 65,
+       "new_refused": 3,
+       "confirmed_judged": 3751,
+       "confirmed_refused": 9,
+       "output_sha256": "e30761d4b3574a56b2b6336e55c3ee74e243577d5c3b59ab347df7c880e73dd0"
+      }
+     }
+    }
+   ]
+  },
+  "seq_29_evening": {
+   "15": [
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 37,
+       "new_judged": 135,
+       "new_refused": 30,
+       "confirmed_judged": 4251,
+       "confirmed_refused": 307,
+       "output_sha256": "cd7361c06d6f55088b998b35ddd5cd47a992b60c8709a720e03888607fc6112e"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 26,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5b420229f3445bf6a370615d298c7957aeb447757fadb4ae1b501e7d213015cb"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 26,
+       "new_judged": 64,
+       "new_refused": 1,
+       "confirmed_judged": 3966,
+       "confirmed_refused": 9,
+       "output_sha256": "7999057ffaba9f456663f83f38165f3a5afac8c810561a5407226fc12595573c"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 32,
+       "new_judged": 93,
+       "new_refused": 9,
+       "confirmed_judged": 4034,
+       "confirmed_refused": 115,
+       "output_sha256": "e3677357fed2396287d4f15f837d162b2ef29523ac1b2bbbcdf5752092c49371"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 31,
+       "new_judged": 135,
+       "new_refused": 31,
+       "confirmed_judged": 4205,
+       "confirmed_refused": 259,
+       "output_sha256": "1b7ad2bbba48d2ba0cb3c3aef7fa79fdaa739d985098024df55255cef43e507e"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 17,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0b8c7b2013951c50294ebb76ad7064d7b0a0d847164499f25df26678d3c9b430"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 17,
+       "new_judged": 68,
+       "new_refused": 1,
+       "confirmed_judged": 3993,
+       "confirmed_refused": 8,
+       "output_sha256": "ad14969e4055a86ab07e87a0e219cd9c846d24c747d43f0f10b597df3081f5ba"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 25,
+       "new_judged": 99,
+       "new_refused": 7,
+       "confirmed_judged": 4077,
+       "confirmed_refused": 134,
+       "output_sha256": "91f60a9867fb2d41b5dd5068472a843334cf2d6624f19d347fca3f0bb84aa4f5"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 23,
+       "new_judged": 109,
+       "new_refused": 28,
+       "confirmed_judged": 2757,
+       "confirmed_refused": 210,
+       "output_sha256": "6461dd1aea1cb06b2278ad643ec42a15aa74792fdeac171f24bb0939d750dfba"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8f9687159df8485e470f5d5f4131340ea6c01fe57ae53636fd4f67a105179b45"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 58,
+       "new_refused": 0,
+       "confirmed_judged": 2607,
+       "confirmed_refused": 4,
+       "output_sha256": "039ef57930faea65be1512fcd810b33174e997e3bf5a67c234e6a5629a017bb0"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 72,
+       "new_refused": 6,
+       "confirmed_judged": 2646,
+       "confirmed_refused": 46,
+       "output_sha256": "c198408bda669bef603a98ae0dc96de66da171be31c7a3c937cb3cb61e00fb29"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 21,
+       "new_judged": 107,
+       "new_refused": 24,
+       "confirmed_judged": 2738,
+       "confirmed_refused": 183,
+       "output_sha256": "efe0071dd5cbc9065a5dcde6bde3348a340af2eb33bfd8d4302bb5cdfe26c046"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 16,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "01739176550398090259f1e38103ec1c01ce3103d07607a792423b8d00a8c51a"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 62,
+       "new_refused": 1,
+       "confirmed_judged": 2607,
+       "confirmed_refused": 5,
+       "output_sha256": "6e8a3a4704483a6b62b199d15adaf33651848accaaff998fdb3d337d37e80f57"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 16,
+       "new_judged": 72,
+       "new_refused": 4,
+       "confirmed_judged": 2660,
+       "confirmed_refused": 59,
+       "output_sha256": "6e7e49bc827e9ab925310439253725f38eb5d4a346c7b302c9d91cba8b7107d5"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 18,
+       "new_judged": 111,
+       "new_refused": 27,
+       "confirmed_judged": 2805,
+       "confirmed_refused": 212,
+       "output_sha256": "1c276d8c742365bb70eaa439f0ea1ab07984d394c5145b1db59934a50c34947f"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "4be2c3a9f2e7f8e90b872005641834da324e16ed5689e1841d8f3632b09be526"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 10,
+       "new_judged": 60,
+       "new_refused": 0,
+       "confirmed_judged": 2635,
+       "confirmed_refused": 6,
+       "output_sha256": "524282cb790a2e3a2bc1ec82b4af776668ccc6942a2c0415abd83ee1925f99c9"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 73,
+       "new_refused": 3,
+       "confirmed_judged": 2678,
+       "confirmed_refused": 59,
+       "output_sha256": "e93c8a3f6c95de61c7e0631623087e757b18097b9fe518d7372a0274fae2d760"
+      }
+     }
+    }
+   ]
+  },
+  "seq_30_evening": {
+   "15": [
+    {
+     "reference": 6,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 47,
+       "new_judged": 167,
+       "new_refused": 26,
+       "confirmed_judged": 4328,
+       "confirmed_refused": 651,
+       "output_sha256": "147b84bf433909dcd954ae1b4caad8eab6b29ac0d051495802b713ff071023a9"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 13,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "20020a74d48e7ee13d4405e05f69796ac5b57ac46e835972091c726694b3b071"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 16,
+       "new_judged": 99,
+       "new_refused": 6,
+       "confirmed_judged": 3860,
+       "confirmed_refused": 55,
+       "output_sha256": "a7feaea64955c853ce782bdd2800bd9a28d3f79c51fefe207e400e6f3404cb08"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 16,
+       "new_judged": 99,
+       "new_refused": 4,
+       "confirmed_judged": 3923,
+       "confirmed_refused": 124,
+       "output_sha256": "23532f490c7483b201e6970867e5b34f06f839802a09bcfb26091943ddda0a8c"
+      }
+     }
+    },
+    {
+     "reference": 6,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 43,
+       "new_judged": 159,
+       "new_refused": 16,
+       "confirmed_judged": 4336,
+       "confirmed_refused": 676,
+       "output_sha256": "a277dbdb2c1ab4e4f7b7baaa29e4a18a2f0d7e954cf048d6e6a29acd6451859a"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "21cbb66e8ca1020b6420dac41424eeac4cc0bf487384d03c60f9c906a7511759"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 23,
+       "new_judged": 103,
+       "new_refused": 4,
+       "confirmed_judged": 3934,
+       "confirmed_refused": 88,
+       "output_sha256": "0d727fcd52f8aa9a693c3ea75487c5517e513d4891de43ac582754cb58100268"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 22,
+       "new_judged": 103,
+       "new_refused": 7,
+       "confirmed_judged": 3924,
+       "confirmed_refused": 136,
+       "output_sha256": "8e1d383ab23c83dac46a8468cec2576c4a722895371f7292f6bc174804013a64"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 30,
+       "new_judged": 128,
+       "new_refused": 17,
+       "confirmed_judged": 2916,
+       "confirmed_refused": 433,
+       "output_sha256": "29a400af1630f6e13fe9d0e62f3463fca0b3906c3228eeaa56a6f5dcfbd50991"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 13,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "042423c981abefbe2ed99c05b1c7d5ff23467fd1bbb6e7143a5deae5705174c7"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 17,
+       "new_judged": 88,
+       "new_refused": 3,
+       "confirmed_judged": 2529,
+       "confirmed_refused": 41,
+       "output_sha256": "cfd3299f1174caef3eb5138ca39e5054e97cec6cd7ee9563288bf3d07501aa8b"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 10,
+       "new_judged": 71,
+       "new_refused": 3,
+       "confirmed_judged": 2495,
+       "confirmed_refused": 10,
+       "output_sha256": "76200731732ec8dc72c8cab2267f11e7c697ec815da148cba29433b253785f12"
+      }
+     }
+    },
+    {
+     "reference": 6,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 44,
+       "new_judged": 129,
+       "new_refused": 14,
+       "confirmed_judged": 2856,
+       "confirmed_refused": 467,
+       "output_sha256": "538344121800cb304da87020c0b30b1c0ad6ed9b58ee4967a32bf73ef18a1b19"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "9feb0c217a4461570ca6c4fbc281bc8d39fa32b232dbe5ba15f7dafcf84acad1"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 21,
+       "new_judged": 95,
+       "new_refused": 1,
+       "confirmed_judged": 2548,
+       "confirmed_refused": 44,
+       "output_sha256": "b4d5eb1500a7086ed25aea1872cdd11825baeff0c5614f890f9b251c2e9559fa"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 9,
+       "new_judged": 71,
+       "new_refused": 2,
+       "confirmed_judged": 2530,
+       "confirmed_refused": 29,
+       "output_sha256": "7150d4d4fc0ac6877ca8838006b549b1f48cda7b6a2b7967b8144abf6e641ce5"
+      }
+     }
+    },
+    {
+     "reference": 6,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 40,
+       "new_judged": 131,
+       "new_refused": 16,
+       "confirmed_judged": 2943,
+       "confirmed_refused": 489,
+       "output_sha256": "7cc08c95afd3090b8410f0f55d2b051bc5cb14fed94ec1e090a32403e4079b2d"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "f9f09e18bc763922793fbb566beab5f09b4812c30b7c9689851a50b433ab2b26"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 85,
+       "new_refused": 3,
+       "confirmed_judged": 2517,
+       "confirmed_refused": 39,
+       "output_sha256": "df292918d1227f8a579db9ae6fddbebf5278b1173f4073dfa99853e2ef34e7ef"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 12,
+       "new_judged": 69,
+       "new_refused": 1,
+       "confirmed_judged": 2509,
+       "confirmed_refused": 14,
+       "output_sha256": "7543692bfd6f598e1135c1740bf90c8088f4098fcf3714b698a0e8f508faf3d9"
+      }
+     }
+    }
+   ]
+  },
+  "seq_02_evening": {
+   "15": [
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 4,
+       "fn": 5,
+       "id_switches": 122,
+       "new_judged": 318,
+       "new_refused": 41,
+       "confirmed_judged": 5831,
+       "confirmed_refused": 1012,
+       "output_sha256": "4ae1a30e31d8ee614018bbaa0782bdf547935cf763c8ad0c9bdb01f37b5aae58"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 42,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ed9cc63c89399f8ac0bbf700646d27dc758f9dde62174e9147ce4a1a355afe93"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 2,
+       "fn": 3,
+       "id_switches": 55,
+       "new_judged": 163,
+       "new_refused": 2,
+       "confirmed_judged": 5104,
+       "confirmed_refused": 135,
+       "output_sha256": "059e08b853f48d5165e1737af2541a0a97a0313fbd67b16c83391d0a07ec5d1e"
+      },
+      "wide_gate_on": {
+       "tp": 23,
+       "fp": 3,
+       "fn": 2,
+       "id_switches": 38,
+       "new_judged": 173,
+       "new_refused": 8,
+       "confirmed_judged": 5235,
+       "confirmed_refused": 185,
+       "output_sha256": "3ba320cd939ba1c286c279266b7ede5d2f8842afc4924f11d10428bf3cc13f6b"
+      }
+     }
+    },
+    {
+     "reference": 24,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 3,
+       "fn": 4,
+       "id_switches": 117,
+       "new_judged": 342,
+       "new_refused": 48,
+       "confirmed_judged": 5915,
+       "confirmed_refused": 1036,
+       "output_sha256": "dfafa143806dd3260b2b081ffaa26c5b437c240d7cf97205754d19b5a59ed850"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 2,
+       "fn": 2,
+       "id_switches": 28,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ee6464e4dbc28f520dcf028bba6bc67b492c7b7627420c4f723180b319f56435"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 2,
+       "fn": 2,
+       "id_switches": 41,
+       "new_judged": 158,
+       "new_refused": 3,
+       "confirmed_judged": 5161,
+       "confirmed_refused": 145,
+       "output_sha256": "12aa2d84490ef77e803c79f4b7f2735c1e122f726889c7218ecae2be0b607a66"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 4,
+       "fn": 3,
+       "id_switches": 35,
+       "new_judged": 175,
+       "new_refused": 6,
+       "confirmed_judged": 5344,
+       "confirmed_refused": 269,
+       "output_sha256": "977a90cb01383663db61f22b640036f78925048b1047ae6fe041d604c5893b5f"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 23,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 18,
+       "fp": 2,
+       "fn": 5,
+       "id_switches": 68,
+       "new_judged": 267,
+       "new_refused": 40,
+       "confirmed_judged": 3586,
+       "confirmed_refused": 517,
+       "output_sha256": "8e9000e399e2758ce98a96cad70788a5e66fc7c78e8961a19eda8b4d676da647"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 20,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "92a5b7be97a4d71591d845719b60b969b4a2e0dd7029907c39487b6a1587dc08"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 2,
+       "fn": 2,
+       "id_switches": 32,
+       "new_judged": 150,
+       "new_refused": 4,
+       "confirmed_judged": 3324,
+       "confirmed_refused": 90,
+       "output_sha256": "1d493223dacd31b47ee46809a72283d0973f610a09b071bcaa57ee9d1bd8a9e1"
+      },
+      "wide_gate_on": {
+       "tp": 20,
+       "fp": 1,
+       "fn": 3,
+       "id_switches": 9,
+       "new_judged": 110,
+       "new_refused": 3,
+       "confirmed_judged": 3368,
+       "confirmed_refused": 27,
+       "output_sha256": "7bf5d179427c94275b041a5e6a16c568c47a237f020b6065770b7517e460d33e"
+      }
+     }
+    },
+    {
+     "reference": 24,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 4,
+       "fn": 4,
+       "id_switches": 62,
+       "new_judged": 273,
+       "new_refused": 43,
+       "confirmed_judged": 3593,
+       "confirmed_refused": 498,
+       "output_sha256": "e8916674867914118f81db778283696a3340ff424de95f256f8bd97c9220095a"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 23,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0bcff99a060daee9dee75c0b3fb93ea97c84957b9928936992c41a0f07d70af5"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 2,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 150,
+       "new_refused": 1,
+       "confirmed_judged": 3326,
+       "confirmed_refused": 80,
+       "output_sha256": "fb2c933fdd1a4558a96e66fdd9d221e5405b20bb8f15ffa11d66c338691c3869"
+      },
+      "wide_gate_on": {
+       "tp": 19,
+       "fp": 1,
+       "fn": 5,
+       "id_switches": 13,
+       "new_judged": 117,
+       "new_refused": 4,
+       "confirmed_judged": 3363,
+       "confirmed_refused": 25,
+       "output_sha256": "95648cb038b85e5d72fc1b5e20f053699b690945efd713427da1c6b0e9f2c4c4"
+      }
+     }
+    },
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 3,
+       "fn": 5,
+       "id_switches": 49,
+       "new_judged": 251,
+       "new_refused": 40,
+       "confirmed_judged": 3473,
+       "confirmed_refused": 379,
+       "output_sha256": "a5f0258b96361e4c820626572e6d81f92a57e4b661cadbb46bd0183d1f751c93"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 2,
+       "fn": 3,
+       "id_switches": 27,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "dba76174fecc1162ecccee95eed1063c085c218227ecd87309379403809f79f8"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 3,
+       "fn": 3,
+       "id_switches": 36,
+       "new_judged": 149,
+       "new_refused": 2,
+       "confirmed_judged": 3351,
+       "confirmed_refused": 87,
+       "output_sha256": "737bfcec2c9c80b1a79c58ec5a7aa4db2124d12d56d534999f71d9a6e4c4524c"
+      },
+      "wide_gate_on": {
+       "tp": 22,
+       "fp": 3,
+       "fn": 3,
+       "id_switches": 11,
+       "new_judged": 111,
+       "new_refused": 1,
+       "confirmed_judged": 3424,
+       "confirmed_refused": 33,
+       "output_sha256": "dbc83cbb3eb0623404a5050e522dd92d2c6705395fd26dd04b98fdd9f80cd8dc"
+      }
+     }
+    }
+   ]
+  },
+  "seq_03_evening": {
+   "15": [
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 69,
+       "new_judged": 287,
+       "new_refused": 40,
+       "confirmed_judged": 5044,
+       "confirmed_refused": 558,
+       "output_sha256": "88673b67c7b7c1225e1b75a7d9d1b43f4ab50a1bdcaa4828e1ee41e554833f96"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 29,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "55e28cb66adb6672e27f376c05990ec7a2848881259f54b5cf2deeaf64027217"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 30,
+       "new_judged": 126,
+       "new_refused": 0,
+       "confirmed_judged": 4785,
+       "confirmed_refused": 36,
+       "output_sha256": "31720018005b68f2bb5d509805cd5eba45b121f4690625e6e507fc341a8d855b"
+      },
+      "wide_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 39,
+       "new_judged": 160,
+       "new_refused": 2,
+       "confirmed_judged": 4963,
+       "confirmed_refused": 181,
+       "output_sha256": "0302af4fc4e91a19cd3f5b3eb88fa3157c9a2e4fe0ab10cf91962edad15a2b1a"
+      }
+     }
+    },
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 85,
+       "new_judged": 290,
+       "new_refused": 38,
+       "confirmed_judged": 5334,
+       "confirmed_refused": 716,
+       "output_sha256": "65c38ec22af55f6a0512ac9414faf7f69d465198fabd7b7a43bd6abd5a26dbdd"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 28,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ecf91e3c25e9c6cf2266947c5ab89c4f448a029f361b53ba53f3c10decfe38d8"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 31,
+       "new_judged": 132,
+       "new_refused": 1,
+       "confirmed_judged": 4843,
+       "confirmed_refused": 42,
+       "output_sha256": "484fec8155e54249c425e8ba61124f820d8201765175e8d1f5e590678c348f87"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 35,
+       "new_judged": 176,
+       "new_refused": 4,
+       "confirmed_judged": 4983,
+       "confirmed_refused": 228,
+       "output_sha256": "a91433d405878b2b71db9b680abec6fd8d309ae535751471481e20e47563092c"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 22,
+       "new_judged": 238,
+       "new_refused": 58,
+       "confirmed_judged": 3141,
+       "confirmed_refused": 213,
+       "output_sha256": "9c796f9d671ea976cc05b5de28ab152b8518e80d1d28a9a3abb88b3623a50f07"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 20,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b74d4675cf92ad082e0b7b34cc8882b49964cc9034d5e8604799e65662070ca5"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 20,
+       "new_judged": 123,
+       "new_refused": 2,
+       "confirmed_judged": 3146,
+       "confirmed_refused": 21,
+       "output_sha256": "fb3139619b16ebf11c8cce24353b3512f20636c994dd394d49cb305b1893d75e"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 12,
+       "new_judged": 115,
+       "new_refused": 0,
+       "confirmed_judged": 3232,
+       "confirmed_refused": 29,
+       "output_sha256": "65ae7da566e69d135642d5c295d054007b83f471bd7d28c6215106bf02a649b9"
+      }
+     }
+    },
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 34,
+       "new_judged": 243,
+       "new_refused": 50,
+       "confirmed_judged": 3208,
+       "confirmed_refused": 288,
+       "output_sha256": "af1b68809f4121e42bbf82b6e4bae2da21bf69cdea8b91ef3f5c7ccd4accd8cf"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 22,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "4b79e8a6df5415a657cf7c56b1ee2ed673457e460fb259d5a91f0ca894285dbb"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 24,
+       "new_judged": 132,
+       "new_refused": 0,
+       "confirmed_judged": 3095,
+       "confirmed_refused": 16,
+       "output_sha256": "42b94d45b7ab8289d07e4330d190b6d3feecc6f6e7d08aa1f2027c0a4b1346ed"
+      },
+      "wide_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 16,
+       "new_judged": 125,
+       "new_refused": 0,
+       "confirmed_judged": 3212,
+       "confirmed_refused": 78,
+       "output_sha256": "617dc33b8e5bfd8ab57cae41e06e173c7a0c25e036a3e1ae6263153a9ef6eb19"
+      }
+     }
+    },
+    {
+     "reference": 24,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 30,
+       "new_judged": 231,
+       "new_refused": 48,
+       "confirmed_judged": 3216,
+       "confirmed_refused": 281,
+       "output_sha256": "f3b013a3526e47d829b0fe5f8b4f9c0f6e0fe82089864638c5a7107d197ff9c4"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 18,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "14c8a88b70c87ae259a428997f7266f045dfa6ecd11e6a08efc3623b9e4e84cf"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 21,
+       "new_judged": 118,
+       "new_refused": 0,
+       "confirmed_judged": 3133,
+       "confirmed_refused": 30,
+       "output_sha256": "ce365182a773eafe8bba681af50fd4be506dbaf5dcb2d9112e01c308178ab924"
+      },
+      "wide_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 21,
+       "new_judged": 118,
+       "new_refused": 1,
+       "confirmed_judged": 3229,
+       "confirmed_refused": 40,
+       "output_sha256": "a814c5455ccc2ff78837dd9f763da0cda1264f6d3f338f4d7656ea7ef0a7f6f1"
+      }
+     }
+    }
+   ]
+  },
+  "seq_05_morning": {
+   "15": [
+    {
+     "reference": 41,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 81,
+       "new_judged": 489,
+       "new_refused": 197,
+       "confirmed_judged": 3874,
+       "confirmed_refused": 837,
+       "output_sha256": "cf49dba73a9c1149033988983dc9b0a1b3a76eab9e392d98bf5cc98ebeec7400"
+      },
+      "timed_gate_off": {
+       "tp": 37,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 25,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ef609561a2c278cd64814aa68299c79d3fc4da2002773d09b9701d24f0181e31"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 29,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 40,
+       "new_judged": 250,
+       "new_refused": 75,
+       "confirmed_judged": 3548,
+       "confirmed_refused": 219,
+       "output_sha256": "57d7f689d10b5d438a8549510d360fd765e65a97fe7d88c09aeb46e2894f9b82"
+      },
+      "wide_gate_on": {
+       "tp": 35,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 46,
+       "new_judged": 255,
+       "new_refused": 44,
+       "confirmed_judged": 3681,
+       "confirmed_refused": 277,
+       "output_sha256": "234d8c97f4fff58194f9800654717e3cf70ee153654b66854506e5c86359bd2c"
+      }
+     }
+    },
+    {
+     "reference": 41,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 80,
+       "new_judged": 474,
+       "new_refused": 183,
+       "confirmed_judged": 3923,
+       "confirmed_refused": 858,
+       "output_sha256": "f956f969faaea8c77c939faceac1f659cfac4c02ae1fb2836f80eca78c96cb85"
+      },
+      "timed_gate_off": {
+       "tp": 37,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 26,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0f728b97dbe7500a2090f56521dfdf6ab4a97757e6a3397077f7acbf3e086542"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 38,
+       "new_judged": 247,
+       "new_refused": 69,
+       "confirmed_judged": 3544,
+       "confirmed_refused": 205,
+       "output_sha256": "c55164f43be4cb85ec9120178cf262a4fd6a9901292e71f190f09181ad1f16f4"
+      },
+      "wide_gate_on": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 50,
+       "new_judged": 263,
+       "new_refused": 39,
+       "confirmed_judged": 3724,
+       "confirmed_refused": 319,
+       "output_sha256": "d3f3ecb22b165d1616619bff91738f7e41c1399e21565385b0ac9e5aa61a1d51"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 41,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 20,
+       "id_switches": 47,
+       "new_judged": 387,
+       "new_refused": 176,
+       "confirmed_judged": 2393,
+       "confirmed_refused": 431,
+       "output_sha256": "dc8f24e689c75bd8f116236d4075f74ab11a63c678c2eadb098a03558df96134"
+      },
+      "timed_gate_off": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 17,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b38a75515ad424c08e9f79544f3ca83617d16111fdcf9b6d1f2b67b21152c5e9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 24,
+       "new_judged": 236,
+       "new_refused": 76,
+       "confirmed_judged": 2259,
+       "confirmed_refused": 114,
+       "output_sha256": "a09df9451fc4a2772b264071ad8c3ad2d14e01fcdfd0b8c7dc848aa9dc90505d"
+      },
+      "wide_gate_on": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 26,
+       "new_judged": 184,
+       "new_refused": 19,
+       "confirmed_judged": 2324,
+       "confirmed_refused": 87,
+       "output_sha256": "86e99f8022990d2bf0518653254304e686b917b448e0dec96f46b242c5a45892"
+      }
+     }
+    },
+    {
+     "reference": 41,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 19,
+       "id_switches": 40,
+       "new_judged": 398,
+       "new_refused": 181,
+       "confirmed_judged": 2287,
+       "confirmed_refused": 407,
+       "output_sha256": "894480166c372bb12810258ca23dddff35febd81766f3422ab913a02a0c70791"
+      },
+      "timed_gate_off": {
+       "tp": 36,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 14,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "7aea09d6c4d5b4fc9419a0ffdeb7f99dd0cc66174d9fcaa9c60b119af2943f52"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 21,
+       "new_judged": 246,
+       "new_refused": 90,
+       "confirmed_judged": 2211,
+       "confirmed_refused": 118,
+       "output_sha256": "ad69a8693cc5f95b8670857d99c27524e1400f855087b1578c025be5da62336f"
+      },
+      "wide_gate_on": {
+       "tp": 35,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 23,
+       "new_judged": 176,
+       "new_refused": 16,
+       "confirmed_judged": 2301,
+       "confirmed_refused": 55,
+       "output_sha256": "0279778a5921d34a29b4766059de7e94e0eb4e223813c23a1b9247f06422c019"
+      }
+     }
+    },
+    {
+     "reference": 41,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 19,
+       "id_switches": 61,
+       "new_judged": 392,
+       "new_refused": 166,
+       "confirmed_judged": 2442,
+       "confirmed_refused": 507,
+       "output_sha256": "6a79f9fd827a550f1e18ae9618aaa79a970775645d784440e7801998fb99bdd6"
+      },
+      "timed_gate_off": {
+       "tp": 36,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 21,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8a48426e7be985d1bda8fa9b264d608c1ad0988889c5a7413f63343c4f8790dc"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 15,
+       "id_switches": 29,
+       "new_judged": 245,
+       "new_refused": 82,
+       "confirmed_judged": 2270,
+       "confirmed_refused": 129,
+       "output_sha256": "48ba79d589645f5bdd43f3a745e2ebf21b043413d3d00a31c146d22a1b90bb36"
+      },
+      "wide_gate_on": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 34,
+       "new_judged": 194,
+       "new_refused": 22,
+       "confirmed_judged": 2319,
+       "confirmed_refused": 70,
+       "output_sha256": "9de61be426cb8570a5609b7e59a2e27ce4463111da2607e6c09e2e8621d1038a"
+      }
+     }
+    }
+   ]
+  },
+  "seq_06_morning": {
+   "15": [
+    {
+     "reference": 26,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 74,
+       "new_judged": 318,
+       "new_refused": 97,
+       "confirmed_judged": 5867,
+       "confirmed_refused": 1357,
+       "output_sha256": "084bcb663b64973964bf6940a148aa2e89d9522b86e101fcb05550657b63e854"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 26,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "9f4ca7a0e8a32865117750065d1ba672d92f81f4fb9d8d6b6fc48fc3df9b2723"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 31,
+       "new_judged": 123,
+       "new_refused": 7,
+       "confirmed_judged": 5528,
+       "confirmed_refused": 851,
+       "output_sha256": "695928554cb0ba25615957dbce71e7fcda8b3a5860e75cf784ee64e50a3535bf"
+      },
+      "wide_gate_on": {
+       "tp": 18,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 56,
+       "new_judged": 213,
+       "new_refused": 31,
+       "confirmed_judged": 5625,
+       "confirmed_refused": 951,
+       "output_sha256": "82903b5bbd96405d49f2ee20b345944594625a6cb1518ad7d5e968c50db1c62c"
+      }
+     }
+    },
+    {
+     "reference": 26,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 12,
+       "fp": 1,
+       "fn": 14,
+       "id_switches": 60,
+       "new_judged": 318,
+       "new_refused": 96,
+       "confirmed_judged": 5793,
+       "confirmed_refused": 1309,
+       "output_sha256": "072d665b3039d359d68de03e156c370a3d7369428485141e6d2ed7eff06356d8"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 18,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ccfaa1681713066a21684d3c0e77e9f0a2d359f44ab290671733621356b0921c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 28,
+       "new_judged": 134,
+       "new_refused": 7,
+       "confirmed_judged": 5624,
+       "confirmed_refused": 881,
+       "output_sha256": "83401240700c41d67fea646a385fe5abaa1203dc8c8da757952507ecaa41fa08"
+      },
+      "wide_gate_on": {
+       "tp": 18,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 50,
+       "new_judged": 225,
+       "new_refused": 30,
+       "confirmed_judged": 5709,
+       "confirmed_refused": 1039,
+       "output_sha256": "47600585373e90c13adf14658a1b72f2ed550c6420eb2de8c0324f50bded7eae"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 26,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 46,
+       "new_judged": 265,
+       "new_refused": 92,
+       "confirmed_judged": 3657,
+       "confirmed_refused": 820,
+       "output_sha256": "5aeb56928f781bc9d77329ad89e4eefd74507eca74b34c925de22469e4c67f21"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 21,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "a79d3669296b96baceab592f0b76b8c4e81b5fa63cce4aa85a23f4979cbd37f5"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 30,
+       "new_judged": 121,
+       "new_refused": 7,
+       "confirmed_judged": 3608,
+       "confirmed_refused": 568,
+       "output_sha256": "e519fe9b27c97043420775157d47849db1df6877674a0e0505ef5f60f306c166"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 33,
+       "new_judged": 143,
+       "new_refused": 13,
+       "confirmed_judged": 3711,
+       "confirmed_refused": 327,
+       "output_sha256": "fa4a829eabc16256eafa13db21b74f829f5b211bcf5555a791554a0481eeed91"
+      }
+     }
+    },
+    {
+     "reference": 26,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 55,
+       "new_judged": 258,
+       "new_refused": 89,
+       "confirmed_judged": 3763,
+       "confirmed_refused": 871,
+       "output_sha256": "2bd3f6c7e8ee25dadf396811b4b3947a7444b26e482834d6eadf644ca79cc50e"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 20,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "e4cc0d3d187d3276715abc172ef54d974d2e4ef3c63c9307771db4d94b664007"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 26,
+       "new_judged": 131,
+       "new_refused": 19,
+       "confirmed_judged": 3619,
+       "confirmed_refused": 570,
+       "output_sha256": "ac2006fc120dee5044048d108c1589f393ba8a47b3389caf02739c8a05051844"
+      },
+      "wide_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 34,
+       "new_judged": 145,
+       "new_refused": 9,
+       "confirmed_judged": 3658,
+       "confirmed_refused": 331,
+       "output_sha256": "ec163ac92a3ed24f69455bbaf6dd922ae1ee9f7a61c1232d22cb450e3a59f2d7"
+      }
+     }
+    },
+    {
+     "reference": 26,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 16,
+       "id_switches": 42,
+       "new_judged": 284,
+       "new_refused": 109,
+       "confirmed_judged": 3733,
+       "confirmed_refused": 886,
+       "output_sha256": "ab133c017c02d2b710cda93810bff765d819b1bb04f6388e05a68d9219621077"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 13,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ba11466d94c5e2ad691bec3d66b69b181ecf1a1d70cfdb8a17064933bd5e1fa0"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 19,
+       "new_judged": 127,
+       "new_refused": 13,
+       "confirmed_judged": 3639,
+       "confirmed_refused": 569,
+       "output_sha256": "1ef8f67e4940c84bad85e9a80e650e46e241c71fbb07d00f7ec5c01c9ec2a6c4"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 20,
+       "new_judged": 155,
+       "new_refused": 19,
+       "confirmed_judged": 3607,
+       "confirmed_refused": 304,
+       "output_sha256": "c43eedf17b76976fcaa9c397512efa7c5a2d9bb4ac86add9132645d365da9df6"
+      }
+     }
+    }
+   ]
+  },
+  "seq_07_morning": {
+   "15": [
+    {
+     "reference": 23,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 41,
+       "new_judged": 264,
+       "new_refused": 116,
+       "confirmed_judged": 3787,
+       "confirmed_refused": 479,
+       "output_sha256": "40695c9f6744150efec6c0fc914f9ddc58611fe11a6ed5c66b28c8ff3565e7e5"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 9,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d1b215a15d958bc25ab4967d4db7caf4b2943cbd0a863fd4d25476abf4980502"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 16,
+       "new_judged": 202,
+       "new_refused": 86,
+       "confirmed_judged": 3731,
+       "confirmed_refused": 300,
+       "output_sha256": "dd099ae780bdd5c579a57bd0aff636c10c97fd1769d0e60284891ee684031756"
+      },
+      "wide_gate_on": {
+       "tp": 18,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 18,
+       "new_judged": 176,
+       "new_refused": 37,
+       "confirmed_judged": 3757,
+       "confirmed_refused": 319,
+       "output_sha256": "29b67077bd423ce0bcbe755d5cab3a3aa278aac9d415fe1d373326a657174995"
+      }
+     }
+    },
+    {
+     "reference": 22,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 31,
+       "new_judged": 268,
+       "new_refused": 120,
+       "confirmed_judged": 3873,
+       "confirmed_refused": 526,
+       "output_sha256": "134c86c1360e13bea58056442ed8b338e949881ccc5c67e5cb5ae09a1a4ea111"
+      },
+      "timed_gate_off": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 7,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "66dc0b78638039831c750b92f4478bdb823ff4d3d4117755ad4c72cd748a0944"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 14,
+       "new_judged": 192,
+       "new_refused": 81,
+       "confirmed_judged": 3756,
+       "confirmed_refused": 304,
+       "output_sha256": "662002f1659c3a8d6042cc7183a3e32e1a8a09cc35d1528befa7ee8aeddc4f96"
+      },
+      "wide_gate_on": {
+       "tp": 19,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 15,
+       "new_judged": 158,
+       "new_refused": 29,
+       "confirmed_judged": 3835,
+       "confirmed_refused": 307,
+       "output_sha256": "2cf55aacbcc649767342c1536d6fe278e4f9460e352bd52c88af21ef2e1c3cda"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 22,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 11,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 24,
+       "new_judged": 245,
+       "new_refused": 114,
+       "confirmed_judged": 2452,
+       "confirmed_refused": 346,
+       "output_sha256": "e9aa3c05cb69421dd856ca244706ede08d3c0e06d027a9b1cab197200d060fb1"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "3dc2b4f964baba4b80e8f9b118e95826d014ad77bd67cb204797bd9e436c2de7"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 11,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 12,
+       "new_judged": 182,
+       "new_refused": 74,
+       "confirmed_judged": 2414,
+       "confirmed_refused": 210,
+       "output_sha256": "10283a774cfdd4ca124998428616c5cf7851d1baef680847b1dfa1a8a2b9b354"
+      },
+      "wide_gate_on": {
+       "tp": 18,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 8,
+       "new_judged": 125,
+       "new_refused": 15,
+       "confirmed_judged": 2453,
+       "confirmed_refused": 170,
+       "output_sha256": "e80a29cc6fc7b030de05244974ae1e36de8efee3fbd0cc30ec323b9faae2a6d7"
+      }
+     }
+    },
+    {
+     "reference": 23,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 13,
+       "new_judged": 240,
+       "new_refused": 116,
+       "confirmed_judged": 2401,
+       "confirmed_refused": 306,
+       "output_sha256": "b52b7e699e8b385c5ebef39c5c6859347ca00e16c5adcbffba658763abbec94f"
+      },
+      "timed_gate_off": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "4dde9fb16fb6d017085a7c6109765297f00f74a2572566e3a397d62946e75f2e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 11,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 11,
+       "new_judged": 193,
+       "new_refused": 77,
+       "confirmed_judged": 2394,
+       "confirmed_refused": 200,
+       "output_sha256": "a7aa2a5fda3505c262c88143bb30746c22e0dd57deee09fe418b3e71bcea2ee2"
+      },
+      "wide_gate_on": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 9,
+       "new_judged": 130,
+       "new_refused": 16,
+       "confirmed_judged": 2461,
+       "confirmed_refused": 172,
+       "output_sha256": "32e9fc4f9b666a884b873f0e36ed3a79eebdeb067317a480ae4440559daf47d4"
+      }
+     }
+    },
+    {
+     "reference": 22,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 16,
+       "new_judged": 231,
+       "new_refused": 103,
+       "confirmed_judged": 2433,
+       "confirmed_refused": 338,
+       "output_sha256": "9914020f570c0e4b55a2f8466f2b0bc19d7e8bbf3a703ac323f073c42cda8b41"
+      },
+      "timed_gate_off": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "e509938d3075f84522f4cd5a79c47052c323138d965f95d9ff80d061a6b3763d"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 9,
+       "new_judged": 187,
+       "new_refused": 86,
+       "confirmed_judged": 2372,
+       "confirmed_refused": 194,
+       "output_sha256": "c0f5a5fd611a84303169fe46d7e77e713f4f529dfce0f089e246f664992932a7"
+      },
+      "wide_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 11,
+       "new_judged": 121,
+       "new_refused": 12,
+       "confirmed_judged": 2436,
+       "confirmed_refused": 169,
+       "output_sha256": "9789b83dec33c0bb9abeb1b346f861291362c3d702035dfc87e6bb272d1c2af5"
+      }
+     }
+    }
+   ]
+  },
+  "seq_08_morning": {
+   "15": [
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 60,
+       "new_judged": 315,
+       "new_refused": 80,
+       "confirmed_judged": 4942,
+       "confirmed_refused": 1099,
+       "output_sha256": "aa8dc055b43c1d8af903d963629991bc7ed1b91be05fdd3ddeaced81e5afbab3"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "dec1bcc1a277cc1ded000ab82c1d3cabff35f0c90c6f5b09fd5acd47a877f091"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 20,
+       "new_judged": 136,
+       "new_refused": 8,
+       "confirmed_judged": 4531,
+       "confirmed_refused": 469,
+       "output_sha256": "9bd21ec92f0a7c773991b5bacf8d7495b1b931a65ecedeb35bd1d0a08b7a5b1d"
+      },
+      "wide_gate_on": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 42,
+       "new_judged": 192,
+       "new_refused": 18,
+       "confirmed_judged": 4788,
+       "confirmed_refused": 682,
+       "output_sha256": "55c035e2441726bb443109609cdc637f617616dbc1c78451deee5805da644b70"
+      }
+     }
+    },
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 71,
+       "new_judged": 342,
+       "new_refused": 84,
+       "confirmed_judged": 5111,
+       "confirmed_refused": 1230,
+       "output_sha256": "7e285245155f3bc4d87c51f4c4098ea29879aee790ce5bf50473765424757420"
+      },
+      "timed_gate_off": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "04d9ba48e63bd8c59be55392519bd4849dc5f58d495f4179f4b9119358c0fe8b"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 22,
+       "new_judged": 137,
+       "new_refused": 9,
+       "confirmed_judged": 4593,
+       "confirmed_refused": 479,
+       "output_sha256": "8115d459f1cbdb67ebb01b4703a3bd9f8a8b998643d6203dd712b24eaa601027"
+      },
+      "wide_gate_on": {
+       "tp": 15,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 47,
+       "new_judged": 200,
+       "new_refused": 20,
+       "confirmed_judged": 4861,
+       "confirmed_refused": 709,
+       "output_sha256": "291b04da3a01e8dc98977c635acaf2b55b820a7af32a8a2a859e4291ef202e82"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 14,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 33,
+       "new_judged": 268,
+       "new_refused": 81,
+       "confirmed_judged": 3109,
+       "confirmed_refused": 653,
+       "output_sha256": "74bb01ac80701e112205ab18d85b4e121b9945aab245e3145b24cb14b5030321"
+      },
+      "timed_gate_off": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "22061b833c4b7ca77555e790cea9043eda113dfc869590d201c9f33e542686ff"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 9,
+       "new_judged": 117,
+       "new_refused": 6,
+       "confirmed_judged": 2958,
+       "confirmed_refused": 288,
+       "output_sha256": "c5c689b2ed072c107218e9fd0b96179745f988550b4f9f92cd3f4b642d22cc55"
+      },
+      "wide_gate_on": {
+       "tp": 18,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 14,
+       "new_judged": 134,
+       "new_refused": 10,
+       "confirmed_judged": 2953,
+       "confirmed_refused": 285,
+       "output_sha256": "4112e1cb9cf01706d0ba4138f448380225427520ff852c042323cfa02814eeb9"
+      }
+     }
+    },
+    {
+     "reference": 25,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 35,
+       "new_judged": 272,
+       "new_refused": 75,
+       "confirmed_judged": 3112,
+       "confirmed_refused": 660,
+       "output_sha256": "ed9107ceae4f893550fe562cdada857b8fdd9d0d34d314d3c8f931a7bbb8f7e2"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 8,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "a16ceb8e38b5efafdd15f1f4f7ad75d04577c651e81ddac0981799ca150b31e9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 13,
+       "new_judged": 124,
+       "new_refused": 9,
+       "confirmed_judged": 2945,
+       "confirmed_refused": 294,
+       "output_sha256": "f6fe2bf18abe216122078dcbbda42412f0ad7cb9d0fdddc8b0907bac5b5fb443"
+      },
+      "wide_gate_on": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 16,
+       "new_judged": 138,
+       "new_refused": 7,
+       "confirmed_judged": 3010,
+       "confirmed_refused": 281,
+       "output_sha256": "e15be93663ac4f15fd6aa245af0b195d8b339c6dfd4326825d6a35a9ea194584"
+      }
+     }
+    },
+    {
+     "reference": 24,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 13,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 39,
+       "new_judged": 279,
+       "new_refused": 84,
+       "confirmed_judged": 3124,
+       "confirmed_refused": 695,
+       "output_sha256": "7353cc66f8be719a8104971b84c684007124708a1123625b94057e7042ff3f3d"
+      },
+      "timed_gate_off": {
+       "tp": 23,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "3f6b09e9b971a2b3c88d04a5d8a62e5e2d72e1e067cefb8d7c900544778fe126"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 14,
+       "new_judged": 118,
+       "new_refused": 6,
+       "confirmed_judged": 2985,
+       "confirmed_refused": 302,
+       "output_sha256": "02caf32b2411883a038b2b42e2b0286e52ebaa8639c640641cac10a291ee043c"
+      },
+      "wide_gate_on": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 21,
+       "new_judged": 133,
+       "new_refused": 8,
+       "confirmed_judged": 3021,
+       "confirmed_refused": 309,
+       "output_sha256": "c57198e55e058aa8b76080960499ec44742c0ffe95cadaef29a39d76b97da1dc"
+      }
+     }
+    }
+   ]
+  },
+  "seq_09_morning": {
+   "15": [
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 10,
+       "new_judged": 111,
+       "new_refused": 31,
+       "confirmed_judged": 3420,
+       "confirmed_refused": 698,
+       "output_sha256": "ff0834b3c296f235935c2d0fc8a4d3cffe23f197925e999886acb5aff963aec7"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 2,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "bc91f85bb0738abf3e44dd31268ec23a15483c9e8827b83f61a59d6f9f2740a9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 3,
+       "new_judged": 73,
+       "new_refused": 17,
+       "confirmed_judged": 3291,
+       "confirmed_refused": 547,
+       "output_sha256": "55f1b510eea61ea36838d87567a17cfa354162227c3d23f3bbe399c6152a83c6"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 5,
+       "new_judged": 69,
+       "new_refused": 7,
+       "confirmed_judged": 3324,
+       "confirmed_refused": 550,
+       "output_sha256": "6abecd81569f61687d7c4b746d50fd2627e09e9606dbe36b1f0b2184a3f9e0b1"
+      }
+     }
+    },
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 15,
+       "new_judged": 110,
+       "new_refused": 30,
+       "confirmed_judged": 3379,
+       "confirmed_refused": 662,
+       "output_sha256": "b71036300dc94363c5567f37d6308ac9e52704267491df016b0e511b14c558e6"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8e84fa1d0e75e8e0569d459d9d47e4e4f88b551139e8c7d8bc3c3e140bacde6e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 13,
+       "new_judged": 71,
+       "new_refused": 15,
+       "confirmed_judged": 3276,
+       "confirmed_refused": 540,
+       "output_sha256": "05be49e5546de8e08d86146ebbb6846e40d9e4d04b59a6678163b46bfeca8316"
+      },
+      "wide_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 79,
+       "new_refused": 8,
+       "confirmed_judged": 3297,
+       "confirmed_refused": 558,
+       "output_sha256": "d04d3d4dc694041ee9e74790c9049b2d67d99a534566cd7cff1587482a9c402c"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 7,
+       "new_judged": 96,
+       "new_refused": 22,
+       "confirmed_judged": 2149,
+       "confirmed_refused": 414,
+       "output_sha256": "2528b7f8782587c6a5edb9df2daa6697a919b9718d23b0a495b04b763e38a3cd"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 2,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "559f76cd89caf48927da3f0944530c0ffe7a3628cc07a444f771b049c5b5e876"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 3,
+       "new_judged": 68,
+       "new_refused": 12,
+       "confirmed_judged": 2123,
+       "confirmed_refused": 355,
+       "output_sha256": "dc806c088c4fd494616b7590df84e95e29ac5dbf85d704eb7838d9553d3ea3b7"
+      },
+      "wide_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 4,
+       "new_judged": 61,
+       "new_refused": 2,
+       "confirmed_judged": 2134,
+       "confirmed_refused": 191,
+       "output_sha256": "cc25a05724c30018fa0311e3bfb849d9ea579f08b5a1e5092c734aad8f3f4505"
+      }
+     }
+    },
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 6,
+       "new_judged": 95,
+       "new_refused": 24,
+       "confirmed_judged": 2190,
+       "confirmed_refused": 420,
+       "output_sha256": "f7281adad9f3a7aaa4beccacfe9c8e96b63f2540329057cda7161112478c72ec"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 3,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c92df70887715151b4895c1c025f85be68c3fb8e8683307086b706ef1c6f6697"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 3,
+       "new_judged": 64,
+       "new_refused": 10,
+       "confirmed_judged": 2145,
+       "confirmed_refused": 356,
+       "output_sha256": "c191587deed91aed89707d6c20e2ac20488a45232f571a529d14b3a7f759e41c"
+      },
+      "wide_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 2,
+       "new_judged": 56,
+       "new_refused": 1,
+       "confirmed_judged": 2153,
+       "confirmed_refused": 192,
+       "output_sha256": "c7a2c8a91d04b796c5a9c1853c23a58643d5c987f5a96143342f7f4f3d41b433"
+      }
+     }
+    },
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 8,
+       "new_judged": 95,
+       "new_refused": 24,
+       "confirmed_judged": 2170,
+       "confirmed_refused": 419,
+       "output_sha256": "2660d2c07b099346ec55c0051ebb0ae5171acd610bbe874589fae356fca3ace0"
+      },
+      "timed_gate_off": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "affbcfcd2456740f7975343793e82088fa5716fc406c323b8063b69f3cbcd82c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 4,
+       "new_judged": 72,
+       "new_refused": 11,
+       "confirmed_judged": 2133,
+       "confirmed_refused": 359,
+       "output_sha256": "a6bf2b7588c3119170c406fb34a2af2dc86f2f682588cee015eb3918e797d2d9"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 61,
+       "new_refused": 0,
+       "confirmed_judged": 2142,
+       "confirmed_refused": 192,
+       "output_sha256": "090acd677751667112c55085fdac1d53d352175e0e59b227b8e1914e708fe70f"
+      }
+     }
+    }
+   ]
+  },
+  "seq_10_morning": {
+   "15": [
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 29,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 97,
+       "new_judged": 401,
+       "new_refused": 145,
+       "confirmed_judged": 3621,
+       "confirmed_refused": 517,
+       "output_sha256": "1509f23c3353fecdf29f88b536e490971cfdf8146c77a1c9b5e1e87e0cfffaab"
+      },
+      "timed_gate_off": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 61,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "019296fb4f78bc10adde3939db572006035f2b48fa66a18af22965b9a66c3990"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 30,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 81,
+       "new_judged": 235,
+       "new_refused": 48,
+       "confirmed_judged": 3470,
+       "confirmed_refused": 112,
+       "output_sha256": "e97d0ee42ebfceeb56552d9a28ca6818ba18d771acbbc25c2b26857fb88bafac"
+      },
+      "wide_gate_on": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 74,
+       "new_judged": 248,
+       "new_refused": 54,
+       "confirmed_judged": 3449,
+       "confirmed_refused": 134,
+       "output_sha256": "35eec57dcf12481f538aeea1293a16eeea75cfb8e6a3e68d1a51fb95a8e222fc"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 96,
+       "new_judged": 408,
+       "new_refused": 158,
+       "confirmed_judged": 3705,
+       "confirmed_refused": 515,
+       "output_sha256": "3dcf94acf6c16cf4859c84f7cae69302bf9f99113a8e85e71daf43e4623bd940"
+      },
+      "timed_gate_off": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 61,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0eed19cf0a1fd103cfd7c776e839a25a78d091e4baa05cf5e29e146dca82400c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 30,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 73,
+       "new_judged": 232,
+       "new_refused": 53,
+       "confirmed_judged": 3476,
+       "confirmed_refused": 112,
+       "output_sha256": "11f3a3de1f2f75c8f32f0952bbc899498b9f0b4fcd127c2fb660deca80ffadce"
+      },
+      "wide_gate_on": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 76,
+       "new_judged": 250,
+       "new_refused": 42,
+       "confirmed_judged": 3528,
+       "confirmed_refused": 173,
+       "output_sha256": "bc325f00c31944e3aa486b2b5bb094f4c3794657870a668b15059c0ab6d7f40f"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 19,
+       "fp": 0,
+       "fn": 15,
+       "id_switches": 60,
+       "new_judged": 360,
+       "new_refused": 169,
+       "confirmed_judged": 2160,
+       "confirmed_refused": 230,
+       "output_sha256": "353322a21d7b49ae294ea77e8b16185b032538c284e70f7f6017840540523700"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 52,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "29b85586290b4bcef2ea7b2364a4af46ae2178f2007f4c95d9d7f974ed32e1af"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 59,
+       "new_judged": 260,
+       "new_refused": 99,
+       "confirmed_judged": 2132,
+       "confirmed_refused": 56,
+       "output_sha256": "4132cab02cb49c19beef27ff7d3ecf3a7fe2658f1e8e068a16339aa7f5a51bd0"
+      },
+      "wide_gate_on": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 52,
+       "new_judged": 192,
+       "new_refused": 27,
+       "confirmed_judged": 2214,
+       "confirmed_refused": 40,
+       "output_sha256": "c0cab95f96eb843c3026c7e57a06728cbf5adcd0e3fb880b886be2e7d140eef5"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 53,
+       "new_judged": 347,
+       "new_refused": 153,
+       "confirmed_judged": 2196,
+       "confirmed_refused": 240,
+       "output_sha256": "4c45cbc43a6e075258846121e3f6245b6e8476ce414b369365410fb75357ad5e"
+      },
+      "timed_gate_off": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 43,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "189e0763e1eafd9fa320ddcdbd3b32508718c92d94c79ba5b07fd6be279147b6"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 54,
+       "new_judged": 257,
+       "new_refused": 94,
+       "confirmed_judged": 2136,
+       "confirmed_refused": 54,
+       "output_sha256": "fe0d2286d285c03370476a4a4ed2c61b1476eaf7cff4b7b5ec41dc697f3037e2"
+      },
+      "wide_gate_on": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 42,
+       "new_judged": 179,
+       "new_refused": 21,
+       "confirmed_judged": 2208,
+       "confirmed_refused": 27,
+       "output_sha256": "d7d123a420f205a10d428173a80290dab7b2fc5203179f52ed93f78b9ba20bf6"
+      }
+     }
+    },
+    {
+     "reference": 33,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 56,
+       "new_judged": 329,
+       "new_refused": 131,
+       "confirmed_judged": 2241,
+       "confirmed_refused": 240,
+       "output_sha256": "295046194785c556a31298ce95d8c2e1709432d5b683848e16e5711137fa5699"
+      },
+      "timed_gate_off": {
+       "tp": 31,
+       "fp": 1,
+       "fn": 2,
+       "id_switches": 37,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "60c74463bb03c2c5297da4cea7708891e0b9d566924b5a7642e89e0742c2f6a6"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 49,
+       "new_judged": 255,
+       "new_refused": 79,
+       "confirmed_judged": 2172,
+       "confirmed_refused": 71,
+       "output_sha256": "e676caef05cac5ec1c7462f278749c59d7576bb489c766c726145045ae727c0b"
+      },
+      "wide_gate_on": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 40,
+       "new_judged": 189,
+       "new_refused": 23,
+       "confirmed_judged": 2219,
+       "confirmed_refused": 52,
+       "output_sha256": "733bc79cff68698a2537cabb05a21f377ae7b961e46f8bf0cb1d241038de362a"
+      }
+     }
+    }
+   ]
+  },
+  "seq_11_morning": {
+   "15": [
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 69,
+       "new_judged": 351,
+       "new_refused": 102,
+       "confirmed_judged": 4165,
+       "confirmed_refused": 936,
+       "output_sha256": "900e22e948c9edcbf6d4a2ebdb0f965198a82da0f8564627bccb033118cf3498"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 22,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ece9ddf93d78e4db3b12b19399bdd781667c7d508eec892a60ecdd92f6fa7800"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 30,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 30,
+       "new_judged": 164,
+       "new_refused": 8,
+       "confirmed_judged": 3914,
+       "confirmed_refused": 464,
+       "output_sha256": "025be7eddf32e08985b863ac1b835bda58ab513141b2ef22ddbbaa4a14335c68"
+      },
+      "wide_gate_on": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 39,
+       "new_judged": 235,
+       "new_refused": 38,
+       "confirmed_judged": 3904,
+       "confirmed_refused": 530,
+       "output_sha256": "112d82d753a363e6e88c0d67f976f720a666a6b8549234d83a3eb8b1873d103b"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 69,
+       "new_judged": 366,
+       "new_refused": 106,
+       "confirmed_judged": 4214,
+       "confirmed_refused": 953,
+       "output_sha256": "a4c9d0745bfc07285823582a99a46020c3fde20d49cc7f8cdc01280b7e6bb801"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 29,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "b5b0af5e535957d8e0d58115bd0b8eca78a98ff9c965a4cac179ef675bc43964"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 36,
+       "new_judged": 167,
+       "new_refused": 8,
+       "confirmed_judged": 3960,
+       "confirmed_refused": 462,
+       "output_sha256": "4c3d0db993c63cd29e2679468ee5df31bf44b2a3bd6d6af31dd8791957439e74"
+      },
+      "wide_gate_on": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 51,
+       "new_judged": 230,
+       "new_refused": 27,
+       "confirmed_judged": 4006,
+       "confirmed_refused": 547,
+       "output_sha256": "5665c8ca6b8fcedd9123cb0434b85c9e912a93aa9d38ce7e37c9b00101803e3b"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 14,
+       "id_switches": 41,
+       "new_judged": 278,
+       "new_refused": 90,
+       "confirmed_judged": 2649,
+       "confirmed_refused": 577,
+       "output_sha256": "c494cc44b6e74bb314bd9a53ee9f615b236d887c720fdbdadf4692f558939c66"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 21,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "271e302575a3a4e5d588eb041804d476a91baec6dfb5b1d0cab7cf3f9b5df52a"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 27,
+       "new_judged": 154,
+       "new_refused": 9,
+       "confirmed_judged": 2537,
+       "confirmed_refused": 299,
+       "output_sha256": "526beae8a3fa37fa21046f170c84f8932aa60814d27f8e2c7ff3c944b4e41276"
+      },
+      "wide_gate_on": {
+       "tp": 29,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 28,
+       "new_judged": 160,
+       "new_refused": 11,
+       "confirmed_judged": 2550,
+       "confirmed_refused": 265,
+       "output_sha256": "66666754c6cafa8655c7599bfe0746fce19794ca908f0b6b91e6dbcc49cb22a6"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 47,
+       "new_judged": 291,
+       "new_refused": 90,
+       "confirmed_judged": 2582,
+       "confirmed_refused": 583,
+       "output_sha256": "69033eaba22f5af294782cc4ba3b20ac47c69ba24a2ce5723d9f3df201e1f42a"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 25,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "320b7b7b54b097dfaec1f885a4bf7a093116ac78019f4beca22f58191c519b3b"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 30,
+       "new_judged": 154,
+       "new_refused": 9,
+       "confirmed_judged": 2560,
+       "confirmed_refused": 307,
+       "output_sha256": "c9a7ebb22ce678337ff7e9bb80ec549b59c23419c19672cb3d0c860ba955e5b6"
+      },
+      "wide_gate_on": {
+       "tp": 28,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 37,
+       "new_judged": 160,
+       "new_refused": 12,
+       "confirmed_judged": 2657,
+       "confirmed_refused": 271,
+       "output_sha256": "7351ab67a7d5ca20b4e941af258558067fa7a6010f7ee1dee1a26ac90200eb8d"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 40,
+       "new_judged": 281,
+       "new_refused": 87,
+       "confirmed_judged": 2561,
+       "confirmed_refused": 537,
+       "output_sha256": "195bba27ff4a072f6981e904d3b9c1304a36f7b175aa11f6cb4af7d2f9d7b323"
+      },
+      "timed_gate_off": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 18,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "7549cdff2f02779d92c7da44a9ee506c48c3970e6bb6557ba18088631cd5374e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 21,
+       "new_judged": 138,
+       "new_refused": 5,
+       "confirmed_judged": 2522,
+       "confirmed_refused": 286,
+       "output_sha256": "62bdb19eb82df202bf6bd7529e3bd2c4d6bb39dc2221ebfd894dbca8814d1c8c"
+      },
+      "wide_gate_on": {
+       "tp": 28,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 25,
+       "new_judged": 158,
+       "new_refused": 13,
+       "confirmed_judged": 2654,
+       "confirmed_refused": 268,
+       "output_sha256": "c5611ef3c73747101a55b3dd101a2118d1ac5e160618aaeab5be19cdec795e79"
+      }
+     }
+    }
+   ]
+  },
+  "seq_12_morning": {
+   "15": [
+    {
+     "reference": 29,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 50,
+       "new_judged": 304,
+       "new_refused": 120,
+       "confirmed_judged": 4067,
+       "confirmed_refused": 507,
+       "output_sha256": "704391e6d578d4a33861376b22352f5177811bebc4668f48bae38f649d2c960e"
+      },
+      "timed_gate_off": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "222d32c5ecd1d39d7f6d2c01fdf88846be9269c5685e9458394ec8bb741a4177"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 22,
+       "new_judged": 193,
+       "new_refused": 55,
+       "confirmed_judged": 3740,
+       "confirmed_refused": 110,
+       "output_sha256": "6d3b0002aa1a56ddb4a5f6eace69a87f0f5157c7dce7265685d2e8f031f42db7"
+      },
+      "wide_gate_on": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 24,
+       "new_judged": 165,
+       "new_refused": 21,
+       "confirmed_judged": 3910,
+       "confirmed_refused": 190,
+       "output_sha256": "099a20e29485fa884750315684e80558c831cb86e54c87a643f12088a8e0dab9"
+      }
+     }
+    },
+    {
+     "reference": 29,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 55,
+       "new_judged": 294,
+       "new_refused": 106,
+       "confirmed_judged": 4111,
+       "confirmed_refused": 542,
+       "output_sha256": "fbc683fb574612ea5bcf13707e294e0ea8ae01ab6f9daf985eee46c8c350ee29"
+      },
+      "timed_gate_off": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 13,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5ab745b7a3e54b15249b503a8d608620ab9c77c356526c76b540bfb4f13b21fe"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 24,
+       "new_judged": 191,
+       "new_refused": 54,
+       "confirmed_judged": 3766,
+       "confirmed_refused": 118,
+       "output_sha256": "9f8716829a6617870cc768acb2b445a7d8d0cadafa49fdee1b1b2d1735b32f5f"
+      },
+      "wide_gate_on": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 24,
+       "new_judged": 159,
+       "new_refused": 20,
+       "confirmed_judged": 3820,
+       "confirmed_refused": 165,
+       "output_sha256": "2c974b956153b15b00a13f50276af2b0f59fc3ab2a9406bc419d2bf4112196fd"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 29,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 27,
+       "new_judged": 258,
+       "new_refused": 117,
+       "confirmed_judged": 2416,
+       "confirmed_refused": 220,
+       "output_sha256": "738c0c4427f03efc69344ddbc862c8b1b231f04132772b8594c646d7765c9705"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 16,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "20449c101bd7d48bb32aeac532632ac9b1f88abdd2a8068595550634886c06cd"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 23,
+       "new_judged": 195,
+       "new_refused": 65,
+       "confirmed_judged": 2367,
+       "confirmed_refused": 62,
+       "output_sha256": "3ddff57b13efac772a533552d0c6f145a1f398afef78721636900379d070e222"
+      },
+      "wide_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 19,
+       "new_judged": 132,
+       "new_refused": 11,
+       "confirmed_judged": 2419,
+       "confirmed_refused": 33,
+       "output_sha256": "8a71270317f8a37af11f707b38e7671288857750b9984734c22c470f057fbb7c"
+      }
+     }
+    },
+    {
+     "reference": 29,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 24,
+       "new_judged": 247,
+       "new_refused": 98,
+       "confirmed_judged": 2455,
+       "confirmed_refused": 262,
+       "output_sha256": "6d78749aa06394a7cbf2ceeb729969e61c32c4d4a61019206122b91532a920db"
+      },
+      "timed_gate_off": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 10,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "419de788ff4dcb88df82f7f64ea457e9690042d7fa4caa3e907adacbe3bf2b4c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 16,
+       "fp": 0,
+       "fn": 13,
+       "id_switches": 19,
+       "new_judged": 205,
+       "new_refused": 73,
+       "confirmed_judged": 2379,
+       "confirmed_refused": 75,
+       "output_sha256": "c273351a27523d0468c5da24fc5e53a9f95ed656c73e9002c9f694a2b515a425"
+      },
+      "wide_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 8,
+       "new_judged": 125,
+       "new_refused": 6,
+       "confirmed_judged": 2441,
+       "confirmed_refused": 45,
+       "output_sha256": "a123bd268fd9aa02664e27d72b0d09588b56dac17ca2f7a5ce7c908d463d9ce2"
+      }
+     }
+    },
+    {
+     "reference": 29,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 18,
+       "new_judged": 252,
+       "new_refused": 97,
+       "confirmed_judged": 2463,
+       "confirmed_refused": 257,
+       "output_sha256": "21f4e5a62d09c3d8d457d5b8fd492392a9caca2a3fe2ab90a8b36db8872ad950"
+      },
+      "timed_gate_off": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 4,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ed5d144a852666d3235aec12f623e24b4846d01fd23aba768d3c4ce460fe9b7b"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 13,
+       "new_judged": 210,
+       "new_refused": 76,
+       "confirmed_judged": 2391,
+       "confirmed_refused": 86,
+       "output_sha256": "b36d70eb3228933535f423fa1ba373542d12a1efb2200b942a4261183e4c6c54"
+      },
+      "wide_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 9,
+       "new_judged": 122,
+       "new_refused": 8,
+       "confirmed_judged": 2453,
+       "confirmed_refused": 36,
+       "output_sha256": "8122569c01d1fe79ef1e0bce93f2c661da7accff7d3fa08b930e0508ac9e1841"
+      }
+     }
+    }
+   ]
+  },
+  "seq_14_evening": {
+   "15": [
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 34,
+       "new_judged": 170,
+       "new_refused": 41,
+       "confirmed_judged": 4888,
+       "confirmed_refused": 366,
+       "output_sha256": "427121ce2143a3e1a6ddceb1a8dde62df98afc60b4302370798ac554ab5296fa"
+      },
+      "timed_gate_off": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 9,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "cfafb408c43d21329472be6596228863bf464df7bdbf6be57cba5189f1ead736"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 10,
+       "new_judged": 65,
+       "new_refused": 1,
+       "confirmed_judged": 4712,
+       "confirmed_refused": 29,
+       "output_sha256": "3dbceef4a839c77a31663ebce028479892babddce07a0c5df33a9f83dc59c8a6"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 24,
+       "new_judged": 115,
+       "new_refused": 11,
+       "confirmed_judged": 4810,
+       "confirmed_refused": 190,
+       "output_sha256": "8700e444bd9171c8fa00597b01da2c1bda50fb7a2492ae17f6fb6cfd980ad6fb"
+      }
+     }
+    },
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 38,
+       "new_judged": 174,
+       "new_refused": 41,
+       "confirmed_judged": 4924,
+       "confirmed_refused": 403,
+       "output_sha256": "9673b10a2df7808c0598736889cf2822c76b3fbf0548dc28285164fbffa218b2"
+      },
+      "timed_gate_off": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "2178eb1b10234c6df7859e033fb35e4ebbdc905cdd1aeeeaae5ef944938319e5"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 14,
+       "new_judged": 67,
+       "new_refused": 1,
+       "confirmed_judged": 4732,
+       "confirmed_refused": 39,
+       "output_sha256": "04c0b7b51c0b3d513200b58c4602fc7f41026a0527ee1d1b6bc2dae797ab1fa9"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 27,
+       "new_judged": 105,
+       "new_refused": 8,
+       "confirmed_judged": 4818,
+       "confirmed_refused": 171,
+       "output_sha256": "3b48db3168cfd2b8dcfd9770d306b090fd65f0cf8a0ac94d7d6f96cda4a60465"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 25,
+       "new_judged": 146,
+       "new_refused": 39,
+       "confirmed_judged": 3195,
+       "confirmed_refused": 211,
+       "output_sha256": "0dd1ae9d7abef483e7e0a123732058ee2f72b3b3efc463e04d1e7d3c30762c11"
+      },
+      "timed_gate_off": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 10,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c8f0683a51544d29dd8a3bdf81e554fc0c2d29ab0542a0e4eeaca45a2a1c33e0"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 10,
+       "new_judged": 62,
+       "new_refused": 0,
+       "confirmed_judged": 3119,
+       "confirmed_refused": 19,
+       "output_sha256": "70ba3feb45bd565c7c796b4d64afe33b85d42ade5faa307a696b768cdac3ec6f"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 13,
+       "new_judged": 80,
+       "new_refused": 7,
+       "confirmed_judged": 3127,
+       "confirmed_refused": 56,
+       "output_sha256": "5c538dd3ae77c4860393457ada508c1a1e397d941d940ad60eb7d59b5041bb76"
+      }
+     }
+    },
+    {
+     "reference": 9,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 25,
+       "new_judged": 144,
+       "new_refused": 38,
+       "confirmed_judged": 3172,
+       "confirmed_refused": 219,
+       "output_sha256": "a0c279a0204eddffa1aa5f9356ae032ce4be05bc5cea6bd2ed6de85e31668950"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 11,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "dd0253a2be7572c8597ebc81e3b7e8a9556019fa169cf9688f4a1a4815e7dc80"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 64,
+       "new_refused": 1,
+       "confirmed_judged": 3102,
+       "confirmed_refused": 21,
+       "output_sha256": "8c5269a0901d601d9e94a94f4e048651602cc8d75a4297646b90d330b1031162"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 15,
+       "new_judged": 82,
+       "new_refused": 5,
+       "confirmed_judged": 3116,
+       "confirmed_refused": 56,
+       "output_sha256": "f8f50cf5bc0e18633f72912295a17f7d2d7ddc52769173dbdbc82cae486c756a"
+      }
+     }
+    },
+    {
+     "reference": 10,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 24,
+       "new_judged": 144,
+       "new_refused": 39,
+       "confirmed_judged": 3190,
+       "confirmed_refused": 215,
+       "output_sha256": "bc2ad57a3009735be21825177affbfc9d66dec52c6e46926367e5385c70ace21"
+      },
+      "timed_gate_off": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "bc0bb34352386f4ea0713d5769dde7601972273a220e012059cb93d65e1abed9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 57,
+       "new_refused": 1,
+       "confirmed_judged": 3114,
+       "confirmed_refused": 20,
+       "output_sha256": "03cf5d10a16af664366d36e5dc6ee274a97893ad7c165f5872c6ef8f6d648871"
+      },
+      "wide_gate_on": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 16,
+       "new_judged": 79,
+       "new_refused": 5,
+       "confirmed_judged": 3125,
+       "confirmed_refused": 60,
+       "output_sha256": "d37326f336cf3935a72c8b742c665008bbc6283af7320838c3a5824a5445cc47"
+      }
+     }
+    }
+   ]
+  },
+  "seq_15_evening": {
+   "15": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 37,
+       "new_judged": 117,
+       "new_refused": 19,
+       "confirmed_judged": 4261,
+       "confirmed_refused": 187,
+       "output_sha256": "186818a33a874705bfa42c5a47de0549ba33c0e1fa6a1c8b1be73455e5545888"
+      },
+      "timed_gate_off": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 26,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "6df4a022fe22f1ba29d1fd00f93aa67d5315deb4cc556de6e4f8bf1dd0e1b71e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 28,
+       "new_judged": 71,
+       "new_refused": 1,
+       "confirmed_judged": 4174,
+       "confirmed_refused": 34,
+       "output_sha256": "ec8aa8d4a9829ba6e9eed153b0789e4f59d75785d41d42c081578c8758db2756"
+      },
+      "wide_gate_on": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 33,
+       "new_judged": 90,
+       "new_refused": 7,
+       "confirmed_judged": 4242,
+       "confirmed_refused": 93,
+       "output_sha256": "d11c1378fe9cd35c591192472494ac89e58deb0cafdc5da927b77119a068f671"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 37,
+       "new_judged": 118,
+       "new_refused": 21,
+       "confirmed_judged": 4253,
+       "confirmed_refused": 178,
+       "output_sha256": "1d39a5ecbc28163fc750eef8a28a01db20c1ab938d33b3ac9be3a52690b6d2cf"
+      },
+      "timed_gate_off": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 22,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0f9ec8801ffc4e7a12d2033fbc410bfed8d6855a32edfe5279a58cf45f3d6e8d"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 27,
+       "new_judged": 82,
+       "new_refused": 0,
+       "confirmed_judged": 4145,
+       "confirmed_refused": 39,
+       "output_sha256": "e1a48e28ae79a73a25a32b8f346b537b6d82851af2ec11e0ad4640ef15ee1a9d"
+      },
+      "wide_gate_on": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 26,
+       "new_judged": 80,
+       "new_refused": 6,
+       "confirmed_judged": 4208,
+       "confirmed_refused": 90,
+       "output_sha256": "c4c456396eb9b1b3e655757777a5e6621b63fa27a95373e397051cb28546186b"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 25,
+       "new_judged": 101,
+       "new_refused": 15,
+       "confirmed_judged": 2783,
+       "confirmed_refused": 87,
+       "output_sha256": "d629f4c557a9d25e16bbf77c5e6d610912b5acbdf044cc1e0e710514fdb1f2b9"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 17,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "8222efe67a481b28226c29a4a5c1cb2cab7eab09637e376bcf0bd2f92a13ff39"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 20,
+       "new_judged": 72,
+       "new_refused": 0,
+       "confirmed_judged": 2747,
+       "confirmed_refused": 23,
+       "output_sha256": "f359d43dc6af713079cf9c745c02362fd31a9120f7e6a95a2107fefd7cedce77"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 10,
+       "new_judged": 57,
+       "new_refused": 3,
+       "confirmed_judged": 2739,
+       "confirmed_refused": 12,
+       "output_sha256": "3979596ad5dbd3eac600afcd704e5adb84268d21b698913dc1aab76a4288186d"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 24,
+       "new_judged": 109,
+       "new_refused": 18,
+       "confirmed_judged": 2752,
+       "confirmed_refused": 96,
+       "output_sha256": "0d109c0ced8941517c707dbf466dcdcc87d9a48f0601bc82935be912828440f8"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 19,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "6415f39ba5600cde4e1ccb824440c462984cff7562bdd7b82404f22e9a8e3290"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 20,
+       "new_judged": 71,
+       "new_refused": 1,
+       "confirmed_judged": 2723,
+       "confirmed_refused": 15,
+       "output_sha256": "e966f4f848b6e3b2d09f38f6681fa54020ed9147287075599e0188eddafbe1bd"
+      },
+      "wide_gate_on": {
+       "tp": 5,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 16,
+       "new_judged": 71,
+       "new_refused": 4,
+       "confirmed_judged": 2726,
+       "confirmed_refused": 12,
+       "output_sha256": "43fdda6e8a410f23e8377769cf1730619f6a604dcf41b79206581f7486d0439d"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 20,
+       "new_judged": 96,
+       "new_refused": 15,
+       "confirmed_judged": 2768,
+       "confirmed_refused": 96,
+       "output_sha256": "3800a02e1ac5dc6048d90ba2241d08e6d24c2cb47fab7329db2633a449b20f9e"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 14,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "0cc89cdacaafe54d2de6ac6d04d36fa4f9f4729f9726d30b23a3c04ad42ddf67"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 16,
+       "new_judged": 64,
+       "new_refused": 0,
+       "confirmed_judged": 2723,
+       "confirmed_refused": 17,
+       "output_sha256": "df96ff90133dfe386100b7d8a6380266ee4d17bffc5c6e986cf2290891c49268"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 63,
+       "new_refused": 2,
+       "confirmed_judged": 2728,
+       "confirmed_refused": 7,
+       "output_sha256": "83b17c85e12161dab70ed28452cc9b4eaded60a5d7d7e0bacf10b2ff90e6e981"
+      }
+     }
+    }
+   ]
+  },
+  "seq_16_evening": {
+   "15": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 13,
+       "new_judged": 89,
+       "new_refused": 23,
+       "confirmed_judged": 4493,
+       "confirmed_refused": 105,
+       "output_sha256": "6a023793c93fcd7a9a41fb82c21dc6a24e68a05517dc5d9faa702361577525a0"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 5,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "658947c7adc3a5ec12aa71996947983efdee07857b59dd73fd12756579283ee4"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 54,
+       "new_refused": 3,
+       "confirmed_judged": 4435,
+       "confirmed_refused": 7,
+       "output_sha256": "ba5b4410f0675bee079bb44f7a827ddcbf84f7c207a109a9b602b0ab5be8ca9e"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 11,
+       "new_judged": 64,
+       "new_refused": 4,
+       "confirmed_judged": 4461,
+       "confirmed_refused": 50,
+       "output_sha256": "201be40bd7f6ceb1409c0c355ea8fe36d4478143f6ae6ddac3fc464152f5f868"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 14,
+       "new_judged": 86,
+       "new_refused": 21,
+       "confirmed_judged": 4484,
+       "confirmed_refused": 98,
+       "output_sha256": "aee8bc26348e6cf78bec17f1d800602e686b8d4085cef653e0bc16142a1170fd"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "60747b87b8a5e81b4523e01b23a9d444d01cf9bc7dd2c947730d50c739eebcf9"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 50,
+       "new_refused": 1,
+       "confirmed_judged": 4456,
+       "confirmed_refused": 9,
+       "output_sha256": "4b952640bd704d5610d9a5dc80f87bd33e6b9954268d414cad39aa21af7da20f"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 10,
+       "new_judged": 71,
+       "new_refused": 8,
+       "confirmed_judged": 4452,
+       "confirmed_refused": 55,
+       "output_sha256": "90949af4d797822cbc89a54d7729d18e85f4a0a8636f1f1450563f156d21e138"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 9,
+       "new_judged": 67,
+       "new_refused": 15,
+       "confirmed_judged": 2976,
+       "confirmed_refused": 66,
+       "output_sha256": "dbbc9c030346edcd962cfd21859690750a99a25d3b1edb390f808b9e88151cc9"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "fefd47592324dc73bd2262631f8dd07c15f8d3a4aba38f108ef46d8779460cde"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 45,
+       "new_refused": 1,
+       "confirmed_judged": 2948,
+       "confirmed_refused": 5,
+       "output_sha256": "8808e379753604594d23cfd81760ede0eb9f063d357a4da69558506bbdd864b0"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 5,
+       "new_judged": 47,
+       "new_refused": 5,
+       "confirmed_judged": 2954,
+       "confirmed_refused": 10,
+       "output_sha256": "79c7d2059409f93c43f878261c1c17e2e3640a92fb7a0c356580de5a749e3001"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 8,
+       "new_judged": 80,
+       "new_refused": 20,
+       "confirmed_judged": 2928,
+       "confirmed_refused": 39,
+       "output_sha256": "638a0bb7ce805f8cf85171f1c09cc0616d1a3dc1a0e57594fff642988c6eb0fa"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "af1c1dcde95c5fc085e03846b5305ad03ce9c86448f21c2aad13af9e10535cb7"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 55,
+       "new_refused": 2,
+       "confirmed_judged": 2948,
+       "confirmed_refused": 8,
+       "output_sha256": "68d43d5bb3da2b1cbd23f5b12a5b9a717e48eef8c3b3d6f61aa501de5f090b55"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 55,
+       "new_refused": 6,
+       "confirmed_judged": 2935,
+       "confirmed_refused": 10,
+       "output_sha256": "e6f9679df2827fe95bce7d15b09b4876a131cc091460d4ac049aeb38f205d356"
+      }
+     }
+    },
+    {
+     "reference": 5,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 3,
+       "id_switches": 11,
+       "new_judged": 78,
+       "new_refused": 20,
+       "confirmed_judged": 2954,
+       "confirmed_refused": 59,
+       "output_sha256": "370af74951cc02d6514241c215b7c04524cee1e70c3f6b0baa42c3818eabe9f5"
+      },
+      "timed_gate_off": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 6,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "1ba11d98042a2af0638a1881b1db5b5cc3bca674afbefb7e63622b73641b4658"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 8,
+       "new_judged": 49,
+       "new_refused": 2,
+       "confirmed_judged": 2937,
+       "confirmed_refused": 3,
+       "output_sha256": "da626692f56bcdf4dcf45db8c22761ba160dec78dd6fa2b76567db43418e8848"
+      },
+      "wide_gate_on": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 4,
+       "new_judged": 47,
+       "new_refused": 3,
+       "confirmed_judged": 2950,
+       "confirmed_refused": 9,
+       "output_sha256": "333152ef53a5a15e77c4773e624c6a6b9525cb28ee068276cd6e49d5763c6c51"
+      }
+     }
+    }
+   ]
+  },
+  "seq_18_evening": {
+   "15": [
+    {
+     "reference": 59,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 71,
+       "new_judged": 497,
+       "new_refused": 138,
+       "confirmed_judged": 4428,
+       "confirmed_refused": 775,
+       "output_sha256": "b77099705f7f8febf8fed16c8f4e462b5214244ef6ea53e43d23bcc9f258b189"
+      },
+      "timed_gate_off": {
+       "tp": 55,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 10,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "257cb8ffc63e4ac15c3387c9b2141451170c5f1668d86fd04a85abb209e50ef1"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 23,
+       "new_judged": 202,
+       "new_refused": 3,
+       "confirmed_judged": 4204,
+       "confirmed_refused": 142,
+       "output_sha256": "8c5dd41ac22208c58f61e49e73742bc1a6259d48603d95a865bc495baacba2d8"
+      },
+      "wide_gate_on": {
+       "tp": 54,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 43,
+       "new_judged": 278,
+       "new_refused": 14,
+       "confirmed_judged": 4304,
+       "confirmed_refused": 330,
+       "output_sha256": "bf0402b7eb67ed69ae9e4a04cca4d60c109bd4fba1e7180ed810a8dcefca7ccb"
+      }
+     }
+    },
+    {
+     "reference": 59,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 76,
+       "new_judged": 521,
+       "new_refused": 148,
+       "confirmed_judged": 4442,
+       "confirmed_refused": 778,
+       "output_sha256": "9a3dab2faa4b21a0f7d642f8b6ccb7bfa79b57b24bf16fd4f8293fe4e6a105e2"
+      },
+      "timed_gate_off": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d174e49cff0e34f079f533ea17d8269c4721751971c1dd87cb351228974f563e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 27,
+       "new_judged": 209,
+       "new_refused": 7,
+       "confirmed_judged": 4184,
+       "confirmed_refused": 123,
+       "output_sha256": "3e5dd3085ca10d8094845d0e2234211f5e8d79bb7f7783dff91e573e8723ad8b"
+      },
+      "wide_gate_on": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 40,
+       "new_judged": 268,
+       "new_refused": 21,
+       "confirmed_judged": 4219,
+       "confirmed_refused": 264,
+       "output_sha256": "04d613bc87b2d7460097d62749ca9179454bd65713e2ae809af10540ae9f0837"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 59,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 50,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 40,
+       "new_judged": 393,
+       "new_refused": 134,
+       "confirmed_judged": 2728,
+       "confirmed_refused": 396,
+       "output_sha256": "cb9d5fda6e6509b7de71693528b0c9248d7a5fce28686794cc5dc3780eeac0db"
+      },
+      "timed_gate_off": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5fe65640448ead04bbc90880075efe52f4c85b871725e6b83ceea6f361618ac0"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 52,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 23,
+       "new_judged": 198,
+       "new_refused": 12,
+       "confirmed_judged": 2666,
+       "confirmed_refused": 87,
+       "output_sha256": "b7f90b95ae3b060168341b77dc6969536ec8c33734f830b2c60676acac201e41"
+      },
+      "wide_gate_on": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 27,
+       "new_judged": 192,
+       "new_refused": 4,
+       "confirmed_judged": 2682,
+       "confirmed_refused": 62,
+       "output_sha256": "14c84bd427e7231c8dd2e6fd9bb8d535214eed613f65c237f414f9afa9d53944"
+      }
+     }
+    },
+    {
+     "reference": 59,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 49,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 33,
+       "new_judged": 386,
+       "new_refused": 134,
+       "confirmed_judged": 2721,
+       "confirmed_refused": 418,
+       "output_sha256": "d19a251c546770581abf7e963154de133381372bc38e3b46d1019ebdec9eb5b2"
+      },
+      "timed_gate_off": {
+       "tp": 53,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 10,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d003d53ab1c71c1b56dbfb454647e2cd5584a613c58080f4fbfd51d11bad5b80"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 25,
+       "new_judged": 204,
+       "new_refused": 8,
+       "confirmed_judged": 2657,
+       "confirmed_refused": 79,
+       "output_sha256": "0efae4c0606dc02e0d3ad0db8854f6e664aaac1885a16e4603293be78cddb2a6"
+      },
+      "wide_gate_on": {
+       "tp": 52,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 20,
+       "new_judged": 197,
+       "new_refused": 7,
+       "confirmed_judged": 2695,
+       "confirmed_refused": 63,
+       "output_sha256": "80a6afe33f7ab83b872949bf8e72a5d7fffa0b798318d6ba210f91da31fbc40f"
+      }
+     }
+    },
+    {
+     "reference": 58,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 33,
+       "new_judged": 387,
+       "new_refused": 141,
+       "confirmed_judged": 2661,
+       "confirmed_refused": 385,
+       "output_sha256": "1e2701da4fb2e0f8bddf7d779e7e75a54100c82616d2bdc71410643d6a56ec00"
+      },
+      "timed_gate_off": {
+       "tp": 54,
+       "fp": 0,
+       "fn": 4,
+       "id_switches": 13,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c35ab2d6a55f30d3930701c913f85c8e36aff8eca96bc1c25089f8dab2ee35be"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 25,
+       "new_judged": 195,
+       "new_refused": 7,
+       "confirmed_judged": 2662,
+       "confirmed_refused": 89,
+       "output_sha256": "0ef84244724841bed6e7ed1fcb0dca752ec4f6c6185300330ff63550f3881878"
+      },
+      "wide_gate_on": {
+       "tp": 51,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 20,
+       "new_judged": 189,
+       "new_refused": 4,
+       "confirmed_judged": 2692,
+       "confirmed_refused": 80,
+       "output_sha256": "428bd2c513d46e06b36018a28ff98c0f7949309553da5721cc5c6e4adabfb5bf"
+      }
+     }
+    }
+   ]
+  },
+  "seq_19_evening": {
+   "15": [
+    {
+     "reference": 71,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 63,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 78,
+       "new_judged": 577,
+       "new_refused": 158,
+       "confirmed_judged": 5558,
+       "confirmed_refused": 770,
+       "output_sha256": "3b909cbfbdb50820c383a73afcc91e60dbe41f221767e3e0c6f4f49f0c75de46"
+      },
+      "timed_gate_off": {
+       "tp": 71,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 16,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ec24b2c2adea2302c396fc7f83d83248a49e2de95b026cd94739606cd7eccf85"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 69,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 31,
+       "new_judged": 238,
+       "new_refused": 9,
+       "confirmed_judged": 5385,
+       "confirmed_refused": 152,
+       "output_sha256": "7fa1da57677cfeeed0f2d5ef2be983dca2e9880375238c2cd94b85a6677001bc"
+      },
+      "wide_gate_on": {
+       "tp": 65,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 43,
+       "new_judged": 316,
+       "new_refused": 18,
+       "confirmed_judged": 5436,
+       "confirmed_refused": 327,
+       "output_sha256": "617b0f9b63bfb4891a6f6b7fc6336bc34fd3e8610d367db2dd58994894a0dee7"
+      }
+     }
+    },
+    {
+     "reference": 71,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 63,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 76,
+       "new_judged": 565,
+       "new_refused": 168,
+       "confirmed_judged": 5611,
+       "confirmed_refused": 814,
+       "output_sha256": "6d71d7e64739259be55fc5dee6454156ad0d113ea62a30d599a87afc98310e0d"
+      },
+      "timed_gate_off": {
+       "tp": 71,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 12,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5563d56a458a52ba05972900fe3a1d644ba227e5c61cf3a98bc3cdf600cca53f"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 70,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 32,
+       "new_judged": 248,
+       "new_refused": 9,
+       "confirmed_judged": 5383,
+       "confirmed_refused": 157,
+       "output_sha256": "a21a8f58bb9f58dc93705d6fe7d2266d052e554d885e150c5c7f181bdf6f4dc6"
+      },
+      "wide_gate_on": {
+       "tp": 66,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 51,
+       "new_judged": 317,
+       "new_refused": 17,
+       "confirmed_judged": 5454,
+       "confirmed_refused": 300,
+       "output_sha256": "a1e867ca73a2eb2c6e3b05c0427aecb5264808566a0008eaabdf03ec19537dcf"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 71,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 60,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 44,
+       "new_judged": 474,
+       "new_refused": 173,
+       "confirmed_judged": 3437,
+       "confirmed_refused": 451,
+       "output_sha256": "0bd141fbf912180e81d530e5719dd16e4466978b350b387d8b5486f173d7cb3b"
+      },
+      "timed_gate_off": {
+       "tp": 70,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 19,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c58b34a157f93c2f8477cc209b269fd41988a256b7601b0444e31de46bc9b3e4"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 66,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 32,
+       "new_judged": 230,
+       "new_refused": 9,
+       "confirmed_judged": 3457,
+       "confirmed_refused": 100,
+       "output_sha256": "0e5dc203539e1d8d4b747314da7665c0f65da49f22aa997824ac3b6538f46900"
+      },
+      "wide_gate_on": {
+       "tp": 63,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 36,
+       "new_judged": 235,
+       "new_refused": 6,
+       "confirmed_judged": 3457,
+       "confirmed_refused": 82,
+       "output_sha256": "ae1c20a500e2e47f378ec95d95ce3ada5011ef3e21d103527ccfa49743434ae2"
+      }
+     }
+    },
+    {
+     "reference": 71,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 59,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 46,
+       "new_judged": 460,
+       "new_refused": 155,
+       "confirmed_judged": 3480,
+       "confirmed_refused": 479,
+       "output_sha256": "205ece60cc2869a9b4eb06085adfbdb4e74b434c2c9e3016a8308757072fbae1"
+      },
+      "timed_gate_off": {
+       "tp": 70,
+       "fp": 0,
+       "fn": 1,
+       "id_switches": 15,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d61c4642ea30ff183ff560baeab37cd1a4c4ca9c21360777649c8c06fd64853f"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 63,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 31,
+       "new_judged": 241,
+       "new_refused": 19,
+       "confirmed_judged": 3443,
+       "confirmed_refused": 109,
+       "output_sha256": "eca3f67d2c4da155d975634f148be1d6ad14915dad091858aa4abab9baa80078"
+      },
+      "wide_gate_on": {
+       "tp": 62,
+       "fp": 0,
+       "fn": 9,
+       "id_switches": 35,
+       "new_judged": 236,
+       "new_refused": 6,
+       "confirmed_judged": 3469,
+       "confirmed_refused": 92,
+       "output_sha256": "7b5af62a65319873aa8558ad061a3db8f06a4b14cadcc7e4689a083e066f6d21"
+      }
+     }
+    },
+    {
+     "reference": 70,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 60,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 38,
+       "new_judged": 461,
+       "new_refused": 170,
+       "confirmed_judged": 3464,
+       "confirmed_refused": 494,
+       "output_sha256": "3c11a661e9b2faacccf76f9cb69d62351517f76a64d49ed205145991ef5c7ae4"
+      },
+      "timed_gate_off": {
+       "tp": 69,
+       "fp": 1,
+       "fn": 1,
+       "id_switches": 19,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "ef1df832fc11f6ef99d18b6ae784affeab88854ee6384ca04cdbaa47939d9a0d"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 62,
+       "fp": 1,
+       "fn": 8,
+       "id_switches": 23,
+       "new_judged": 244,
+       "new_refused": 24,
+       "confirmed_judged": 3409,
+       "confirmed_refused": 94,
+       "output_sha256": "ce28d50db75475c9cac28cc937b518a237ac2910b8e07858bcf5ccab25b0a3c7"
+      },
+      "wide_gate_on": {
+       "tp": 65,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 39,
+       "new_judged": 239,
+       "new_refused": 9,
+       "confirmed_judged": 3440,
+       "confirmed_refused": 86,
+       "output_sha256": "6fe0a47e75250ec126166a0a72c2155a5a5b4f0ccfa0b3e4cd7b05543c47daee"
+      }
+     }
+    }
+   ]
+  },
+  "seq_21_evening": {
+   "15": [
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 28,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 89,
+       "new_judged": 657,
+       "new_refused": 221,
+       "confirmed_judged": 4936,
+       "confirmed_refused": 645,
+       "output_sha256": "181d88c093b10206c5f022714f12a7485628ab1d08cc4738f3a46a80710382fc"
+      },
+      "timed_gate_off": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 48,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "c7ff11cf5f361c2dd58c930ebf88a3156ae6808ea1c9ee39a3bd82ec30e4670c"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 27,
+       "fp": 0,
+       "fn": 7,
+       "id_switches": 60,
+       "new_judged": 304,
+       "new_refused": 12,
+       "confirmed_judged": 4864,
+       "confirmed_refused": 113,
+       "output_sha256": "b5d0d65fc28ab67b7ffa512a24a7fb8f4ab3f3d99b4bd07f36e7db7e0956391f"
+      },
+      "wide_gate_on": {
+       "tp": 29,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 82,
+       "new_judged": 416,
+       "new_refused": 31,
+       "confirmed_judged": 4941,
+       "confirmed_refused": 349,
+       "output_sha256": "a64f4b843eac660caa9bd0db44c5516c0fef9fe698d5b2483f3eb594e04a4ddd"
+      }
+     }
+    },
+    {
+     "reference": 34,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 26,
+       "fp": 0,
+       "fn": 8,
+       "id_switches": 105,
+       "new_judged": 670,
+       "new_refused": 222,
+       "confirmed_judged": 4887,
+       "confirmed_refused": 614,
+       "output_sha256": "4355f3473011318e495086223d37c64388c70e717bf9cd4fc93fe0cc30c2c164"
+      },
+      "timed_gate_off": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 0,
+       "id_switches": 56,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "fcf7f6bd09bf1bf00a153fd68f0889ba386cfc85726d30cad7d5b84ffe25c1b2"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 28,
+       "fp": 0,
+       "fn": 6,
+       "id_switches": 69,
+       "new_judged": 333,
+       "new_refused": 21,
+       "confirmed_judged": 4831,
+       "confirmed_refused": 103,
+       "output_sha256": "c05ef059fca1d2698cb91ff21396f6f26d1bc2a7ea36c1b80c93a70c19940421"
+      },
+      "wide_gate_on": {
+       "tp": 29,
+       "fp": 0,
+       "fn": 5,
+       "id_switches": 97,
+       "new_judged": 411,
+       "new_refused": 24,
+       "confirmed_judged": 4934,
+       "confirmed_refused": 359,
+       "output_sha256": "e1c43cf3f096e9b433aa23ab2659267b594bf437769e185ffc9a6995d23b6159"
+      }
+     }
+    }
+   ],
+   "10": [
+    {
+     "reference": 35,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 51,
+       "new_judged": 548,
+       "new_refused": 211,
+       "confirmed_judged": 2949,
+       "confirmed_refused": 351,
+       "output_sha256": "8c36795dc985081fb8ae4f049e41789b0c0b7e1224579d37460cc710f72b2e4e"
+      },
+      "timed_gate_off": {
+       "tp": 33,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 45,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "d4dcd35d13a28e253fd075faaec30ce4448c1c82570484b79a09025a185ca1b5"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 57,
+       "new_judged": 326,
+       "new_refused": 31,
+       "confirmed_judged": 3033,
+       "confirmed_refused": 79,
+       "output_sha256": "cce7979dacf5ddb3190e835604d580b593b597f7e4c7f4b675a27665ef38da2d"
+      },
+      "wide_gate_on": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 69,
+       "new_judged": 318,
+       "new_refused": 8,
+       "confirmed_judged": 3059,
+       "confirmed_refused": 73,
+       "output_sha256": "66e9c45af08c8bc428f33f3c4c869465bb2612aef1e1c7127ff0cff8f262ecdc"
+      }
+     }
+    },
+    {
+     "reference": 33,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 57,
+       "new_judged": 505,
+       "new_refused": 187,
+       "confirmed_judged": 2943,
+       "confirmed_refused": 317,
+       "output_sha256": "66c9ee0d77f49cf57d2f0ca7a9c5d38156e83a8f6f72c2816452db6f099c9062"
+      },
+      "timed_gate_off": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 40,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "1c4fdad2c5c20c200ea6f59053570c807a2de6ca56e1074913a4a8b171846a2e"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 53,
+       "new_judged": 317,
+       "new_refused": 27,
+       "confirmed_judged": 2975,
+       "confirmed_refused": 56,
+       "output_sha256": "68a7454fe84d89f1f2514768f77ccffbd290cb1170e7b4ceef553ae938536c9b"
+      },
+      "wide_gate_on": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 12,
+       "id_switches": 81,
+       "new_judged": 316,
+       "new_refused": 13,
+       "confirmed_judged": 3098,
+       "confirmed_refused": 85,
+       "output_sha256": "0b7a227ce139d97158e9543b4a3ee27e4f8a7a7db9bfd93a7a0d29045ab3b660"
+      }
+     }
+    },
+    {
+     "reference": 33,
+     "runs": {
+      "timed_gate_on": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 69,
+       "new_judged": 513,
+       "new_refused": 195,
+       "confirmed_judged": 3042,
+       "confirmed_refused": 416,
+       "output_sha256": "3fdb5dff341fc64aaab6655b9e6c04bbf22152cf99e7c53a9ef3bb8b6070d700"
+      },
+      "timed_gate_off": {
+       "tp": 31,
+       "fp": 0,
+       "fn": 2,
+       "id_switches": 45,
+       "new_judged": 0,
+       "new_refused": 0,
+       "confirmed_judged": 0,
+       "confirmed_refused": 0,
+       "output_sha256": "5d8c8475b5a56fb245dbafc9c2423e6f75d2ffbfa6024bfd1649c170964d6c6b"
+      },
+      "timed_aspect_free_gate": {
+       "tp": 22,
+       "fp": 0,
+       "fn": 11,
+       "id_switches": 60,
+       "new_judged": 334,
+       "new_refused": 28,
+       "confirmed_judged": 3021,
+       "confirmed_refused": 75,
+       "output_sha256": "f69242e1b1a9197ded96f3f6e38c092986a6ca9ae2a0e64436a00ab0c71b2fd6"
+      },
+      "wide_gate_on": {
+       "tp": 23,
+       "fp": 0,
+       "fn": 10,
+       "id_switches": 66,
+       "new_judged": 318,
+       "new_refused": 10,
+       "confirmed_judged": 3007,
+       "confirmed_refused": 69,
+       "output_sha256": "7d14a7cd5cbf9892afbe6a03e01daeaa940d9e7edfa081bb95fd2b8433687b3c"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

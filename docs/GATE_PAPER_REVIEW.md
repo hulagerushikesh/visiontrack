@@ -133,6 +133,12 @@ usual settings are per frame, and a scaled version was not tested. The paper mus
 so, or test it under its own rules before 4 January. The ninth draft says so.
 [Rules for that test](SLOW_VIDEO_GATE_PROTOCOL.md) were written the same day (S7).
 
+*2026-12-25, that objection answered:* the reviewer would have been right
+([result](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25)). Widening the gate to match the
+gap removes the growth: 10.3 and 5.6 extra errors per 100 crossings at 15 and 10 frames a
+second, against 45.7 and 67.5. The gate still costs vehicles, and no gate is still best.
+The ninth draft says "untested" and must be corrected before 8 January.
+
 ## 10. Pedestrians
 
 "Negligible" rests on tracking scores for MOT17, not on counted crossings, and
