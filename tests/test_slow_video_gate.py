@@ -261,3 +261,28 @@ def test_reading_needs_every_sequence_start_run_and_label():
 def test_the_bars_come_from_the_recorded_s6_result():
     assert KNOWN["cost_at_full_rate"] == g.FULL_COST
     assert {rate: KNOWN["by_rate"][str(rate)]["cost_per_100"] for rate in g.RATES} == g.S6_COST
+
+
+def test_recorded_result_follows_from_its_own_counts():
+    result = json.loads((g.S6_RESULT.parent / "slow_video_gate_v1_result.json").read_text())
+    again = g.read([{"set": name, "units": {seq: result["units"][seq] for seq in sequences}}
+                    for name, (_, sequences) in s6.SETS.items()], KNOWN)
+    assert json.loads(json.dumps(again)) == result
+    assert result["reading"] == "growth gone" == result["views"]["wide"]["reading"]
+    assert result["views"]["timed"]["reading"] == "at most half"
+    assert {row["gate"] for row in result["best_by_rate"].values()} == {"wide"}
+    costs = {view: [result["views"][view]["by_rate"][str(r)]["cost_per_100"] for r in g.RATES]
+             for view in g.DECIDE | g.BESIDE}
+    assert costs == {"timed": [21.0, 25.1], "wide": [10.3, 5.6],
+                     "timed_against_usual_gate_off": [20.6, 22.3],
+                     "timed_aspect_free": [6.5, 10.7]}
+    assert result["against_expectation"] == {
+        "timed": {"15": "as expected", "10": "as expected"},
+        "wide": {"15": "above", "10": "as expected"}}
+    counts = {rate: [[pooled["runs"][run][k] for k in s6.COUNTS] for run in g.NEW]
+              for rate, pooled in result["pooled"].items()}
+    assert counts == {
+        "15": [[822, 11, 285], [1050, 6, 57], [978, 6, 129], [937, 12, 170]],
+        "10": [[1117, 12, 531], [1533, 15, 115], [1358, 17, 290], [1391, 11, 257]]}
+    for scene, wide in result["cost_by_scene"]["wide"].items():
+        assert max(wide.values()) < KNOWN["cost_by_scene"][scene]["30"]

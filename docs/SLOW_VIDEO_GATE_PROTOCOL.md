@@ -188,3 +188,94 @@ counting and matching.
 Saved detections only: no detector, no download, no cost, and about 20 minutes of laptop
 time. `run` waits for this protocol to be merged and for the owner's go-ahead. Only counts,
 totals and fingerprints are published.
+
+## Result, 2026-12-25
+
+Run once, with the owner's approval, after these rules were merged. The known results
+came back for every sequence before any widened gate ran at a lower rate, and every
+replay was byte-identical. The owner added no guess of their own. Full counts:
+[`experiments/slow_video_gate_v1_result.json`](https://github.com/hulagerushikesh/visiontrack/blob/main/experiments/slow_video_gate_v1_result.json).
+
+**The headline is "growth gone" at both rates.** It comes from the wide gate, which still
+loses vehicles, but fewer than the usual gate does at 30 frames a second. **So S6's growth
+came from settings that were not adjusted for frame spacing.**
+
+| Extra errors per 100 crossings | 30 | 15 | 10 |
+|---|---:|---:|---:|
+| Usual gate (S6) | 15.3 | 45.7 | 67.5 |
+| **Timed gate** | same | **21.0** (20.4, 21.7) | **25.1** (25.6, 24.7, 24.9) |
+| **Wide gate** | same | **10.3** (9.7, 10.9) | **5.6** (5.8, 6.0, 5.1) |
+
+In brackets: each starting frame alone. None would change a deciding reading.
+
+| | 15 | 10 | Overall |
+|---|---|---|---|
+| Timed gate | At most half | At most half | **At most half** |
+| Wide gate | Growth gone | Growth gone | **Growth gone** |
+
+At 15 the timed gate is only just over the bar of 20.3. Compared with the usual tracker
+without a gate, a comparison that decides nothing, it costs 20.6, and its first starting
+frame alone would read "growth gone".
+
+**What the tracker counts,** correct / false / missed, added over all starting frames:
+
+| | 15 (1,107 labelled) | 10 (1,648 labelled) |
+|---|---|---|
+| Usual gate (S6) | 547 / 14 / 560 (49.4%) | 375 / 14 / 1,273 (22.8%) |
+| Timed gate | 822 / 11 / 285 (74.3%) | 1,117 / 12 / 531 (67.8%) |
+| Wide gate | 937 / 12 / 170 (84.6%) | 1,391 / 11 / 257 (84.4%) |
+| Timed aspect-free gate | 978 / 6 / 129 (88.3%) | 1,358 / 17 / 290 (82.4%) |
+| Usual filter, gate off (S6) | 1,045 / 6 / 62 (94.4%) | 1,483 / 10 / 165 (90.0%) |
+| **Timed filter, gate off** | **1,050 / 6 / 57 (94.9%)** | **1,533 / 15 / 115 (93.0%)** |
+
+1. **Widening removes most of the extra loss.** The timed gate costs 46% of S6's figure
+   at 15 and 37% at 10. The wide gate costs 23% and 8%.
+2. **No widened gate beat having no gate,** at either rate. The gate also made more ID
+   switches: 1,713 against 983 at 15 for the wide gate, and 1,507 against 1,146 at 10.
+3. **The textbook way was not enough.** Telling the filter how much time has passed
+   still leaves more loss than at 30 frames a second in five of six scenes.
+4. **Shape matters again once the clock is right.** With the timed filter, ignoring shape
+   cuts the gate's cost from 21.0 to 6.5 at 15 and from 25.1 to 10.7 at 10.
+5. **The wide gate costs less than the usual gate at 30 in all six scenes:**
+
+   | Cost per 100 | Scene 1 | 2 | 3 | 4 | 5 | 6 |
+   |---|---:|---:|---:|---:|---:|---:|
+   | Usual gate, 30 | 8.0 | 20.7 | 5.0 | 9.1 | 9.4 | 23.9 |
+   | Timed gate, 15 | 11.1 | 30.0 | 15.0 | 10.4 | 6.3 | 33.6 |
+   | Timed gate, 10 | 13.0 | 36.4 | 23.7 | 13.9 | 5.4 | 33.0 |
+   | Wide gate, 15 | 5.1 | 15.1 | 2.5 | 5.8 | 4.8 | 14.2 |
+   | Wide gate, 10 | 2.1 | 8.3 | 0.0 | 3.5 | 0.0 | 9.0 |
+
+### Why the wide gate looks so good
+
+| Pairings refused per 1,000 judged | 30 | 15 | 10 |
+|---|---:|---:|---:|
+| Usual gate: new / confirmed tracks | 171 / 144 | 418 / 153 | 576 / 163 |
+| Timed gate | same | 266 / 131 | 307 / 118 |
+| Wide gate | same | 95 / 65 | 53 / 28 |
+
+**The wide gate loses fewer vehicles partly because it refuses less.** At 10 frames a
+second it refuses 53 of every 1,000 pairings for new tracks and 28 for confirmed ones,
+far fewer than at 30. It is on its way to being no gate. Its low cost is not a sign that
+the gate works better on slow video.
+
+**Against the forecast:** three of the four figures fell inside their ranges. The wide
+gate at 15 was just above its range (10.3, against 1 to 10). The headline came out as
+expected.
+
+### Checks
+
+A second calculation gave the same crossings and ID switches for **all 500 new results**
+(25 sequences, five starting frames, four runs), and the same cost at every starting
+frame. Its filter, frame picking, crossing counter and matching step were written
+separately. The library steps its filter once per frame, and the second one jumps the
+whole gap at once. It used the project's own association step, file readers and ID-switch
+scorer, so an error in those would not show up here.
+
+### What this changes
+
+The paper's statement that a widened gate is untested is now out of date. It must say, in
+the abstract too, that **the growth on slower video comes from per-frame settings that were
+not adjusted**, that the gate still costs vehicles once they are, and how little the wide
+gate refuses. No default, preset, earlier verdict or proposal changes, and this is not
+advice on settings.
