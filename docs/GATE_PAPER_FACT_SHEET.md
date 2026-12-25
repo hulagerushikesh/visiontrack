@@ -106,8 +106,8 @@ Source for the search and the gate papers:
   - Its code also has an uncalled gate function.
 - **Effect on VisionTrack:** keeping the gate by default departs from both
   reference implementations.
-- **ARC-SORT** [arcsort], a 2026 preprint on sports video: the only direct
-  on/off comparison found. A hard gate lowered the tracking score at every
+- **ARC-SORT** [arcsort], a 2026 preprint on sports video: the only comparison
+  found that switches the gate by itself. A hard gate lowered the tracking score at every
   threshold tried.
 - **Liu et al., AI City 2020** [liu2020counting]:
   - raised the DeepSORT limit from 9.4877 to 50 and added a fixed covariance
@@ -132,8 +132,19 @@ Source for the search and the gate papers:
   - association in physical space;
   - full text searched 2026-12-23: squared Mahalanobis gate in world
     coordinates; SORT's static aspect ratio named as a pedestrian assumption; no
-    gate on/off comparison found. The current draft was written from the abstract
-    only.
+    gate on/off comparison found. Read in full 2026-12-25: the test compares position
+    error on one reference vehicle.
+  - **So the idea that pedestrian shape assumptions may not suit vehicles is theirs.**
+    What we add is the cost in counted vehicles.
+- **Who still uses the gate** (code read 2026-12-25): DeepSORT, JDE [wang2020jde],
+  FairMOT [zhang2021fairmot] and StrongSORT [du2023strongsort].
+  - All four apply it by default, at 9.4877, in the appearance stage only.
+  - NVIDIA's DeepStream 9.2 [nvidia2026nvtracker] lists the limit; its default is unset.
+- **FairMOT's own test** (Table 7), on pedestrians, *points the other way*:
+  - appearance only: IDF1 70.3, 435 ID switches;
+  - appearance plus the Kalman filter: 71.8 and 342.
+  - The Kalman step adds the gate **and** a small motion cost, so it does not isolate
+    the gate.
 - **The search:** about 32 web searches, the issue trackers of nine tracker
   code bases, and the papers above.
   - It found no published test on image boxes that switches the gate off for

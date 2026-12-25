@@ -188,7 +188,7 @@ Found on 2026-12-23. Each source is read again in full before it is cited.
   uses a gate of the same kind, in world coordinates. It also says SORT's fixed
   aspect ratio was made for pedestrians and may not suit vehicles. So **that
   idea is not ours**; what we add is measuring what it costs. It does not
-  compare the gate on and off.
+  compare the gate on and off. *In the paper since the eleventh draft.*
 - **[StableTrack](https://arxiv.org/abs/2511.20418) (2025)** suggests this
   distance can reject correct matches when frames are far apart, and replaces
   it. It tests people only, and never the gate on against off. It is the
@@ -204,7 +204,12 @@ Found on 2026-12-23. Each source is read again in full before it is cited.
   sample NVIDIA DeepStream configuration
   [posted on its forum](https://forums.developer.nvidia.com/t/deepsort-reid-is-not-working-in-deepstream6-2/249941)
   sets the same 9.4877, although NVIDIA's documentation appears to leave it
-  unset. This shows the finding matters beyond our own tracker.
+  unset. This shows the finding matters beyond our own tracker. *In the paper since the
+  eleventh draft, from the code itself. The forum sample is not cited.*
+- **[FairMOT](https://arxiv.org/abs/2004.01888) also tested it.** Found on
+  2026-12-25: on pedestrians, adding the gate together with a small motion cost to
+  appearance matching cut ID switches from 435 to 342. The paper now reports this
+  evidence against us.
 
 ## How each day runs
 

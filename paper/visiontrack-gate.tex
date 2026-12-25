@@ -1,4 +1,4 @@
-% Tenth draft (gate widened for slower video), 2026-12-25. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Eleventh draft (related work from full texts), 2026-12-25. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -98,31 +98,48 @@ aspect ratio with width in the state, together with other noise settings and on
 pedestrians. The official ByteTrack and
 BoT-SORT code both contain a gate function that their trackers never call, so a
 tracker that keeps the gate, as VisionTrack does by default, departs from these
-reference implementations.
+reference implementations. The gate is still in use elsewhere. The official
+code of DeepSORT, JDE~\cite{wang2020jde}, FairMOT~\cite{zhang2021fairmot} and
+StrongSORT~\cite{du2023strongsort} applies it by default, with the same 9.4877
+limit, in the stage that matches by appearance. NVIDIA's DeepStream lists that
+limit as an optional setting, unset by default~\cite{nvidia2026nvtracker}.
+% Code read 2026-12-25: tracker.py / multitracker.py, matching.py or
+% linear_assignment.py, and kalman_filter.py on each repository's main branch.
+% DeepStream: Gst-nvtracker page, version 9.2, thresholdMahalanobis -1.0,
+% "Float, >0 considered as set".
 
-\textbf{Evidence on the gate.} The only direct on/off comparison we found is
-ARC-SORT~\cite{arcsort}, a preprint on sports video, where a hard gate lowered
-the tracking score at every threshold tried. For vehicles, a 2020 AI City
+\textbf{Evidence on the gate.} The only comparison we found that switches the
+gate by itself is ARC-SORT~\cite{arcsort}, a preprint on sports video, where a
+hard gate lowered the tracking score at every threshold tried. FairMOT's
+ablation points the other way. On pedestrians, adding the Kalman filter to
+appearance matching, which brings in both the gate and a small motion cost, cut
+ID switches from 435 to 342 and raised IDF1 from 70.3 to 71.8. For vehicles, a 2020 AI City
 counting system raised the DeepSORT gate limit from 9.4877 to 50 and added a
 fixed term to the covariance, because vehicle speed changes sharply at
 intersections~\cite{liu2020counting}; it reports no comparison with the gate
 off. % Checked in the CVF PDF, 2026-12-20, Sec. 3 and 4.
+% FairMOT: Sec. 4.5.2, 5.3.5 and Table 7, arXiv v6 PDF, read 2026-12-25.
 GIAOTracker~\cite{du2021giaotracker} scales the noise with detection
 confidence on drone video. UncertaintyTrack~\cite{lee2024uncertaintytrack}
 replaced the fixed noise with the detector's own uncertainty on road scenes
 and found the effect about neutral. StableTrack~\cite{shelukhan2025stabletrack}
 argues that the Mahalanobis distance can reject correct matches when detections
 are far apart in time, and replaces it; it tests people only and reports no
-counts. Two vehicle trackers change other parts of
-the pipeline. FastTracker~\cite{hashempoor2025fasttracker} adds
-occlusion-aware re-identification and road-structure-aware track refinement,
-and releases a benchmark of urban CCTV video. Kornfeld
-\emph{et al.}~\cite{kornfeld2024kalman} keep the Kalman state in world
-coordinates and map it to image boxes through the measurement model, so
-association happens in physical space rather than in the image. Neither
-compares the gate on and off in the parts we read.
-% Added 2026-12-22. FastTracker: arXiv abstract and v5 HTML read in part (the
-% tail was cut). Kornfeld et al.: DLR eLib abstract only; full text not read.
+counts.
+
+\textbf{Trackers for vehicles.} Kornfeld \emph{et al.}~\cite{kornfeld2024kalman}
+already observed that SORT's fixed aspect ratio was tailored to pedestrians and
+does not necessarily suit vehicles. They keep the Kalman state in world
+coordinates, map it to image boxes through the measurement model, and gate on
+the Mahalanobis distance there. They evaluate position error on one reference
+vehicle and do not compare the gate on and off. We measure what a shape
+assumption of this kind costs in counted vehicles.
+FastTracker~\cite{hashempoor2025fasttracker} adds occlusion-aware
+re-identification and road-structure-aware track refinement, and releases a
+benchmark of urban CCTV video; the parts we read do not compare the gate on and
+off.
+% Kornfeld et al.: full text read 2026-12-25 (DLR eLib PDF). FastTracker: arXiv
+% abstract and v5 HTML read in part (the tail was cut).
 A search of about 30 web queries, nine tracker code bases' issue trackers and
 the papers above found no published test on image boxes that switches the gate
 off for vehicles with all else fixed. Some publishers blocked automated reading,
@@ -653,7 +670,11 @@ it would have passed, but we report it as fixed in advance.
 replication shares VisionTrack's design and data, and we chose where to place
 its gate. Our two detectors are sizes of the same model, and they also differ in
 input size, so we cannot say which of the two shrank the benefit. Trackers and
-detectors of other designs are untested. \textbf{No turning traffic.} All views are elevated
+detectors of other designs are untested. \textbf{Overlap matching only.} In
+DeepSORT and FairMOT the gate holds back appearance matches that are too far
+away. In our trackers box overlap has already done that, so the gate has less
+left to add. Our results do not show that an appearance-based tracker can drop
+it. \textbf{No turning traffic.} All views are elevated
 roads with mostly straight paths; busy junctions, where the gate may help, are
 untested; we found no public junction dataset with complete vehicle labels and
 suitable terms within this study.
@@ -688,7 +709,8 @@ the longer gap removed that growth but still did not beat gate off.
 Practitioners counting vehicles with a
 DeepSORT-style gate should check whether it refuses their vehicles, starting
 with the aspect-ratio component and, on slower video, the frame spacing. Whether the gate helps at busy junctions, and
-whether the effect holds in other tracker families, remain open.
+whether the effect holds in other tracker families, including those that match
+by appearance, remain open.
 
 \section*{Reproducibility}
 Code, frozen protocols, per-sequence results and output hashes are at
@@ -716,6 +738,10 @@ content as needed and takes full responsibility for the content of this paper.
 \bibitem{zhang2022bytetrack} Y.~Zhang \emph{et al.}, ``ByteTrack: Multi-object tracking by associating every detection box,'' in \emph{Proc. ECCV}, 2022.
 \bibitem{cao2023ocsort} J.~Cao \emph{et al.}, ``Observation-centric SORT: Rethinking SORT for robust multi-object tracking,'' in \emph{Proc. CVPR}, 2023.
 \bibitem{aharon2022botsort} N.~Aharon, R.~Orfaig and B.-Z.~Bobrovsky, ``BoT-SORT: Robust associations multi-pedestrian tracking,'' arXiv:2206.14651, 2022.
+\bibitem{wang2020jde} Z.~Wang, L.~Zheng, Y.~Liu, Y.~Li and S.~Wang, ``Towards real-time multi-object tracking,'' in \emph{Proc. ECCV}, 2020, arXiv:1909.12605.
+\bibitem{zhang2021fairmot} Y.~Zhang, C.~Wang, X.~Wang, W.~Zeng and W.~Liu, ``FairMOT: On the fairness of detection and re-identification in multiple object tracking,'' \emph{Int. J. Comput. Vis.}, vol. 129, no. 11, pp. 3069--3087, 2021.
+\bibitem{du2023strongsort} Y.~Du \emph{et al.}, ``StrongSORT: Make DeepSORT great again,'' \emph{IEEE Trans. Multimedia}, 2023, arXiv:2202.13514.
+\bibitem{nvidia2026nvtracker} NVIDIA, ``Gst-nvtracker,'' \emph{DeepStream Developer Guide}, version 9.2. Accessed: Dec. 25, 2026. [Online]. Available: \url{https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_plugin_gst-nvtracker.html}
 \bibitem{milan2016mot16} A.~Milan \emph{et al.}, ``MOT16: A benchmark for multi-object tracking,'' arXiv:1603.00831, 2016.
 \bibitem{bernardin2008clear} K.~Bernardin and R.~Stiefelhagen, ``Evaluating multiple object tracking performance: The CLEAR MOT metrics,'' \emph{EURASIP J. Image Video Process.}, 2008.
 \bibitem{luiten2021hota} J.~Luiten \emph{et al.}, ``HOTA: A higher order metric for evaluating multi-object tracking,'' \emph{Int. J. Comput. Vis.}, 2021.
