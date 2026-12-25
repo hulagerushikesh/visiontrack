@@ -69,6 +69,19 @@ gate results are presented.
 - ARC-SORT, arXiv:2610.22306 (preprint, one author, no code).
 - Zhang et al., ByteTrack, and its official code.
 
+## Update, 2026-12-25
+
+- **One comparison was missed above.** FairMOT (IJCV 2021, Table 7) adds the Kalman
+  filter to appearance matching on pedestrians. ID switches fell from 435 to 342 and
+  IDF1 rose from 70.3 to 71.8. That step adds the gate and a small motion cost
+  together, so ARC-SORT is still the only test found of the gate by itself.
+- **The gate is still in use.** The official DeepSORT, JDE, FairMOT and StrongSORT
+  code applies it by default, at 9.4877, in the appearance stage.
+- **Kornfeld et al. (FUSION 2024)** had already said that SORT's fixed aspect ratio
+  was made for pedestrians and may not suit vehicles.
+- The verdict for vehicles does not change: no test on image boxes was found that
+  switches the gate off with all else fixed.
+
 ## Update, 2026-12-20
 
 The Liu et al. (AI City 2020) paper PDF was read in full. It raises the

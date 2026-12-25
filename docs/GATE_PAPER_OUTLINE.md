@@ -47,7 +47,9 @@ the 25 SVMOT sequences the gate cost more: 15.3 extra errors per 100 crossings a
 frames a second, 45.7 at 15 and 67.5 at 10. 5 was not readable.
 [Widening the gate to match](SLOW_VIDEO_GATE_PROTOCOL.md#result-2026-12-25) removed that
 growth (10.3 and 5.6) but did not beat gate off. Both frame-rate results are in the tenth
-draft; the raised limits at 30 frames a second are not in the draft yet.
+draft; the raised limits at 30 frames a second are not in the draft yet. The eleventh
+draft rewrote the related work from full texts: who still uses the gate, what Kornfeld
+et al. had already said, and FairMOT's own test, which favours it on pedestrians.
 
 ## Sections, one paragraph each in the draft
 

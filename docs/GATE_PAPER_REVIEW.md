@@ -88,6 +88,14 @@ Official ByteTrack and BoT-SORT leave it out, so a reviewer may call this a
 problem nobody has. DeepSORT and FairMOT apply it by default. The related work
 needs that sentence, with sources read in full first.
 
+*2026-12-25, done in the eleventh draft:* the official DeepSORT, JDE, FairMOT and
+StrongSORT code was read. All four apply the gate by default, at 9.4877, in the stage
+that matches by appearance. NVIDIA's DeepStream lists the limit but leaves it unset.
+The reading also turned up **evidence against us** that the paper had missed. In
+FairMOT's own test on pedestrians, adding the Kalman filter to appearance matching cut
+ID switches from 435 to 342. That step adds the gate and a small motion cost together,
+so it does not isolate the gate. The paper now reports it.
+
 ## 6. The gate here is not quite DeepSORT's
 
 DeepSORT uses the gate to stop appearance matches that are too far away.
@@ -95,6 +103,9 @@ VisionTrack applies it after box overlap, which already limits distance. So the
 gate has less to add here than in DeepSORT, and the result may not carry over.
 Testing that needs an appearance model and a new study, so it is **not** in this
 sprint. The limits section should say it plainly.
+
+*2026-12-25, done in the eleventh draft:* the limits now say that our results do not
+show that an appearance-based tracker can drop the gate.
 
 ## 7 to 9. Ranges, reasons, widths and frame rates
 
