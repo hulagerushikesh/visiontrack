@@ -24,7 +24,7 @@ boxes in place of detector output.
 |---|---|---|---|
 | C1 | On fixed traffic cameras, turning the gate off cut missed crossings without adding many false ones, in three of four frozen tests. | [GRAM-RTM](GRAM_RTM_TEST_PROTOCOL.md) 30 → 24 missed of 502; [SVMOT](SVMOT_GATE_TEST_PROTOCOL.md) 23 → 4 of 99; [Urban1](GRAM_RTM_URBAN1_TEST_PROTOCOL.md#result-recorded-2026-11-30) 169 → 112 of 272 | Frozen rules, byte-identical repeat runs |
 | C2 | One test did not support it, and the paper reports it at the same weight. | [RoundaboutHD](REAL_TRAFFIC_EVIDENCE_GATE.md): 69 → 22 missed and 3 → 6 false over 245 crossings, but one camera got worse by one error, which its rule did not allow | Frozen. Counts against C1 |
-| C3 | Most of the loss comes from the gate itself, not from poor detector boxes. | [SVMOT label boxes](SVMOT_LABEL_BOXES_PROTOCOL.md#result-2026-12-17): 76 → 5 missed of 556 with the labelled boxes, a gap of 71 against 82 with our detector | Frozen, with one limit (see L3) |
+| C3 | Most of the loss comes from the gate, not from poor detector boxes. | [SVMOT label boxes](SVMOT_LABEL_BOXES_PROTOCOL.md#result-2026-12-17): 76 → 5 missed of 556 with the labelled boxes, a gap of 71 against 82 with our detector | Frozen, with one limit (see L3) |
 | C4 | The likely mechanism is that the gate allows too little change for vehicles: in box shape on close, large vehicles, and in sideways position on small, fast ones. | [Gate miss explanation](GATE_MISS_EXPLANATION.md): on SVMOT the width-to-height ratio drove all 19 recovered misses; on Urban1 sideways position drove 23 of 27 for the aspect-free gate | Explanation after the fact, not a test. A [check from labels alone](GATE_LIMITS_PREDICTION.md#result-2026-12-24) supports the shape half on RoundaboutHD and SVMOT, not on GRAM-RTM, and cannot rank cameras |
 | C5 | Turning the gate off barely changes pedestrian tracking. | MOT17 val-half: HOTA 47.78 → 47.97 ([record](ASPECT_GATE_DEVELOPMENT.md)) | Development run only |
 
@@ -40,6 +40,9 @@ recovered 108 crossings of 828, against 139 with YOLOX-X. The gain is
 results. A [fix that keeps the gate](SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md#result-2026-12-24)
 recovered 56 of 63 crossings on the 16 SVMOT sequences, but only 36 of 63 in
 replays on GRAM-RTM.
+*2026-12-25:* [raising the limit](GATE_WIDTH_PROTOCOL.md#result-2026-12-25) from 9.4877
+to 50 recovered 114 of the 129 crossings lost on RoundaboutHD and SVMOT, and no limit
+beat having no gate. Not in the draft yet.
 
 ## Sections, one paragraph each in the draft
 

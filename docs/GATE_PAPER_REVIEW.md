@@ -118,9 +118,11 @@ camera (140 of 201 flagged, 111 expected) but could not rank the cameras
 shape explanation does not reach GRAM-RTM. The paper now says both. The losses
 were known beforehand, so the objection is weaker but not gone.
 
-*2026-12-25, objection 9, first half:* the rules for trying wider limits are
-[written](GATE_WIDTH_PROTOCOL.md): 13.28, 18.47 and 50, beside today's 9.4877 and no
-gate. No new limit has run yet. The second half, lower frame rates, is S6.
+*2026-12-25, objection 9, first half answered:* widening the gate recovers most of the
+loss but not all of it ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)). Of 129
+crossings, limits of 13.28, 18.47 and 50 brought back 32, 71 and 114. No limit made
+fewer errors than no gate. The data had been used before, so the paper shows the curve
+and recommends no value. The second half, lower frame rates, is S6.
 
 ## 10. Pedestrians
 

@@ -231,3 +231,25 @@ def test_any_difference_from_the_published_run_stops_before_a_new_limit(disk, mo
     monkeypatch.setattr(g, "make", guarded)
     with pytest.raises(ValueError, match="differ"):
         g.replay_set("svmot_extra", disk, new_limits=True)
+
+
+def test_recorded_result_follows_from_its_own_counts():
+    result = json.loads((g.HERE / "gate_width_v1_result.json").read_text())
+    again = g.read([{"set": name, "units": rows} for name, rows in result["units"].items()])
+    assert json.loads(json.dumps(again)) == result
+    assert result["reading"] == {"main": "both", "textbook_limit_recovers_half": True,
+                                 "beats_no_gate": [], "missed_never_rises": True}
+    limits = result["pooled"]["all"]["limits"]
+    assert [limits[limit]["recovered"] for limit in g.LIMITS] == [0, 32, 71, 114, 129]
+    assert [limits[limit]["errors"] for limit in g.LIMITS] == [184, 154, 114, 70, 55]
+    assert {name: r["main"] for name, r in result["readings_by_set"].items()} == {
+        "roundabouthd": "only the limit", "svmot_test": "both", "svmot_extra": "both"}
+
+
+def test_recorded_ends_are_the_published_runs():
+    units = json.loads((g.HERE / "gate_width_v1_result.json").read_text())["units"]
+    for name, rows in _published().items():
+        for unit, saved in rows.items():
+            for limit, variant in g.PUBLISHED_AS.items():
+                row = units[name][unit]["limits"][limit]
+                assert {k: row[k] for k in g.COUNTS} == {k: saved[variant][k] for k in g.COUNTS}

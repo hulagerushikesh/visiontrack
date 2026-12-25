@@ -127,8 +127,11 @@ already on the laptop: **no download and no cost.**
 - **Rules written 2026-12-25, six days early**
   ([protocol](GATE_WIDTH_PROTOCOL.md)). They add one group of numbers to read the
   curve by: the share of the lost crossings that each limit brings back. The
-  forecast is that 50 brings back 70–90%, so both the limit and the gate matter. No
-  new limit has run yet.
+  forecast is that 50 brings back 70–90%, so both the limit and the gate matter.
+- **Result 2026-12-25: both** ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)).
+  Of 129 lost crossings, 13.28 brought back 32, 18.47 brought back 71 and 50 brought
+  back 114. No limit beat having no gate (70 errors at best, against 55). It enters
+  the paper after Lu et al. has been read.
 
 ### S6. Lower frame rates (should do)
 
