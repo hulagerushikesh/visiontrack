@@ -44,8 +44,8 @@ replays on GRAM-RTM.
 to 50 recovered 114 of the 129 crossings lost on RoundaboutHD and SVMOT, and no limit
 beat having no gate. At [lower frame rates](FRAME_RATE_PROTOCOL.md#result-2026-12-25) on
 the 25 SVMOT sequences the gate cost more: 15.3 extra errors per 100 crossings at 30
-frames a second, 45.7 at 15 and 67.5 at 10. 5 was not readable. Neither is in the
-draft yet.
+frames a second, 45.7 at 15 and 67.5 at 10. 5 was not readable. The frame-rate
+result is in the ninth draft; the raised limits are not in the draft yet.
 
 ## Sections, one paragraph each in the draft
 

@@ -130,13 +130,16 @@ more, not less ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). Extra error
 tracker fails with or without the gate, so nothing is claimed there. **This opens a new
 objection:** "you did not widen the allowed error for slower video." That is true. The
 usual settings are per frame, and a scaled version was not tested. The paper must say
-so, or test it under its own rules before 4 January.
+so, or test it under its own rules before 4 January. The ninth draft says so.
 
 ## 10. Pedestrians
 
 "Negligible" rests on tracking scores for MOT17, not on counted crossings, and
 some of those cameras move. The paper should say the gate made no measurable
 difference to *tracking scores*, not that pedestrian counting is unaffected.
+
+*2026-12-25, done:* the ninth draft speaks of tracking scores and says that no
+pedestrian crossings were counted.
 
 ## The habit that let this through
 
