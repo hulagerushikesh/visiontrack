@@ -124,9 +124,13 @@ crossings, limits of 13.28, 18.47 and 50 brought back 32, 71 and 114. No limit m
 fewer errors than no gate. The data had been used before, so the paper shows the curve
 and recommends no value. The second half, lower frame rates, is S6.
 
-*2026-12-25, objection 9, second half:* the rules for S6 are written
-([protocol](FRAME_RATE_PROTOCOL.md)). They run every starting frame at 15, 10 and 5
-frames a second and state what the November check saw. No result yet.
+*2026-12-25, objection 9, second half answered:* at lower frame rates the gate costs
+more, not less ([result](FRAME_RATE_PROTOCOL.md#result-2026-12-25)). Extra errors per
+100 crossings rose from 15.3 at 30 frames a second to 45.7 at 15 and 67.5 at 10. At 5 the
+tracker fails with or without the gate, so nothing is claimed there. **This opens a new
+objection:** "you did not widen the allowed error for slower video." That is true. The
+usual settings are per frame, and a scaled version was not tested. The paper must say
+so, or test it under its own rules before 4 January.
 
 ## 10. Pedestrians
 
