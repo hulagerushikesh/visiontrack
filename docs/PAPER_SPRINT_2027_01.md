@@ -228,6 +228,9 @@ checking every number, the figures and the arXiv files.
 
 ## Day by day
 
+As planned on 23 December. Work ran ahead of it, so the days to 8 January now follow
+[the newer list](#what-is-left-from-27-december).
+
 | Date | Researcher | Developer | Done when |
 |---|---|---|---|
 | **Thu 24 Dec** | Read the paper as a hostile reviewer and list ten objections. **Create the arXiv account** | Rerun one finished SVMOT test (about 3 minutes) and match its published counts | Account ready; counts match |
@@ -264,12 +267,50 @@ holds**: with the small detector, gate off recovered 108 of 828 crossings, again
 ([result](HARD_SCENES_SECOND_DETECTOR_PROTOCOL.md#result-2026-12-24)). The paper has
 it since the fifth draft, in a section of its own.
 
+**Progress, 2026-12-27.** All seven studies are finished and in the paper, except
+S5, which waits for one reading. The endorsement request went out on 25 December.
+Two jobs planned for 5 and 7 January are done early:
+
+- **Every number is tied to its record.** A
+  [check](https://github.com/hulagerushikesh/visiontrack/blob/main/paper/check_gate_paper_numbers.py)
+  works out each result again from the saved files and compares it with the paper.
+  All 475 numbers in the text and tables have a source, and none had to be corrected.
+  To test the check itself, each number was changed on purpose, 950 changes in all.
+  It noticed 933. The 17 it missed are almost all single small digits in tables.
+- **The arXiv files are ready to be made at any time.** One command writes a clean
+  folder with the paper and its two figures, without our working notes, and the text
+  for arXiv's form. The PDF built from it reads the same as ours, word for word.
+
+The check does not see numbers written as words or drawn in the figures, and it cannot
+tell whether a sentence explains its number rightly. That still needs a reader.
+
+## What is left, from 27 December
+
+This replaces the rest of the table above. The deadlines have not moved.
+
+| Date | Owner | Claude |
+|---|---|---|
+| **Sun 27 Dec** | | Number check and arXiv files (done) |
+| **Mon 28 Dec** | Read the paper once, without the list of objections, and note every doubt (about an hour) | Fix whatever arXiv's own kind of build shows |
+| **Tue 29 Dec** | Ask the friend about endorsing. Open the Lu et al. paper and share the PDF, if it opens | Answer each doubt from the records |
+| **Wed 30 Dec** | Explain Tables II, V and VIII aloud, without notes | Add S5 to the paper, if Lu et al. has been read |
+| **Thu 31 Dec** | Midpoint: say the paper in one sentence. Start on [D1](#whose-words-the-paper-uses-decision-d1) | Partner-venue reading |
+| Fri 1 Jan | Light day | |
+| **Sat 2 – Sun 3 Jan** | Write the introduction and method, if Path 1 | Check numbers after each section |
+| **Mon 4 Jan** | Choose "Pre-registered" or "Frozen-rule" for the title. No answer on endorsement: ask the backup | Results frozen; final tables and figures |
+| **Tue 5 Jan** | **Decide D1.** Write the results and limits, if Path 1 | Layout |
+| **Wed 6 Jan** | Discussion and conclusion; the abstract last | Full draft |
+| **Thu 7 Jan** | Send it to one outside reader. Apply the text rule below | Run both checks on the final text; make the upload folder |
+| **Fri 8 Jan** | Final read, then **submit to arXiv** | Stand by for questions |
+
+From 9 January the dates in the table above stand.
+
 ## Dates that cannot slip
 
-- **28 December: the endorsement request** (first planned for the 24th). This is
-  the biggest risk, because a first-time author cannot submit without it, and
-  people are away until about 6 January. No answer by 4 January: ask the backup
-  endorser.
+- **The endorsement.** Asked for on 25 December. This is the biggest risk, because a
+  first-time author cannot submit without it, and people are away until about
+  6 January. No answer by 4 January: ask the backup endorser. A friend counts too, if
+  arXiv lists them as an endorser.
 - **4 January: results frozen.** A study that is unfinished by then goes into a
   later version.
 - **8 January: submit.** arXiv's daily cut-off is 14:00 US Eastern time, which

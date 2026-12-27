@@ -1,0 +1,57 @@
+name: Paper
+
+# Builds the gate paper from the files that would go to arXiv, with pdfLaTeX.
+# arXiv runs pdfLaTeX from TeX Live 2025; the laptop build uses another engine.
+# Nothing is uploaded to arXiv.
+
+on:
+  push:
+    branches: [main]
+    paths: ["paper/**", "docs/figures/gate-*", ".github/workflows/paper.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["paper/**", "docs/figures/gate-*", ".github/workflows/paper.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  arxiv-files:
+    name: arXiv files build with pdfLaTeX
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check every number against its record
+        run: python3 paper/check_gate_paper_numbers.py
+
+      - name: Prepare the upload folder
+        run: python3 paper/build_arxiv_package.py --out "$RUNNER_TEMP/arxiv"
+
+      - name: Install TeX Live
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq --no-install-recommends \
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended \
+            texlive-publishers cm-super poppler-utils
+
+      - name: Build from a clean folder
+        run: |
+          cp -r "$RUNNER_TEMP/arxiv/upload" "$RUNNER_TEMP/build"
+          cd "$RUNNER_TEMP/build"
+          pdflatex --version | head -1
+          for pass in 1 2 3; do
+            pdflatex -interaction=nonstopmode -halt-on-error visiontrack-gate.tex > pass.txt \
+              || { tail -40 pass.txt; exit 1; }
+          done
+          pdfinfo visiontrack-gate.pdf | grep Pages
+          grep -E "Overfull" visiontrack-gate.log || true
+          if grep -E "undefined|multiply defined|Rerun to get" visiontrack-gate.log; then exit 1; fi
+          if pdffonts visiontrack-gate.pdf | grep "Type 3"; then exit 1; fi
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: gate-paper
+          path: |
+            ${{ runner.temp }}/build/visiontrack-gate.pdf
+            ${{ runner.temp }}/arxiv/form.txt
