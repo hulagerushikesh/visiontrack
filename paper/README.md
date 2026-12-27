@@ -36,3 +36,19 @@ are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 ```bash
 tectonic visiontrack-gate.tex
 ```
+
+Two scripts guard the last steps. Neither needs anything but Python, and neither
+uploads anything.
+
+```bash
+python paper/check_gate_paper_numbers.py   # every number against its record
+python paper/build_arxiv_package.py        # clean upload folder in reports/arxiv/
+```
+
+- The first lists any result that is missing from the paper or changed, and any
+  number in the paper without a record. It ignores wording, numbers written as
+  words, and numbers inside the figures.
+- The second removes the working comments, because arXiv publishes the source, and
+  stops if a `VERIFY` or `UPDATE` note, an unusual character or an over-long abstract
+  is left.
+- The `Paper` check on GitHub builds that folder with pdfLaTeX, as arXiv does.
