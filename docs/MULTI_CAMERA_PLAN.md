@@ -114,7 +114,8 @@ dates above already assume a start on 14 January.
 | **CityFlowV2** (46 real cameras) | Possible second place, stage 5 | Non-commercial academic use only; NVIDIA can withdraw it. The owner would have to accept the agreement | Only vehicles seen by two or more cameras are labelled, so correct tracks of other vehicles can count as errors |
 
 I24-3D's cameras overlap, so it does not fit this question. Apart from the
-RoundaboutHD label files, nothing has been downloaded. Each download needs the owner's yes, with the file and size stated.
+RoundaboutHD label files, nothing has been downloaded. Each download needs the
+owner's yes, with the file and size stated.
 
 ## What could go wrong
 
