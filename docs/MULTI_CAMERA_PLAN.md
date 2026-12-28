@@ -101,7 +101,8 @@ run and no result. In this order:
    [how it works](MULTI_CAMERA_SCORE.md).
 2. Compare it with the authors' script on the same made-up cases. **Done 28 December:**
    [same counts in all 61 scenes](MULTI_CAMERA_SCORE.md#compared-with-the-authors-script).
-3. Write down which data may be used to develop what.
+3. Write down which data may be used to develop what. **Done 28 December:**
+   [the data rules](MULTI_CAMERA_DATA_RULES.md).
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the
@@ -109,14 +110,19 @@ dates above already assume a start on 14 January.
 
 ## Data
 
+What each set may and may not be used for is fixed in the
+[data rules](MULTI_CAMERA_DATA_RULES.md).
+
 | Data | Use | Terms | Watch out for |
 |---|---|---|---|
 | **RoundaboutHD** (4 real cameras, no overlap, 15 frames a second) | The main test, stage 3 | MIT, confirmed by the authors for the whole archive | The authors [published corrected labels](https://github.com/siri-rouser/RoundaboutHD) on 11 December 2026. This study uses only the corrected ones. The multi-camera file was downloaded with them on 28 December: its rows were counted, and nothing else was looked at |
 | **Synthehicle** (simulated towns, many cameras) | Developing the matcher, stage 2; possibly stage 5 | [CC BY-NC-SA 4.0](https://github.com/fubel/synthehicle/wiki/Download): non-commercial, and shared changes keep the same licence. The labels come as a separate file, without the video | Computer-made traffic says little about real motion, so it cannot settle a question about the motion gate |
 | **CityFlowV2** (46 real cameras) | Possible second place, stage 5 | Non-commercial academic use only; NVIDIA can withdraw it. The owner would have to accept the agreement | Only vehicles seen by two or more cameras are labelled, so correct tracks of other vehicles can count as errors |
 
-I24-3D's cameras overlap, so it does not fit this question. Apart from the
-RoundaboutHD label files, nothing has been downloaded. Each download needs the
+I24-3D's cameras overlap, so it does not fit this question. For this study, nothing
+has been downloaded apart from the RoundaboutHD label files. *(Corrected 28 December: an
+earlier check used a 200-frame clip that appears to come from CityFlowV2, through
+another deposit.)* Each download needs the
 owner's yes, with the file and size stated.
 
 ## What could go wrong
