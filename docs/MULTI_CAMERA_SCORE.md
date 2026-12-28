@@ -62,21 +62,49 @@ both ways.
 
 ## Compared with the authors' script
 
-We read a description of the
-[RoundaboutHD authors' script](https://github.com/siri-rouser/multi_camera_tracking_labelling_tool)
-on 28 December, prepared by an automated reader. We have not run it.
+On 28 December we ran the
+[RoundaboutHD authors' script](https://github.com/siri-rouser/multi_camera_tracking_labelling_tool),
+unchanged, next to ours on the same made-up boxes. **All 61 scenes gave the same counts
+of right, wrong and missed boxes**, at the authors' overlap limit of 0.3. The scenes are
+the missed link above, 40 random scenes and 20 larger ones. In more than 30 of them a
+limit of 0.5 would have given a different answer, so the limit was really tested too.
 
-| | Authors' script | Ours |
+The two differ only on odd input:
+
+| Input | Authors' script | Ours |
 |---|---|---|
-| Overlap needed | A distance limit of 0.7, which should mean an overlap of 0.3 or more | 0.5 unless told otherwise; 0.3 can be asked for |
-| The same ID twice in one frame of one camera | Keeps the first prediction | Stops with an error |
-| Predictions from a camera without labels | Ignored | Stops with an error |
-| IDs seen by a single camera | Kept | Kept, unless asked to drop them |
-| Keeping cameras apart | Adds the last frame number of the previous camera, so a frame numbered 0 could land on it | Uses the camera number and frame number together |
+| Frames numbered from 0 | **Can go wrong: a perfect answer scored 115%** | Correct |
+| The same predicted ID twice in one frame of one camera | Keeps the first | Stops with an error |
+| The same labelled ID twice in one frame of one camera | Counts both: a perfect answer scored 101% | Stops with an error |
+| Predictions from a camera without labels | Ignores them | Stops with an error |
+| No predictions at all | Stops with an error | 0% |
 
 Ours stops on odd input because a silent repair can hide a fault in our own files.
-Step 2 runs both scripts on the same made-up cases. It needs one small package,
-`motmetrics` 1.4.0, which is not installed here.
+
+**Why frame 0 matters.** The authors' script puts the cameras one after the other in
+time by adding the last frame number of the camera before. Frame 0 of a camera then
+lands on the last frame of the previous one, and boxes from two cameras are compared.
+The 115% comes from videos of only 10 frames. At most one frame of each later camera is
+affected, so a long recording should barely change. The authors' README says their label
+frames start at 1, so this does not suggest that their published scores are wrong.
+
+**A trap for our own run.** In RoundaboutHD the label frames start at 1, but the
+detection files start at 0. The stage 3 rules must say that 1 is added to the detection
+frames, and check it before scoring.
+
+To repeat the comparison, make a folder with these three files, set
+`VISIONTRACK_AUTHORS_SCORER` to it and run the tests. Without the folder the two
+comparison tests are skipped, so **the hosted checks do not run them**.
+
+| File | Goes in | SHA-256 |
+|---|---|---|
+| `eval_label.py`, commit `1313e58` | `script/` | `a99b30d2574f68573a0bf36eccd467ffe494d5c12e28e3c0c34ff5c3d62ca339` |
+| `motmetrics` 1.4.0, unpacked | `packages/` | `cd4d691bd787360f1cd0a2127fe8a14d0646fb2912b344a9498719e132b25738` |
+| `xmltodict` 1.1.1, unpacked | `packages/` | `6bf5d7f787c3faa3d6925421162bc403bc8bc8294a915cbf710b23f3b7beed96` |
+
+The test supplies two small things from outside the script: an empty stand-in for
+`pytrec_eval`, which the script imports and never uses, and one NumPy function that
+newer versions removed.
 
 ## What has been checked
 
@@ -85,6 +113,7 @@ Step 2 runs both scripts on the same made-up cases. It needs one small package,
 - 40 larger random scenes, against [TrackEval](https://github.com/JonathonLuiten/TrackEval),
   the reference program for one-camera scores, with the cameras placed one after the
   other in time.
+- 61 scenes against the dataset authors' own script, as described above.
 - Renaming the IDs or reordering the rows changes nothing.
 - The same scenes with the pairing redone by VisionTrack's own solver.
 

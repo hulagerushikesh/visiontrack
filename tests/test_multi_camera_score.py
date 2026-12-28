@@ -1,7 +1,12 @@
 """The multi-camera score on made-up vehicles (docs/MULTI_CAMERA_SCORE.md)."""
 import json
+import os
+import runpy
 import sys
+import types
+import warnings
 from itertools import permutations
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -198,6 +203,65 @@ def test_against_trackeval(monkeypatch):
         assert ours["idf1"] == pytest.approx(theirs["IDF1"], abs=1e-12)
         scored.append(ours["idf1"])
     assert len(scored) == 40 and 0 < min(scored) < max(scored) < 1
+
+
+@pytest.fixture
+def authors_score(tmp_path, monkeypatch, capsys):
+    """Run the RoundaboutHD authors' own script, unchanged, on two lists of boxes.
+
+    Needs a folder with script/eval_label.py and packages/ (motmetrics, xmltodict):
+    see "Compared with the authors' script" in the document.
+    """
+    if "VISIONTRACK_AUTHORS_SCORER" not in os.environ:
+        pytest.skip("VISIONTRACK_AUTHORS_SCORER is not set")
+    folder = Path(os.environ["VISIONTRACK_AUTHORS_SCORER"])
+    monkeypatch.syspath_prepend(str(folder / "packages"))
+    # The script imports pytrec_eval without using it; NumPy 2 removed asfarray.
+    monkeypatch.setitem(sys.modules, "pytrec_eval", types.ModuleType("pytrec_eval"))
+    monkeypatch.setattr(np, "asfarray", lambda a: np.asarray(a, dtype=float), raising=False)
+
+    def run(labels, predictions):
+        files = tmp_path / "their_labels.txt", tmp_path / "their_predictions.txt"
+        for path, rows in zip(files, (labels, predictions), strict=True):
+            path.write_text("".join(
+                " ".join(map(str, (*map(int, row[:3]), *map(float, row[3:]), -1, -1, -1))) + "\n"
+                for row in rows))
+        monkeypatch.setattr(sys, "argv", ["eval_label.py", *map(str, files), "--mread"])
+        with warnings.catch_warnings():
+            runpy.run_path(str(folder / "script" / "eval_label.py"), run_name="__main__")
+        return json.loads(capsys.readouterr().out.splitlines()[-1])["results"]
+
+    return run
+
+
+def test_against_the_authors_script(authors_score):
+    def counts(result):
+        return [result[key] for key in ("idtp", "idfp", "idfn")]
+
+    scored, limit_matters = [], 0
+    small = scenes(40, vehicles=12, cameras=4, frames=15)
+    large = scenes(20, vehicles=25, cameras=4, frames=40)
+    for labels, predictions in [(LABELS, MISSED_LINK), *small, *large]:
+        # Frames numbered from 1: the next test shows why.
+        labels, predictions = ([(*row[:2], row[2] + 1, *row[3:]) for row in rows]
+                               for rows in (labels, predictions))
+        theirs = authors_score(labels, predictions)
+        ours = score(labels, predictions, 0.3)["across_cameras"]
+        assert counts(ours) == counts(theirs)
+        assert ours["idf1"] == pytest.approx(theirs["idf1"], abs=1e-9)
+        limit_matters += counts(score(labels, predictions)["across_cameras"]) != counts(theirs)
+        scored.append(ours["idf1"])
+    assert len(scored) == 61 and 0 < min(scored) < max(scored) < 1
+    assert limit_matters > 30  # the overlap limit of 0.3 is really being compared
+
+
+def test_authors_script_needs_frames_numbered_from_one(authors_score):
+    for first, theirs in ((1, 1.0), (0, 1.15)):
+        frames = range(first, first + 10)
+        rows = [row for lane, identity in enumerate((A, B)) for camera in (1, 2)
+                for row in track(camera, identity, lane, frames)]
+        assert score(rows, rows, 0.3)["across_cameras"]["idf1"] == 1
+        assert authors_score(rows, rows)["idf1"] == pytest.approx(theirs)
 
 
 def test_command_reads_both_file_styles(tmp_path, monkeypatch, capsys):

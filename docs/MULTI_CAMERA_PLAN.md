@@ -99,7 +99,8 @@ run and no result. In this order:
 
 1. Write the multi-camera score and test it on made-up vehicles. **Done 28 December:**
    [how it works](MULTI_CAMERA_SCORE.md).
-2. Compare it with the authors' script on the same made-up cases.
+2. Compare it with the authors' script on the same made-up cases. **Done 28 December:**
+   [same counts in all 61 scenes](MULTI_CAMERA_SCORE.md#compared-with-the-authors-script).
 3. Write down which data may be used to develop what.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
