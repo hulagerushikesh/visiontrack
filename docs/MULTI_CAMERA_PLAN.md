@@ -59,8 +59,10 @@ that repairs tracks, and we would say so.
 
 ## Rules that protect the paper
 
-1. **The paper comes first.** Until it is on arXiv and the LinkedIn post is up
-   (13 January), this branch gets no runs and none of the owner's hours.
+1. **The paper comes first.** Its step for the day is finished before anything
+   here starts. Until it is on arXiv and the LinkedIn post is up (13 January), only
+   [stage 1](#starting-early) may use spare time. *(The owner allowed an early start
+   on 28 December. The first version of this rule allowed none.)*
 2. **Nothing merges to `main`** from this branch before then. The paper's text,
    numbers and checks live on `main` only.
 3. **No multi-camera claim enters the gate paper.** That paper is about one
@@ -90,16 +92,29 @@ Each stage ends in a decision, and stopping is an allowed answer.
 **First real answer: about 21 February.** ITSC 2027 closes on 1 March. If the gate
 paper goes there, its last checks take priority over stage 3.
 
+### Starting early
+
+Stage 1 can be done in pieces before 14 January, because it needs no video, no heavy
+run and no result. In this order:
+
+1. Write the multi-camera score and test it on made-up vehicles.
+2. Compare it with the authors' script on the same made-up cases.
+3. Write down which data may be used to develop what.
+
+The real multi-camera labels stay unopened until the stage 3 rules are frozen.
+Finishing early moves stage 2 forward. Not finishing costs nothing, because the
+dates above already assume a start on 14 January.
+
 ## Data
 
 | Data | Use | Terms | Watch out for |
 |---|---|---|---|
-| **RoundaboutHD** (4 real cameras, no overlap, 15 frames a second) | The main test, stage 3 | MIT, confirmed by the authors for the whole archive | The authors [published corrected labels](https://github.com/siri-rouser/RoundaboutHD) on 11 December 2026. This study uses only the corrected ones |
+| **RoundaboutHD** (4 real cameras, no overlap, 15 frames a second) | The main test, stage 3 | MIT, confirmed by the authors for the whole archive | The authors [published corrected labels](https://github.com/siri-rouser/RoundaboutHD) on 11 December 2026. This study uses only the corrected ones. The multi-camera file was downloaded with them on 28 December: its rows were counted, and nothing else was looked at |
 | **Synthehicle** (simulated towns, many cameras) | Developing the matcher, stage 2; possibly stage 5 | [CC BY-NC-SA 4.0](https://github.com/fubel/synthehicle/wiki/Download): non-commercial, and shared changes keep the same licence. The labels come as a separate file, without the video | Computer-made traffic says little about real motion, so it cannot settle a question about the motion gate |
 | **CityFlowV2** (46 real cameras) | Possible second place, stage 5 | Non-commercial academic use only; NVIDIA can withdraw it. The owner would have to accept the agreement | Only vehicles seen by two or more cameras are labelled, so correct tracks of other vehicles can count as errors |
 
-I24-3D's cameras overlap, so it does not fit this question. Nothing has been
-downloaded. Each download needs the owner's yes, with the file and size stated.
+I24-3D's cameras overlap, so it does not fit this question. Apart from the
+RoundaboutHD label files, nothing has been downloaded. Each download needs the owner's yes, with the file and size stated.
 
 ## What could go wrong
 
