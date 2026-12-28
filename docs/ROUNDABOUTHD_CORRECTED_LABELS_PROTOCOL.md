@@ -72,6 +72,37 @@ paper does not use. They keep the older labels and are marked so.
 **Expectation, decides nothing:** fewer than 25 of the 245 crossings are added or
 removed, the drop in missed crossings stays above 35, and the verdict stays the same.
 
-## Result
+## Result, 28 December 2026
 
-Not run yet.
+**Every count is the same.** The correction removes 26 duplicate rows from the
+single-camera labels: 2 on c001, 10 on c003, 14 on c004 and none on c002. Each was
+a second box for a vehicle that already had one in that frame. No other row changed.
+
+| Camera | Rows, old → corrected | Reference crossings kept / removed / added | Missed, gate on → off | False, gate on → off |
+|---|---|---|---|---|
+| c001 | 61,711 → 61,709 | 123 / 0 / 0 | 33 → 5 | 0 → 2 |
+| c003 | 59,816 → 59,806 | 28 / 0 / 0 | 3 → 2 | 2 → 4 |
+| c004 | 56,732 → 56,718 | 94 / 0 / 0 | 33 → 15 | 1 → 0 |
+| **Three cameras** | | **245 / 0 / 0** | **69 → 22** | **3 → 6** |
+
+- **The verdict stays "not supported".** Camera c003 still has six errors with the gate
+  off against five with it on.
+- Official ByteTrack, the spread over cameras, the check from labels alone, the shape
+  allowance, the wider limits and c002's 53 to 6 of 93 also came out exactly as before.
+- **Checks.** The detection files are the same as in November. Every tracker output
+  matched its published hash. The old labels gave every published count first.
+- The expectation was too cautious: it allowed up to 25 changed crossings, and there
+  were none.
+
+**What this does and does not show.** The paper's RoundaboutHD numbers do not depend on
+which release of the labels is used. It is no new evidence about the gate, and it does
+not show that the remaining labels are free of errors.
+
+The multi-camera label file changed more, from 7.9 to 8.1 million bytes. The paper does
+not use it; the [multi-camera plan](https://github.com/hulagerushikesh/visiontrack/blob/research/multi-camera/docs/MULTI_CAMERA_PLAN.md)
+will use only the corrected one.
+
+**Download.** 17.7 MB by partial reads of `RoundaboutHD.zip` on Hugging Face
+(8,075,397,921 bytes): the file list, the labels and the two README files. No video.
+
+Result file: `experiments/roundabouthd_corrected_labels_v1_result.json`.

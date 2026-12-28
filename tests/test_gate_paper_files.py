@@ -51,7 +51,7 @@ def test_upload_holds_only_the_source_and_its_figures(tmp_path):
     assert sorted(names) == sorted(["visiontrack-gate.tex", *package.figures(source)])
     assert zipfile.ZipFile(tmp_path / "gate-paper-arxiv.zip").namelist() == names
     assert "../" not in source
-    assert "Eleventh draft" not in source
+    assert "Twelfth draft" not in source
     # The disclosure is part of the paper and must survive the clean-up.
     assert "Claude" in source
 

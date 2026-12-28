@@ -1,4 +1,4 @@
-% Eleventh draft (related work from full texts), 2026-12-25. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Twelfth draft (corrected RoundaboutHD labels, layout), 2026-12-28. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -6,13 +6,15 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{url}
+\usepackage{balance}
 \usepackage[hidelinks]{hyperref}
 \graphicspath{{../docs/figures/}}
 
 \begin{document}
 
-\title{A Motion Gate Tuned for Pedestrians Loses Vehicles:\\
-Pre-registered Line-Crossing Tests on Fixed Traffic Cameras}
+\title{A Motion Gate Tuned for Pedestrians\\
+Loses Vehicles: Pre-registered Line-Crossing\\
+Tests on Fixed Traffic Cameras}
 
 \author{\IEEEauthorblockN{Rushikesh Hulage}
 \IEEEauthorblockA{Independent researcher}}
@@ -69,9 +71,9 @@ eight contributions:
 its counting line, matching rule and decision rule frozen before its run
 (Section~\ref{sec:method}). Three support switching the gate off and
 one does not; we report all four at equal weight.
+\item A repeat with a much smaller detector (Section~\ref{sec:nano}).
 \item A replication in the authors' official ByteTrack code, with the gate
 added through their own function (Section~\ref{sec:second}).
-\item A repeat with a much smaller detector (Section~\ref{sec:nano}).
 \item A check with labelled boxes, showing that the loss does not need detector
 errors to occur (Section~\ref{sec:clean}).
 \item A decomposition of the gate's refusals that suggests why it fails on
@@ -137,9 +139,13 @@ assumption of this kind costs in counted vehicles.
 FastTracker~\cite{hashempoor2025fasttracker} adds occlusion-aware
 re-identification and road-structure-aware track refinement, and releases a
 benchmark of urban CCTV video; the parts we read do not compare the gate on and
-off.
+off. Multi-camera vehicle systems build on both kinds of single-camera
+tracker: the RoundaboutHD team has used one based on
+DeepSORT~\cite{lin2025cameralink} and, more recently,
+ByteTrack~\cite{lin2025easemcvt}. Neither paper reports a test of the gate.
 % Kornfeld et al.: full text read 2026-12-25 (DLR eLib PDF). FastTracker: arXiv
-% abstract and v5 HTML read in part (the tail was cut).
+% abstract and v5 HTML read in part (the tail was cut). Lin et al., both: arXiv
+% full texts searched 2026-12-28 for "Mahalanobis" and "gating": no hit.
 A search of about 30 web queries, nine tracker code bases' issue trackers and
 the papers above found no published test on image boxes that switches the gate
 off for vehicles with all else fixed. Some publishers blocked automated reading,
@@ -148,7 +154,7 @@ so we may have missed one.
 \textbf{Counting evaluation.} Tracking metrics such as CLEAR MOT~\cite{bernardin2008clear}
 and HOTA~\cite{luiten2021hota} score identity over every frame. Counting
 benchmarks such as the AI City Challenge vehicle-counting track score
-movement counts over time windows~\cite{naphade2021aicity}. We score
+movement counts per time window~\cite{naphade2021aicity}. We score
 individual crossing events one-to-one, so an extra count cannot cancel a miss.
 
 \textbf{Datasets.} We use GRAM-RTM~\cite{guerrero2013gram},
@@ -168,7 +174,7 @@ Test set & Frames & Detections & Decision unit \\
 GRAM-RTM motorway, 2 seq. & 16,910 & YOLOX-X & sequence \\
 GRAM-RTM Urban1 & 23,435 & YOLOX-X & block of frames \\
 SVMOT, 2 scenes, 9 seq. & 8,250 & YOLOX-X & sequence \\
-RoundaboutHD, 3 cameras & 27,000 & supplied & camera \\
+RoundaboutHD, 3 cameras & 27,000 & YOLOv12x & camera \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -195,11 +201,17 @@ developed on RoundaboutHD, so only its GRAM-RTM results are fully fresh.
 \textbf{Detections.} GRAM-RTM and SVMOT use one pinned YOLOX-X~\cite{ge2021yolox}
 model at 640-pixel input, with a confidence floor of 0.1 and the four COCO
 vehicle classes. The repeats in Section~\ref{sec:nano} swap in YOLOX-nano at
-416-pixel input and change nothing else. RoundaboutHD's archive includes raw detector output for every
-frame (scores from 0.30, about 21 boxes per frame), which we used unchanged;
-the publisher does not document the detector. Because its labels were made by
+416-pixel input and change nothing else. RoundaboutHD's archive includes raw YOLOv12x output for every
+frame (scores from 0.30, about 21 boxes per frame), which we used unchanged.
+Because its labels were made by
 correcting detector proposals, these detections and the reference may share
-box errors, which affects both variants equally.
+box errors, which affects both variants equally. In December 2026, after our
+runs, the publisher released corrected labels. For our cameras they remove 26
+duplicate boxes. We repeated every RoundaboutHD count on them, under rules
+written first, and no number in this paper changed.
+% Added 2026-12-28. Detector: the dataset's README.txt ("labels_xy.zip contains
+% raw YOLOv12x detections"). Labels: docs/ROUNDABOUTHD_CORRECTED_LABELS_PROTOCOL.md
+% and experiments/roundabouthd_corrected_labels_v1_result.json.
 
 \textbf{Counting.} Each sequence or camera has one directed counting line,
 placed by a fixed rule, or by hand on a camera-view image, without using labels
@@ -504,11 +516,11 @@ splits exactly into position, aspect-ratio and height parts.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\columnwidth]{gate-miss-explanation.png}
+\includegraphics[width=\columnwidth]{gate-miss-by-size.png}
 \caption{Crossings missed by the gate-on tracker on the GRAM-RTM motorway
 pair (left) and the two SVMOT test scenes (right), by box height and speed.
-Colour shows the largest part of the gate's refusal on that vehicle; grey marks
-misses with no refusal. Outlined points were recovered with the gate off.}
+Colour and shape show the largest part of the gate's refusal on that vehicle;
+grey diamonds are misses with no refusal. Outlined points were recovered with the gate off.}
 \label{fig:why}
 \end{figure}
 
@@ -668,7 +680,7 @@ it would have passed, but we report it as fixed in advance.
 
 \textbf{One tracker family, mainly one detector family.} The official ByteTrack
 replication shares VisionTrack's design and data, and we chose where to place
-its gate. Our two detectors are sizes of the same model, and they also differ in
+its gate. The two detectors we compare are sizes of the same model, and they also differ in
 input size, so we cannot say which of the two shrank the benefit. Trackers and
 detectors of other designs are untested. \textbf{Overlap matching only.} In
 DeepSORT and FairMOT the gate holds back appearance matches that are too far
@@ -732,17 +744,27 @@ released outputs. After using this tool, the author reviewed and edited the
 content as needed and takes full responsibility for the content of this paper.
 
 \bibliographystyle{IEEEtran}
+\balance
 \begin{thebibliography}{99}
 \bibitem{bewley2016sort} A.~Bewley, Z.~Ge, L.~Ott, F.~Ramos and B.~Upcroft, ``Simple online and realtime tracking,'' in \emph{Proc. IEEE ICIP}, 2016.
 \bibitem{wojke2017deepsort} N.~Wojke, A.~Bewley and D.~Paulus, ``Simple online and realtime tracking with a deep association metric,'' in \emph{Proc. IEEE ICIP}, 2017.
 \bibitem{zhang2022bytetrack} Y.~Zhang \emph{et al.}, ``ByteTrack: Multi-object tracking by associating every detection box,'' in \emph{Proc. ECCV}, 2022.
+\bibitem{milan2016mot16} A.~Milan \emph{et al.}, ``MOT16: A benchmark for multi-object tracking,'' arXiv:1603.00831, 2016.
 \bibitem{cao2023ocsort} J.~Cao \emph{et al.}, ``Observation-centric SORT: Rethinking SORT for robust multi-object tracking,'' in \emph{Proc. CVPR}, 2023.
 \bibitem{aharon2022botsort} N.~Aharon, R.~Orfaig and B.-Z.~Bobrovsky, ``BoT-SORT: Robust associations multi-pedestrian tracking,'' arXiv:2206.14651, 2022.
 \bibitem{wang2020jde} Z.~Wang, L.~Zheng, Y.~Liu, Y.~Li and S.~Wang, ``Towards real-time multi-object tracking,'' in \emph{Proc. ECCV}, 2020, arXiv:1909.12605.
 \bibitem{zhang2021fairmot} Y.~Zhang, C.~Wang, X.~Wang, W.~Zeng and W.~Liu, ``FairMOT: On the fairness of detection and re-identification in multiple object tracking,'' \emph{Int. J. Comput. Vis.}, vol. 129, no. 11, pp. 3069--3087, 2021.
 \bibitem{du2023strongsort} Y.~Du \emph{et al.}, ``StrongSORT: Make DeepSORT great again,'' \emph{IEEE Trans. Multimedia}, 2023, arXiv:2202.13514.
 \bibitem{nvidia2026nvtracker} NVIDIA, ``Gst-nvtracker,'' \emph{DeepStream Developer Guide}, version 9.2. Accessed: Dec. 25, 2026. [Online]. Available: \url{https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_plugin_gst-nvtracker.html}
-\bibitem{milan2016mot16} A.~Milan \emph{et al.}, ``MOT16: A benchmark for multi-object tracking,'' arXiv:1603.00831, 2016.
+\bibitem{arcsort} G.~K.~Adari, ``ARC-SORT: Adaptive, robust, compensated multi-object tracking with interacting multiple models,'' arXiv:2610.22306, 2026 (preprint).
+\bibitem{liu2020counting} Z.~Liu, W.~Zhang, X.~Gao, H.~Meng \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
+\bibitem{du2021giaotracker} Y.~Du \emph{et al.}, ``GIAOTracker: A comprehensive framework for MCMOT with global information and optimizing strategies in VisDrone 2021,'' arXiv:2202.11983, 2021.
+\bibitem{lee2024uncertaintytrack} C.~W.~Lee and S.~L.~Waslander, ``UncertaintyTrack: Exploiting detection and localization uncertainty in multi-object tracking,'' in \emph{Proc. IEEE ICRA}, 2024, arXiv:2402.12303.
+\bibitem{shelukhan2025stabletrack} M.~Shelukhan, T.~Mamedov and K.~Kvanchiani, ``StableTrack: Stabilizing multi-object tracking on low-frequency detections,'' arXiv:2511.20418, 2025 (preprint).
+\bibitem{kornfeld2024kalman} N.~Kornfeld, A.~Leich and M.~Roth, ``Kalman filtering aspects in camera and deep learning based tracking for traffic monitoring,'' in \emph{Proc. 27th Int. Conf. Information Fusion (FUSION)}, Venice, Italy, 2024, pp.~1--8, doi:10.23919/FUSION59988.2024.10706402.
+\bibitem{hashempoor2025fasttracker} H.~Hashempoor and Y.~D.~Hwang, ``FastTracker: Real-time and accurate visual tracking,'' arXiv:2508.14370, 2025 (preprint).
+\bibitem{lin2025cameralink} Y.~Lin, S.~Lockyer, A.~Evans, M.~Zarbock and N.~Zhang, ``City-scale multi-camera vehicle tracking system with improved self-supervised camera link model,'' in \emph{Pattern Analysis and Machine Intelligence}, Commun. Comput. Inf. Sci., Springer, 2025, pp.~67--76, doi:10.1007/978-981-96-3349-4\_9.
+\bibitem{lin2025easemcvt} Y.~Lin \emph{et al.}, ``Edge assisted multi-camera vehicle tracking framework for real-time and scalable deployment,'' arXiv:2511.13904, 2025 (preprint).
 \bibitem{bernardin2008clear} K.~Bernardin and R.~Stiefelhagen, ``Evaluating multiple object tracking performance: The CLEAR MOT metrics,'' \emph{EURASIP J. Image Video Process.}, 2008.
 \bibitem{luiten2021hota} J.~Luiten \emph{et al.}, ``HOTA: A higher order metric for evaluating multi-object tracking,'' \emph{Int. J. Comput. Vis.}, 2021.
 \bibitem{naphade2021aicity} M.~Naphade \emph{et al.}, ``The 5th AI City Challenge,'' in \emph{Proc. CVPR Workshops}, 2021.
@@ -750,13 +772,6 @@ content as needed and takes full responsibility for the content of this paper.
 \bibitem{parshikov2026svmot} M.~Parshikov, M.~T.~Ha, I.~Zhizhin, A.~Leus, N.~Gershtein, V.~Laukhin, A.~Antipov and A.~Matalygin, ``SVMOT: Stationary vehicle multi-object tracking dataset,'' v1.0, Zenodo, 2026, doi:10.5281/zenodo.19468203.
 \bibitem{parshikov2026graphicon} M.~Parshikov \emph{et al.}, SVMOT dataset paper, in \emph{Proc. GraphiCon}, 2026, to appear. % UPDATE: title and pages when the proceedings are published
 \bibitem{lin2025roundabouthd} Y.~Lin, S.~Lockyer, M.~Sui, L.~Gan, F.~Stanek, M.~Zarbock, W.~Li, A.~Evans and N.~Zhang, ``RoundaboutHD: High-resolution real-world urban environment benchmark for multi-camera vehicle tracking,'' arXiv:2507.08729, 2025. Data: University of Bath, doi:10.15125/BATH-01574.
-\bibitem{arcsort} G.~K.~Adari, ``ARC-SORT: Adaptive, robust, compensated multi-object tracking with interacting multiple models,'' arXiv:2610.22306, 2026 (preprint).
-\bibitem{liu2020counting} Z.~Liu, W.~Zhang, X.~Gao, H.~Meng \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
-\bibitem{du2021giaotracker} Y.~Du \emph{et al.}, ``GIAOTracker: A comprehensive framework for MCMOT with global information and optimizing strategies in VisDrone 2021,'' arXiv:2202.11983, 2021.
-\bibitem{lee2024uncertaintytrack} C.~W.~Lee and S.~L.~Waslander, ``UncertaintyTrack: Exploiting detection and localization uncertainty in multi-object tracking,'' in \emph{Proc. IEEE ICRA}, 2024, arXiv:2402.12303.
-\bibitem{hashempoor2025fasttracker} H.~Hashempoor and Y.~D.~Hwang, ``FastTracker: Real-time and accurate visual tracking,'' arXiv:2508.14370, 2025 (preprint).
-\bibitem{kornfeld2024kalman} N.~Kornfeld, A.~Leich and M.~Roth, ``Kalman filtering aspects in camera and deep learning based tracking for traffic monitoring,'' in \emph{Proc. 27th Int. Conf. Information Fusion (FUSION)}, Venice, Italy, 2024, pp.~1--8, doi:10.23919/FUSION59988.2024.10706402.
-\bibitem{shelukhan2025stabletrack} M.~Shelukhan, T.~Mamedov and K.~Kvanchiani, ``StableTrack: Stabilizing multi-object tracking on low-frequency detections,'' arXiv:2511.20418, 2025 (preprint).
 \bibitem{ge2021yolox} Z.~Ge, S.~Liu, F.~Wang, Z.~Li and J.~Sun, ``YOLOX: Exceeding YOLO series in 2021,'' arXiv:2107.08430, 2021.
 \end{thebibliography}
 

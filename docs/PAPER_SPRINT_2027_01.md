@@ -291,13 +291,13 @@ This replaces the rest of the table above. The deadlines have not moved.
 | Date | Owner | Claude |
 |---|---|---|
 | **Sun 27 Dec** | | Number check and arXiv files (done) |
-| **Mon 28 Dec** | Read the paper once, without the list of objections, and note every doubt (about an hour) | Fix whatever arXiv's own kind of build shows |
-| **Tue 29 Dec** | Ask the friend about endorsing. Open the Lu et al. paper and share the PDF, if it opens | Answer each doubt from the records |
+| **Mon 28 Dec** | Read the paper once, without the list of objections, and note every doubt (about an hour) | RoundaboutHD counted again on its [corrected labels](ROUNDABOUTHD_CORRECTED_LABELS_PROTOCOL.md): no number changed. Layout pass, detector named, two references added (done) |
+| **Tue 29 Dec** | Open the Lu et al. paper and share the PDF, if it opens | Answer each doubt from the records |
 | **Wed 30 Dec** | Explain Tables II, V and VIII aloud, without notes | Add S5 to the paper, if Lu et al. has been read |
 | **Thu 31 Dec** | Midpoint: say the paper in one sentence. Start on [D1](#whose-words-the-paper-uses-decision-d1) | Partner-venue reading |
 | Fri 1 Jan | Light day | |
 | **Sat 2 – Sun 3 Jan** | Write the introduction and method, if Path 1 | Check numbers after each section |
-| **Mon 4 Jan** | Choose "Pre-registered" or "Frozen-rule" for the title. No answer on endorsement: ask the backup | Results frozen; final tables and figures |
+| **Mon 4 Jan** | Choose "Pre-registered" or "Frozen-rule" for the title | Results frozen; final tables and figures |
 | **Tue 5 Jan** | **Decide D1.** Write the results and limits, if Path 1 | Layout |
 | **Wed 6 Jan** | Discussion and conclusion; the abstract last | Full draft |
 | **Thu 7 Jan** | Send it to one outside reader. Apply the text rule below | Run both checks on the final text; make the upload folder |
@@ -307,10 +307,7 @@ From 9 January the dates in the table above stand.
 
 ## Dates that cannot slip
 
-- **The endorsement.** Asked for on 25 December. This is the biggest risk, because a
-  first-time author cannot submit without it, and people are away until about
-  6 January. No answer by 4 January: ask the backup endorser. A friend counts too, if
-  arXiv lists them as an endorser.
+- **The endorsement.** Received on 27 December: the owner can now submit to cs.CV.
 - **4 January: results frozen.** A study that is unfinished by then goes into a
   later version.
 - **8 January: submit.** arXiv's daily cut-off is 14:00 US Eastern time, which
