@@ -18,14 +18,14 @@ The manuscript is licensed under
 repository stays under the MIT license. The study's evidence and replay command
 are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 
-# Gate paper — eleventh draft
+# Gate paper — thirteenth draft
 
 *A Motion Gate Tuned for Pedestrians Loses Vehicles.* First draft
-2026-12-18, eleventh 2026-12-25, not submitted anywhere. Plan and timeline:
+2026-12-18, thirteenth 2026-12-28, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — six IEEE two-column pages of text, with the conclusion and
-  the references on a seventh (eleventh draft, with related work from the full texts). arXiv has no page limit;
+- `visiontrack-gate.tex` — seven IEEE two-column pages, with the last references on
+  an eighth (the thirteenth draft adds the wider gate limits). arXiv has no page limit;
   conference limits are usually six, so a conference version would need cuts.
   Lines marked
   `VERIFY` must be checked before posting, and `UPDATE` marks the GraphiCon

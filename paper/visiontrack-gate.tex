@@ -1,4 +1,4 @@
-% Twelfth draft (corrected RoundaboutHD labels, layout), 2026-12-28. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Thirteenth draft (wider limits, Lu et al. read), 2026-12-28. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -78,8 +78,10 @@ added through their own function (Section~\ref{sec:second}).
 errors to occur (Section~\ref{sec:clean}).
 \item A decomposition of the gate's refusals that suggests why it fails on
 vehicles (Section~\ref{sec:why}).
-\item A gate with a scaled shape allowance, which recovered 89\% of the loss
-on further SVMOT roads and 57\% on GRAM-RTM (Section~\ref{sec:fix}).
+\item Two repairs that keep the gate: a scaled shape allowance, which recovered
+89\% of the loss on further SVMOT roads and 57\% on GRAM-RTM
+(Section~\ref{sec:fix}), and wider limits, none of which beat gate off
+(Section~\ref{sec:width}).
 \item A test at lower frame rates, where the gate cost more until it was
 widened to match (Section~\ref{sec:rate}).
 \item Released code, per-sequence results and hashes for every run.
@@ -118,8 +120,13 @@ appearance matching, which brings in both the gate and a small motion cost, cut
 ID switches from 435 to 342 and raised IDF1 from 70.3 to 71.8. For vehicles, a 2020 AI City
 counting system raised the DeepSORT gate limit from 9.4877 to 50 and added a
 fixed term to the covariance, because vehicle speed changes sharply at
-intersections~\cite{liu2020counting}; it reports no comparison with the gate
-off. % Checked in the CVF PDF, 2026-12-20, Sec. 3 and 4.
+intersections~\cite{liu2020counting}. A 2021 system from an overlapping
+team~\cite{lu2021counting} keeps the gate and a similar added term, and calls a
+fixed limit hard to set for vehicles. Its stated worry is the opposite of ours:
+under sharp acceleration the distance can become too small. Neither paper
+reports a comparison with the gate off.
+% Liu et al.: checked in the CVF PDF, 2026-12-20, Sec. 3 and 4. Lu et al.: read in
+% full from the CVF PDF, 2026-12-28, Sec. 1, 2.2.3 and Table 2; no limit is stated.
 % FairMOT: Sec. 4.5.2, 5.3.5 and Table 7, arXiv v6 PDF, read 2026-12-25.
 GIAOTracker~\cite{du2021giaotracker} scales the noise with detection
 confidence on drone video. UncertaintyTrack~\cite{lee2024uncertaintytrack}
@@ -584,6 +591,49 @@ development only, changed no crossing.
 % Added 2026-12-24. Record: docs/SCALED_RATIO_EXTRA_SCENES_PROTOCOL.md and
 % experiments/scaled_ratio_extra_scenes_v1_result.json.
 
+\section{A wider limit}
+\label{sec:width}
+
+A simpler repair is to raise the limit. With the settings and reading rules
+frozen first, we ran three wider limits on the saved detections of
+RoundaboutHD's three test cameras and SVMOT's 25 sequences: 13.28 and 18.47,
+the 99\% and 99.9\% chi-square quantiles, and 50, the number used by Liu
+\emph{et al.}~\cite{liu2020counting}, without their added covariance term. The
+results at both ends were already known. We left out GRAM-RTM, which we use for
+testing only.
+
+\begin{table}[t]
+\centering
+\caption{Wider limits on RoundaboutHD (RHD, three cameras) and SVMOT (25
+sequences), 801 reference crossings: errors, crossings recovered of those that
+gate off gained, and pairings refused per 1,000 judged.}
+\label{tab:width}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Errors} & \multicolumn{3}{c}{Recovered} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Limit & Missed & False & RHD & SVMOT & Both & Refused \\
+\midrule
+9.4877 (usual) & 174 & 10 & 0 & 0 & 0 & 113.5 \\
+13.28 & 142 & 12 & 5 & 27 & 32 & 81.9 \\
+18.47 & 103 & 11 & 38 & 33 & 71 & 60.4 \\
+50 & 60 & 10 & 43 & 71 & 114 & 26.0 \\
+Gate off & 45 & 10 & 47 & 82 & 129 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each wider limit recovered more (Table~\ref{tab:width}), so much of the loss
+comes from how strict the usual limit is for vehicles. Even 50, which recovered
+88\%, missed 15 more crossings than gate off, and no limit made fewer errors in
+total. The two sets differ: 18.47 recovered 38 of 47 crossings on RoundaboutHD
+but 33 of 82 on SVMOT. On RoundaboutHD's development camera, kept out of these
+totals, 50 recovered 32 of 60. These runs describe a pattern on data used
+before, so we recommend no limit.
+% Added 2026-12-28. Record: docs/GATE_WIDTH_PROTOCOL.md and
+% experiments/gate_width_v1_result.json.
+
 \section{Lower frame rates}
 \label{sec:rate}
 
@@ -715,7 +765,8 @@ met the frozen decision rule in three. The gate cost crossings again in the
 authors' official ByteTrack code and with a much smaller detector, and on SVMOT
 it did so even with labelled boxes. It cost crossings at all nine sites.
 Scaling the gate's shape allowance recovered 89\% of the loss on further
-SVMOT roads but 57\% on GRAM-RTM. With SVMOT thinned to 15 and 10 frames a
+SVMOT roads but 57\% on GRAM-RTM. Raising its limit recovered more at every step
+on RoundaboutHD and SVMOT, but no limit beat gate off. With SVMOT thinned to 15 and 10 frames a
 second the gate cost more, because its limit is set per frame; widening it for
 the longer gap removed that growth but still did not beat gate off.
 Practitioners counting vehicles with a
@@ -758,6 +809,7 @@ content as needed and takes full responsibility for the content of this paper.
 \bibitem{nvidia2026nvtracker} NVIDIA, ``Gst-nvtracker,'' \emph{DeepStream Developer Guide}, version 9.2. Accessed: Dec. 25, 2026. [Online]. Available: \url{https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_plugin_gst-nvtracker.html}
 \bibitem{arcsort} G.~K.~Adari, ``ARC-SORT: Adaptive, robust, compensated multi-object tracking with interacting multiple models,'' arXiv:2610.22306, 2026 (preprint).
 \bibitem{liu2020counting} Z.~Liu, W.~Zhang, X.~Gao, H.~Meng \emph{et al.}, ``Robust movement-specific vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2020.
+\bibitem{lu2021counting} J.~Lu \emph{et al.}, ``Robust and online vehicle counting at crowded intersections,'' in \emph{Proc. CVPR Workshops}, 2021, pp.~4002--4008, doi:10.1109/CVPRW53098.2021.00451.
 \bibitem{du2021giaotracker} Y.~Du \emph{et al.}, ``GIAOTracker: A comprehensive framework for MCMOT with global information and optimizing strategies in VisDrone 2021,'' arXiv:2202.11983, 2021.
 \bibitem{lee2024uncertaintytrack} C.~W.~Lee and S.~L.~Waslander, ``UncertaintyTrack: Exploiting detection and localization uncertainty in multi-object tracking,'' in \emph{Proc. IEEE ICRA}, 2024, arXiv:2402.12303.
 \bibitem{shelukhan2025stabletrack} M.~Shelukhan, T.~Mamedov and K.~Kvanchiani, ``StableTrack: Stabilizing multi-object tracking on low-frequency detections,'' arXiv:2511.20418, 2025 (preprint).

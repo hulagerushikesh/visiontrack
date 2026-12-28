@@ -552,6 +552,50 @@ def record_claims() -> list[Claim]:
         _n(pool["candidate"]["errors"]),
     )
 
+    # Wider limits.
+    width = _load("gate_width_v1")
+    curve = {s: width["pooled"][s] for s in ("all", "roundabouthd", "svmot_test", "svmot_extra")}
+    fewest = curve["all"]["limits"]["no gate"]["errors"]
+    if min(v["errors"] for v in curve["all"]["limits"].values()) != fewest:
+        raise SystemExit("a wider limit now beats gate off")
+
+    def regained(limit: str) -> list[str]:
+        r = {s: c["limits"][limit]["recovered"] for s, c in curve.items()}
+        svmot_both = r["svmot_test"] + r["svmot_extra"]
+        return [_n(x) for x in (r["roundabouthd"], svmot_both, r["all"])]
+
+    add("wider limits, crossings", "gate_width_v1", _n(curve["all"]["reference"]))
+    for limit, row in curve["all"]["limits"].items():
+        judged = [] if limit == "no gate" else [_n(row["refused_per_1000"], 1)]
+        label = [] if limit == "no gate" else [limit]
+        add(
+            f"Table VIII, {limit}",
+            "gate_width_v1",
+            *label,
+            _n(row["fn"]),
+            _n(row["fp"]),
+            *regained(limit),
+            *judged,
+        )
+    widest = curve["all"]["limits"]["50"]
+    add(
+        "widest limit",
+        "gate_width_v1",
+        "50",
+        _pct(widest["recovered"], curve["all"]["gain"]),
+        _n(widest["fn"] - curve["all"]["limits"]["no gate"]["fn"]),
+    )
+    middle, whole = regained("18.47"), regained("no gate")
+    add("the two sets", "gate_width_v1", "18.47", middle[0], whole[0], middle[1], whole[1])
+    own = width["development_only"]["c002"]
+    add(
+        "development camera",
+        "gate_width_v1",
+        "50",
+        _n(own["limits"]["50"]["recovered"]),
+        _n(own["gain"]),
+    )
+
     # Lower frame rates.
     slow, wide = _load("frame_rate_v1"), _load("slow_video_gate_v1")
     full = slow["cost_at_full_rate"]
@@ -573,10 +617,10 @@ def record_claims() -> list[Claim]:
         _n(slow["by_rate"]["10"]["cost_per_100"]),
         _n(wide["views"]["wide"]["by_rate"]["10"]["cost_per_100"]),
     )
-    add("Table VIII, 30", "frame_rate_v1", "30", *right("30"), *[_n(full, 1)] * 3)
+    add("Table IX, 30", "frame_rate_v1", "30", *right("30"), *[_n(full, 1)] * 3)
     for r in ("15", "10"):
         add(
-            f"Table VIII, {r}",
+            f"Table IX, {r}",
             "frame-rate results",
             r,
             *right(r),
@@ -584,7 +628,7 @@ def record_claims() -> list[Claim]:
             widened("timed", r),
             widened("wide", r),
         )
-    add("Table VIII, 5", "frame_rate_v1", "5", *right("5"), usual["5"])
+    add("Table IX, 5", "frame_rate_v1", "5", *right("5"), usual["5"])
     add(
         "limits in seconds",
         "frame_rate_v1",
@@ -723,7 +767,9 @@ SETTINGS = (
     r"95% (?:range|chi-square)",
     r"exceeds 9\.4877, the 95% chi-square|same 9\.4877 limit|from 9\.4877 to 50 ",
     r"limit 7\.8147",
-    r"a 2020 AI City",
+    r"13\.28 and 18\.47, the 99% and 99\.9% chi-square",
+    r"and 50, the number used by",
+    r"a 2020 AI City|A 2021 system",
     r"In December 2026, after",
     r"about 30 web queries",
     r"at least 0\.5 are matched|from 0\.1 to 0\.5 can|score of 0\.6\.",
@@ -732,6 +778,7 @@ SETTINGS = (
     r"no more than 2 or 10%|more than 2 on|a 10% rise",
     r"at 40% and 60% of the frame height",
     r"(?:all|of the|SVMOT's|SVMOT,) 25 (?:SVMOT )?seq(?:uences|\.)",
+    r"\(25 sequences\)|refused per 1,000 judged",
     r"16 (?:further|supporting)|two of the 16 |the 16 SVMOT",
     r"Of 19 units, 14 improved",
     r"\$\\le\$2\)|RoundaboutHD \(0\)",

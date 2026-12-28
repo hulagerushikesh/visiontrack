@@ -256,5 +256,5 @@ association step and ID-switch scorer.
 
 No default, preset, earlier verdict or proposal. The paper may say that raising the
 limit recovers part of the loss, with the whole curve, and that even 50 leaves some.
-It waits for one source, [Lu et al.](PAPER_SPRINT_2027_01.md#new-reading-that-changes-the-paper),
-to be read first.
+It waited for one source, [Lu et al.](PAPER_SPRINT_2027_01.md#new-reading-that-changes-the-paper),
+which was read on 2026-12-28. The result is in the paper since the thirteenth draft.
