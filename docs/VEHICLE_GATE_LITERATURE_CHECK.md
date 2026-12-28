@@ -69,6 +69,21 @@ gate results are presented.
 - ARC-SORT, arXiv:2610.22306 (preprint, one author, no code).
 - Zhang et al., ByteTrack, and its official code.
 
+## Update, 2026-12-28
+
+**Lu et al. (AI City 2021) was read in full**, from the publisher's PDF. It is the
+follow-up to Liu et al., from an overlapping team.
+
+- It keeps the DeepSORT gate and adds the identity matrix to the denominator of the
+  distance. It states no limit.
+- It says a fixed limit is hard to set, because vehicle speed changes sharply at
+  junctions. **The worry is that the distance becomes too small**, so the gate would
+  let too much through. Ours is that it refuses too much.
+- Its comparison table covers two area rules only. It tests neither the gate nor the
+  added term.
+- The verdict does not change: still no test on image boxes that switches the gate off
+  for vehicles.
+
 ## Update, 2026-12-25
 
 - **One comparison was missed above.** FairMOT (IJCV 2021, Table 7) adds the Kalman

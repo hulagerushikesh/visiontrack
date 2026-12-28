@@ -75,14 +75,17 @@ rule, default, verdict or published number.
 - Vehicles near a traffic camera grow, shrink and change aspect ratio quickly.
 - The question: in a ByteTrack-style tracker, does turning the gate off change
   how many vehicle crossings are missed?
-- Five contributions:
+- Eight contributions:
   1. Four frozen tests. Each froze its line, matching rule and decision rule
      before its run. Three support gate off and one does not; all
      four are reported at equal weight.
-  2. A replication in the official ByteTrack code.
-  3. A labelled-box check with uniform and with original scores.
-  4. A decomposition of the gate's refusals.
-  5. Released code, per-sequence results and hashes; the datasets stay with
+  2. A repeat with a much smaller detector.
+  3. A replication in the official ByteTrack code.
+  4. A labelled-box check with uniform and with original scores.
+  5. A decomposition of the gate's refusals.
+  6. Two repairs that keep the gate: a scaled shape allowance, and wider limits.
+  7. A test at lower frame rates, with the gate as usual and widened to match.
+  8. Released code, per-sequence results and hashes; the datasets stay with
      their publishers.
 - Not claimed: that the gate should be removed from every tracker, or that
   VisionTrack ranks above any other tracker.
@@ -115,6 +118,13 @@ Source for the search and the gate papers:
   - reason given: vehicle speed changes sharply at intersections;
   - no comparison with the gate off. Checked in the CVF PDF, sections 3 and 4,
     on 2026-12-20.
+- **Lu et al., AI City 2021** [lu2021counting], from an overlapping team (read in full
+  2026-12-28):
+  - keeps the DeepSORT gate and a similar added term; states no limit;
+  - calls a fixed limit hard to set, because vehicle speed changes sharply;
+  - its worry is the *opposite* of ours: the distance can become too small when a
+    vehicle accelerates;
+  - no comparison with the gate off, and none of the added term by itself.
 - **GIAOTracker** [du2021giaotracker]: noise scaled by detection confidence, on
   drone video.
 - **UncertaintyTrack** [lee2024uncertaintytrack]: the detector's own
@@ -498,8 +508,8 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - **A minimum position allowance in pixels:** tried in development only; no
     crossing changed.
 - **Raising the limit recovers most of the loss, not all of it**
-  ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)). *Not in the paper yet: read
-  Lu et al. (AI City 2021) first.*
+  ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)). In the paper since the
+  thirteenth draft.
   - RoundaboutHD (3 cameras) and SVMOT (25 sequences), 801 crossings. Gate off
     gains 129.
   - Recovered at 13.28, 18.47 and 50: 32, 71 and **114** (25%, 55%, 88%).
@@ -577,8 +587,9 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
   - The ranges over sites were added after the results and rest on nine sites,
     so the size of the effect is known only roughly.
 - **Usual settings at lower frame rates.** The tracker's allowed error is set per frame,
-  as in DeepSORT and ByteTrack, and was not widened for slower video. That might remove
-  much of the extra loss, and it is untested. Thinned video is not a real slow camera.
+  as in DeepSORT and ByteTrack. Widening it to match removed the growth in the loss, but
+  both ways of widening were chosen after the first result. Thinned video is not a real
+  slow camera.
 - **Our own rules.** Fixed in advance, but not reviewed by anyone else.
 - **Post-hoc mechanism.** Section 7 explains results after the fact; it is not
   an independent test. The check from labels cannot tell which camera will lose

@@ -130,8 +130,8 @@ already on the laptop: **no download and no cost.**
   forecast is that 50 brings back 70–90%, so both the limit and the gate matter.
 - **Result 2026-12-25: both** ([result](GATE_WIDTH_PROTOCOL.md#result-2026-12-25)).
   Of 129 lost crossings, 13.28 brought back 32, 18.47 brought back 71 and 50 brought
-  back 114. No limit beat having no gate (70 errors at best, against 55). It enters
-  the paper after Lu et al. has been read.
+  back 114. No limit beat having no gate (70 errors at best, against 55). In the paper
+  since the thirteenth draft.
 
 ### S6. Lower frame rates (should do)
 
@@ -195,9 +195,9 @@ Found on 2026-12-23. Each source is read again in full before it is cited.
   closest work to S6.
 - **[Lu et al. (AI City 2021)](https://openaccess.thecvf.com/content/CVPR2021W/AICity/papers/Lu_Robust_and_Online_Vehicle_Counting_at_Crowded_Intersections_CVPRW_2021_paper.pdf)**
   count vehicles at crowded intersections. A search summary on 2026-12-25 says they
-  find a fixed gate limit hard to set for vehicles. **The paper itself has not been
-  read yet,** because the site refused our reader. Read it before S5 goes into the
-  paper.
+  find a fixed gate limit hard to set for vehicles. *Read in full on 2026-12-28, from the
+  owner's copy.* It does say so, but for the opposite reason: it fears the gate lets too
+  much through. It never tests the gate. In the paper since the thirteenth draft.
 - **Who still uses the gate.** The original
   [DeepSORT](https://github.com/nwojke/deep_sort) and
   [FairMOT](https://github.com/ifzhang/FairMOT) code apply it by default. A
@@ -292,8 +292,8 @@ This replaces the rest of the table above. The deadlines have not moved.
 |---|---|---|
 | **Sun 27 Dec** | | Number check and arXiv files (done) |
 | **Mon 28 Dec** | Read the paper once, without the list of objections, and note every doubt (about an hour) | RoundaboutHD counted again on its [corrected labels](ROUNDABOUTHD_CORRECTED_LABELS_PROTOCOL.md): no number changed. Layout pass, detector named, two references added (done) |
-| **Tue 29 Dec** | Open the Lu et al. paper and share the PDF, if it opens | Answer each doubt from the records |
-| **Wed 30 Dec** | Explain Tables II, V and VIII aloud, without notes | Add S5 to the paper, if Lu et al. has been read |
+| **Tue 29 Dec** | Carry on reading, and share the doubts so far | Answer each doubt from the records |
+| **Wed 30 Dec** | Explain Tables II, V, VIII and IX aloud, without notes | S5 added to the paper (done 28 December, two days early) |
 | **Thu 31 Dec** | Midpoint: say the paper in one sentence. Start on [D1](#whose-words-the-paper-uses-decision-d1) | Partner-venue reading |
 | Fri 1 Jan | Light day | |
 | **Sat 2 – Sun 3 Jan** | Write the introduction and method, if Path 1 | Check numbers after each section |
