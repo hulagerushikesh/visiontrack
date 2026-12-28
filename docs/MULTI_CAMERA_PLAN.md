@@ -97,7 +97,8 @@ paper goes there, its last checks take priority over stage 3.
 Stage 1 can be done in pieces before 14 January, because it needs no video, no heavy
 run and no result. In this order:
 
-1. Write the multi-camera score and test it on made-up vehicles.
+1. Write the multi-camera score and test it on made-up vehicles. **Done 28 December:**
+   [how it works](MULTI_CAMERA_SCORE.md).
 2. Compare it with the authors' script on the same made-up cases.
 3. Write down which data may be used to develop what.
 
