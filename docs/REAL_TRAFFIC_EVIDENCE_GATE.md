@@ -138,6 +138,10 @@ paraphrase.
 | Development/evaluation split | None. The authors recommend using the whole dataset as a test set. | No tuning on RoundaboutHD. Any comparison is frozen from earlier development evidence before the first run. A slice used for a label audit is declared development and excluded from the reported test. |
 | Version and format | The Bath archive and the Hugging Face copy are both the latest version. Single-camera rows are `frame_id obj_id xmin ymin xmax ymax`. | Six columns, corner coordinates. The toolkit's seven-column reader is not the released convention. |
 
+**Update, 28 December 2026.** The authors released corrected labels on 11 December, so
+the version above is no longer the latest. The gate test was counted again on them and
+[no number changed](ROUNDABOUTHD_CORRECTED_LABELS_PROTOCOL.md).
+
 **Integrity check, same day, metadata only.** Both hosts report the same
 archive size, 8,075,314,494 bytes. The final 1 MiB of the two copies is
 byte-identical. Hugging Face publishes a full-file SHA-256

@@ -170,7 +170,7 @@ Source for the search and the gate papers:
 | GRAM-RTM motorway, 2 seq. | 16,910 | YOLOX-X | sequence | [GRAM-RTM protocol](GRAM_RTM_TEST_PROTOCOL.md) |
 | GRAM-RTM Urban1 | 23,435 | YOLOX-X | block of frames | [Urban1 protocol](GRAM_RTM_URBAN1_TEST_PROTOCOL.md) |
 | SVMOT, 2 scenes, 9 seq. | 8,250 | YOLOX-X | sequence | [SVMOT protocol](SVMOT_GATE_TEST_PROTOCOL.md) |
-| RoundaboutHD, 3 cameras | 27,000 | supplied | camera | [real-traffic evidence gate](REAL_TRAFFIC_EVIDENCE_GATE.md) |
+| RoundaboutHD, 3 cameras | 27,000 | YOLOv12x, supplied | camera | [real-traffic evidence gate](REAL_TRAFFIC_EVIDENCE_GATE.md) |
 
 The motorway figure is M-30 (7,520 frames) plus M-30-HD (9,390). RoundaboutHD
 is three cameras of 9,000 frames each.
@@ -205,8 +205,11 @@ Source: the four test protocols above, and the
   - GRAM-RTM and SVMOT: one pinned YOLOX-X [ge2021yolox] at 640-pixel input,
     confidence floor 0.1, the four COCO vehicle classes.
   - RoundaboutHD: the archive's own raw detector output for every frame, used
-    unchanged (scores from 0.30, about 21 boxes per frame); detector
-    undocumented by the publisher.
+    unchanged (scores from 0.30, about 21 boxes per frame). The dataset's
+    README names the detector as YOLOv12x (added 2026-12-28).
+  - RoundaboutHD's labels were corrected by the publisher on 2026-12-11. Every
+    count was repeated on them and none changed
+    ([record](ROUNDABOUTHD_CORRECTED_LABELS_PROTOCOL.md)).
   - RoundaboutHD's labels were made by correcting detector proposals, so the
     detections and the reference may share box errors. This affects both
     variants equally.
