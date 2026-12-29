@@ -68,7 +68,7 @@ rule, default, verdict or published number.
 - SORT [bewley2016sort] predicts each track with a Kalman filter.
 - DeepSORT [wojke2017deepsort] added the gate. It forbids a pairing when the
   squared Mahalanobis distance exceeds the 95% chi-square quantile. Trackers
-  built on its code can inherit it, as VisionTrack did.
+  that follow its design can inherit it, as VisionTrack did.
 - ByteTrack [zhang2022bytetrack] associates by box overlap (IoU) alone.
 - The noise settings come from pedestrian benchmarks such as MOT16
   [milan2016mot16], where boxes are upright and change shape slowly.
@@ -192,6 +192,9 @@ Source: the four test protocols above, and the
 
 - **Tracker:**
   - VisionTrack, open source, ByteTrack-style.
+  - Built from first principles in Python with NumPy, to understand each part:
+    its own Kalman filter, Hungarian assignment and two-stage association, with
+    no tracking library. The filter follows DeepSORT's design, not its code.
   - Constant-velocity Kalman filter over centre (x, y), aspect ratio a and
     height h, as in DeepSORT.
   - First stage: detections scoring 0.5 or more are matched by IoU and through

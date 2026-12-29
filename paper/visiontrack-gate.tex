@@ -63,8 +63,8 @@ than to keep each vehicle's track alive across the line.
 Trackers in the SORT family~\cite{bewley2016sort} predict each track with a
 Kalman filter. DeepSORT~\cite{wojke2017deepsort} added a gate that forbids a
 pairing when the squared Mahalanobis distance between a detection and the
-predicted track exceeds the 95\% chi-square quantile, and trackers built on
-its code can inherit the gate, as ours did. ByteTrack~\cite{zhang2022bytetrack}, in contrast,
+predicted track exceeds the 95\% chi-square quantile, and trackers that
+follow its design can inherit the gate, as ours did. ByteTrack~\cite{zhang2022bytetrack}, in contrast,
 associates by box overlap (IoU) alone. The gate's noise settings come from
 trackers developed on pedestrian benchmarks such as MOT16~\cite{milan2016mot16},
 where boxes are upright and change shape slowly. Vehicles near a traffic camera grow, shrink
@@ -196,8 +196,10 @@ RoundaboutHD, 3 cameras & 27,000 & YOLOv12x & camera \\
 \section{Method}
 \label{sec:method}
 
-\textbf{Tracker.} VisionTrack is an open-source ByteTrack-style tracker. Each
-track has a constant-velocity Kalman filter over centre $(x, y)$, aspect ratio
+\textbf{Tracker.} VisionTrack is an open-source ByteTrack-style tracker, built
+from first principles in Python with NumPy to understand each part: the Kalman
+filter, the Hungarian assignment and the two-stage association are its own
+implementations, not calls to a tracking library. Each track has a constant-velocity Kalman filter over centre $(x, y)$, aspect ratio
 $a$ and height $h$, as in DeepSORT. Detections scoring at least 0.5 are matched
 first, by IoU and through the motion gate; detections from 0.1 to 0.5 can then
 continue a confirmed track by IoU alone, without the gate; a new track needs a
