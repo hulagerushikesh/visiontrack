@@ -1,6 +1,7 @@
 """Draw the paper's missed-crossings figure from the saved result files.
 
-Writes docs/figures/gate-missed-by-test.png. Every number is read from a
+Writes docs/figures/gate-missed-by-test.png for the site and the same picture as
+a .pdf for the paper, where the text stays sharp at any zoom. Every number is read from a
 committed result file or, for the two tests whose runners print rather than
 save totals, copied from the frozen protocol's result table (named below).
 """
@@ -13,6 +14,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["pdf.fonttype"] = 42  # TrueType text; arXiv advises against Type 3
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,6 +81,7 @@ def main() -> None:
     ax.legend(frameon=False, fontsize=8, ncol=3, loc="lower center", bbox_to_anchor=(0.5, 1.0))
     fig.tight_layout()
     fig.savefig(OUT, dpi=200)
+    fig.savefig(OUT.with_suffix(".pdf"), metadata={"CreationDate": None})
     for name, ref, m in data:
         print(name.replace("\n", " "), ref, m)
 

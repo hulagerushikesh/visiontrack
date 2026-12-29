@@ -68,7 +68,7 @@ rule, default, verdict or published number.
 - SORT [bewley2016sort] predicts each track with a Kalman filter.
 - DeepSORT [wojke2017deepsort] added the gate. It forbids a pairing when the
   squared Mahalanobis distance exceeds the 95% chi-square quantile. Trackers
-  built on its code can inherit it, as VisionTrack did.
+  that follow its design can inherit it, as VisionTrack did.
 - ByteTrack [zhang2022bytetrack] associates by box overlap (IoU) alone.
 - The noise settings come from pedestrian benchmarks such as MOT16
   [milan2016mot16], where boxes are upright and change shape slowly.
@@ -192,6 +192,9 @@ Source: the four test protocols above, and the
 
 - **Tracker:**
   - VisionTrack, open source, ByteTrack-style.
+  - Built from first principles in Python with NumPy, to understand each part:
+    its own Kalman filter, Hungarian assignment and two-stage association, with
+    no tracking library. The filter follows DeepSORT's design, not its code.
   - Constant-velocity Kalman filter over centre (x, y), aspect ratio a and
     height h, as in DeepSORT.
   - First stage: detections scoring 0.5 or more are matched by IoU and through
@@ -608,9 +611,9 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
 ## Reproducibility and acknowledgment under Path 1
 
 - **Reproducibility:** where the code, frozen protocols, per-sequence results
-  and hashes live; that datasets come from their publishers; and the existing
-  line on developing the code with an AI coding assistant (Claude, Anthropic).
-- **Acknowledgment:** the declaration then covers only:
+  and hashes live; and that datasets come from their publishers.
+- **Acknowledgment:** the paper's only AI statement. It then covers only:
+  - AI use for developing the code;
   - AI use for checking numbers against the released outputs;
   - light grammar and spelling editing, which ITSC allows.
   - It no longer says the text was drafted by AI.

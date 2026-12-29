@@ -101,6 +101,10 @@ edited the content and takes full responsibility. It names the system and says
 which sections and how much, as IEEE requires. arXiv requires such use to be
 reported and forbids listing AI as an author.
 
+On **2026-12-29** the owner asked for one statement in one place. The line on code
+moved from Reproducibility into the Acknowledgment, which now covers the code, the
+text and the number checks. The facts are the same.
+
 ### Owner decision D1, by 2027-01-05
 
 | | Path 1: the owner rewrites | Path 2: keep the AI-drafted text |

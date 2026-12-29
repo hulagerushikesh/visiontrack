@@ -1,6 +1,7 @@
 """Draw the paper's Fig. 2 (missed crossings by vehicle size and speed) at column width.
 
-Writes docs/figures/gate-miss-by-size.png from the committed result file. The
+Writes docs/figures/gate-miss-by-size.png and, for the paper, the same picture as a
+.pdf, where the text stays sharp at any zoom. Reads the committed result file. The
 wider picture in docs/GATE_MISS_EXPLANATION.md shows the same points; its text is
 too small to read once it is shrunk to one column.
 """
@@ -13,6 +14,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["pdf.fonttype"] = 42  # TrueType text; arXiv advises against Type 3
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
@@ -79,6 +81,7 @@ def main() -> None:
     )
     fig.tight_layout(rect=(0, 0.14, 1, 1), pad=0.5, w_pad=0.8)
     fig.savefig(OUT, dpi=300)
+    fig.savefig(OUT.with_suffix(".pdf"), metadata={"CreationDate": None})
 
 
 if __name__ == "__main__":
