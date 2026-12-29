@@ -608,9 +608,9 @@ Source: [gate miss explanation](GATE_MISS_EXPLANATION.md).
 ## Reproducibility and acknowledgment under Path 1
 
 - **Reproducibility:** where the code, frozen protocols, per-sequence results
-  and hashes live; that datasets come from their publishers; and the existing
-  line on developing the code with an AI coding assistant (Claude, Anthropic).
-- **Acknowledgment:** the declaration then covers only:
+  and hashes live; and that datasets come from their publishers.
+- **Acknowledgment:** the paper's only AI statement. It then covers only:
+  - AI use for developing the code;
   - AI use for checking numbers against the released outputs;
   - light grammar and spelling editing, which ITSC allows.
   - It no longer says the text was drafted by AI.

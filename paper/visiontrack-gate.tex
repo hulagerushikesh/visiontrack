@@ -1,4 +1,4 @@
-% Thirteenth draft (wider limits, Lu et al. read), 2026-12-28. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
+% Fourteenth draft (one AI statement, sharper abstract and figures), 2026-12-29. Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
 % Items marked VERIFY must be checked before posting; UPDATE marks a citation
 % that waits on a publisher.
 \documentclass[conference]{IEEEtran}
@@ -8,6 +8,13 @@
 \usepackage{url}
 \usepackage{balance}
 \usepackage[hidelinks]{hyperref}
+\usepackage{etoolbox}
+% IEEEtran sets the whole abstract in small bold type, which looks smudged on a
+% screen. Keep the word "Abstract" bold and set its text in regular weight.
+\makeatletter
+\patchcmd{\abstract}{\@IEEEgobbleleadPARNLSP}{\mdseries\@IEEEgobbleleadPARNLSP}{}{%
+  \PackageError{visiontrack-gate}{abstract weight not changed}{}}
+\makeatother
 \graphicspath{{../docs/figures/}}
 
 \begin{document}
@@ -267,7 +274,7 @@ shows missed crossings as a share of the reference for every variant.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.75\textwidth]{gate-missed-by-test.png}
+\includegraphics[width=0.75\textwidth]{gate-missed-by-test.pdf}
 \caption{Missed crossings as a percentage of reference crossings (count in
 brackets). Left of the dashed line: the four frozen tests. Right: the SVMOT
 extra scenes and the labelled-box check, reported as supporting evidence only.
@@ -523,7 +530,7 @@ splits exactly into position, aspect-ratio and height parts.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\columnwidth]{gate-miss-by-size.png}
+\includegraphics[width=\columnwidth]{gate-miss-by-size.pdf}
 \caption{Crossings missed by the gate-on tracker on the GRAM-RTM motorway
 pair (left) and the two SVMOT test scenes (right), by box height and speed.
 Colour and shape show the largest part of the gate's refusal on that vehicle;
@@ -777,21 +784,17 @@ by appearance, remain open.
 
 \section*{Reproducibility}
 Code, frozen protocols, per-sequence results and output hashes are at
-\url{https://github.com/hulagerushikesh/visiontrack}. The author developed this
-code using an AI coding assistant (Claude, Anthropic). Datasets must be
+\url{https://github.com/hulagerushikesh/visiontrack}. Datasets must be
 obtained from their publishers under their own terms.
 
 \section*{Acknowledgment}
-% Reworded 2026-12-22 into Elsevier's standard AI declaration form, placed in
-% the Acknowledgment as IEEE requires (system named, sections and level of use
-% stated). Code use is stated under Reproducibility, as Elsevier asks for code.
-% Facts unchanged from the 2026-12-21 correction: the text of this draft was
-% written with the assistant from the project's records, and the numbers were
-% checked against the result files by the assistant. Revisit after decision D1
+% The paper's only AI statement, where IEEE asks for it (system named, sections
+% and level of use stated). It covers code, text and number checks; the line on
+% code moved here from Reproducibility on 2026-12-29. Revisit after decision D1
 % (docs/PLAN_JANUARY_2027.md).
-During the preparation of this work, the author used Claude (Anthropic) to
-draft the text of all sections and to check the reported numbers against the
-released outputs. After using this tool, the author reviewed and edited the
+During the preparation of this work, the author used Claude (Anthropic), an AI
+assistant, to develop the code, to draft the text of all sections and to check
+the reported numbers against the released outputs. After using this tool, the author reviewed and edited the
 content as needed and takes full responsibility for the content of this paper.
 
 \bibliographystyle{IEEEtran}
