@@ -106,8 +106,10 @@ run and no result. In this order:
    [the data rules](MULTI_CAMERA_DATA_RULES.md).
 
 Stage 2 has also begun. **Done 29 December:** the [simple matcher](MULTI_CAMERA_MATCHER.md),
-tested on made-up roads, and the rules for choosing its settings. Next come the
-Synthehicle labels for towns 1 to 5 (44 MB), which need the owner's yes.
+tested on made-up roads, and the rules for choosing its settings. The same day the owner
+approved the Synthehicle labels for towns 1 to 5 (44 MB), and the matcher was tried on
+them: [no better than not matching](MULTI_CAMERA_MATCHER.md#result-on-towns-1-to-5). Its
+weak step is finding which cameras are joined by a road. One better version comes next.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the

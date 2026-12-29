@@ -80,7 +80,8 @@ We searched this project's pages and the local research folders on 28 December.
 
 ## The files stage 2 would need
 
-Nothing below has been downloaded. Each one needs the owner's yes.
+Each one needs the owner's yes. *(The first was approved and downloaded on 29 December;
+see the note at the end. The second has not been downloaded.)*
 
 | File | Size | Terms |
 |---|---|---|
@@ -115,3 +116,20 @@ the owner decides to.
   know that the gate loses vehicles.
 - **There is one real test place.** Whatever stage 3 shows, it describes four cameras
   on one road for ten minutes.
+
+## Notes added later
+
+**29 December 2026.** The owner approved the labels for towns 1 to 5. We downloaded 104
+files (44 MB, version `e686f58` of the authors' page), and every checksum matched. What the
+files show:
+
+- IDs are shared between the cameras of one recording, and frames run from 1 to 1,800.
+- They hold vehicles only.
+- The four recordings of a town hold different traffic, so all four are used.
+- **Some cameras do overlap in time.** A few vehicles are still in one camera when they
+  enter the next: at most 1 per recording in town 1, but up to 46 in town 5. The matcher
+  cannot join those.
+- Some vehicles leave a camera and come back later. Their boxes keep one ID, so they count
+  as one long track, as the rules say.
+
+No rule on this page was changed.

@@ -1,0 +1,192 @@
+[
+ {
+  "town": 1,
+  "nothing": 0.7520805964491641,
+  "real_trips": 616,
+  "known_roads": [
+   {
+    "use_sides": false,
+    "blur_seconds": 1.0,
+    "score": 0.7738917620941977,
+    "pairs": 243,
+    "right_pairs": 155
+   },
+   {
+    "use_sides": false,
+    "blur_seconds": 2.0,
+    "score": 0.7557767377141436,
+    "pairs": 144,
+    "right_pairs": 97
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 1.0,
+    "score": 0.856459774845691,
+    "pairs": 388,
+    "right_pairs": 282
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 2.0,
+    "score": 0.8560128055520395,
+    "pairs": 371,
+    "right_pairs": 277
+   }
+  ],
+  "roads_found_by_matcher": 29,
+  "busy_real_roads": 17,
+  "busy_real_roads_found": 7
+ },
+ {
+  "town": 2,
+  "nothing": 0.6404206582057482,
+  "real_trips": 450,
+  "known_roads": [
+   {
+    "use_sides": false,
+    "blur_seconds": 1.0,
+    "score": 0.6518193550804505,
+    "pairs": 84,
+    "right_pairs": 33
+   },
+   {
+    "use_sides": false,
+    "blur_seconds": 2.0,
+    "score": 0.6404206582057482,
+    "pairs": 0,
+    "right_pairs": 0
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 1.0,
+    "score": 0.7672937824194934,
+    "pairs": 370,
+    "right_pairs": 240
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 2.0,
+    "score": 0.7380518739082764,
+    "pairs": 341,
+    "right_pairs": 209
+   }
+  ],
+  "roads_found_by_matcher": 5,
+  "busy_real_roads": 20,
+  "busy_real_roads_found": 2
+ },
+ {
+  "town": 3,
+  "nothing": 0.7759378242908417,
+  "real_trips": 503,
+  "known_roads": [
+   {
+    "use_sides": false,
+    "blur_seconds": 1.0,
+    "score": 0.7759378242908417,
+    "pairs": 0,
+    "right_pairs": 0
+   },
+   {
+    "use_sides": false,
+    "blur_seconds": 2.0,
+    "score": 0.7759378242908417,
+    "pairs": 0,
+    "right_pairs": 0
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 1.0,
+    "score": 0.8130501493938849,
+    "pairs": 269,
+    "right_pairs": 142
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 2.0,
+    "score": 0.8025390475558735,
+    "pairs": 191,
+    "right_pairs": 90
+   }
+  ],
+  "roads_found_by_matcher": 17,
+  "busy_real_roads": 20,
+  "busy_real_roads_found": 5
+ },
+ {
+  "town": 4,
+  "nothing": 0.6127334007588793,
+  "real_trips": 1702,
+  "known_roads": [
+   {
+    "use_sides": false,
+    "blur_seconds": 1.0,
+    "score": 0.631890548829918,
+    "pairs": 1030,
+    "right_pairs": 346
+   },
+   {
+    "use_sides": false,
+    "blur_seconds": 2.0,
+    "score": 0.6238339478220382,
+    "pairs": 593,
+    "right_pairs": 199
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 1.0,
+    "score": 0.7388231579588993,
+    "pairs": 1567,
+    "right_pairs": 859
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 2.0,
+    "score": 0.7351167678956153,
+    "pairs": 1540,
+    "right_pairs": 867
+   }
+  ],
+  "roads_found_by_matcher": 83,
+  "busy_real_roads": 15,
+  "busy_real_roads_found": 11
+ },
+ {
+  "town": 5,
+  "nothing": 0.6713465825297154,
+  "real_trips": 481,
+  "known_roads": [
+   {
+    "use_sides": false,
+    "blur_seconds": 1.0,
+    "score": 0.6713465825297154,
+    "pairs": 0,
+    "right_pairs": 0
+   },
+   {
+    "use_sides": false,
+    "blur_seconds": 2.0,
+    "score": 0.6713465825297154,
+    "pairs": 0,
+    "right_pairs": 0
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 1.0,
+    "score": 0.7457446076105904,
+    "pairs": 247,
+    "right_pairs": 149
+   },
+   {
+    "use_sides": true,
+    "blur_seconds": 2.0,
+    "score": 0.7349099215542666,
+    "pairs": 229,
+    "right_pairs": 133
+   }
+  ],
+  "roads_found_by_matcher": 53,
+  "busy_real_roads": 20,
+  "busy_real_roads_found": 8
+ }
+]

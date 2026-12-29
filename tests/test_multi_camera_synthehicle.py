@@ -2,6 +2,7 @@
 import numpy as np
 import pytest
 
+from experiments.multi_camera_known_roads import match_with_known_roads, real_trips
 from experiments.multi_camera_match import Settings, match, random_pairs, shared_ids
 from experiments.multi_camera_score import score
 from experiments.multi_camera_synthehicle import (
@@ -81,3 +82,22 @@ def test_the_grid_is_the_one_in_the_rules():
     assert len(GRID) == 24
     assert GRID[0] == Settings(max_travel=30.0, widths=(2.0, 4.0, 8.0), use_sides=False)
     assert {s.false_link_chance for s in GRID} == {0.01}
+
+
+def test_known_roads_match_a_simple_road_well():
+    recordings = []
+    for seed in range(8):
+        rows, _ = made_up_road(seed=seed, gap=20, spread=1.0, seconds=179)
+        rows[:, 2] += 1
+        recordings.append(Recording(rows, seed))
+    made = right = 0
+    for recording in recordings:
+        others = [other for other in recordings if other is not recording]
+        pairs = match_with_known_roads(recording, others, sides=True, blur=1.0)
+        trips = real_trips(recording, recording.tracks[True])
+        assert recording.right(trips) == len(trips)
+        assert recording.idf1(pairs) > recording.idf1([])
+        made += len(pairs)
+        right += recording.right(pairs)
+    assert made > 40
+    assert right > 0.8 * made  # the matcher itself reached 90% on ten-minute roads like these
