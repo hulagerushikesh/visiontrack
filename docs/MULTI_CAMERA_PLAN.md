@@ -62,9 +62,10 @@ that repairs tracks, and we would say so.
 1. **The paper comes first.** Its step for the day is finished before anything
    here starts. Until it is on arXiv and the LinkedIn post is up (13 January), only
    [stage 1](#starting-early) may use spare time. *(The owner allowed an early start
-   on 28 December. The first version of this rule allowed none.)*
-2. **Nothing merges to `main`** from this branch before then. The paper's text,
-   numbers and checks live on `main` only.
+   on 28 December. The first version of this rule allowed none.)* *(On 29 December, with
+   stage 1 finished, the owner allowed stage 2 to start as well, on this branch only.)*
+2. **Nothing merges to `main`** from this branch before then, unless the paper itself
+   needs it. The paper's text, numbers and checks live on `main` only.
 3. **No multi-camera claim enters the gate paper.** That paper is about one
    camera at a time.
 4. **If the paper slips, this slips by the same number of days.**
@@ -103,6 +104,10 @@ run and no result. In this order:
    [same counts in all 61 scenes](MULTI_CAMERA_SCORE.md#compared-with-the-authors-script).
 3. Write down which data may be used to develop what. **Done 28 December:**
    [the data rules](MULTI_CAMERA_DATA_RULES.md).
+
+Stage 2 has also begun. **Done 29 December:** the [simple matcher](MULTI_CAMERA_MATCHER.md),
+tested on made-up roads, and the rules for choosing its settings. Next come the
+Synthehicle labels for towns 1 to 5 (44 MB), which need the owner's yes.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the
