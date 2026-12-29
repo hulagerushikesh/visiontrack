@@ -178,3 +178,8 @@ either, go to appearance.
 
 Synthehicle is computer-made traffic and these tracks are perfect. The result says nothing
 yet about real roads, RoundaboutHD or the motion gate.
+
+## Notes added later
+
+**29 December, night.** The owner chose one more try at finding the roads. Its rules are on
+[their own page](MULTI_CAMERA_ROADS.md), written before it ran.

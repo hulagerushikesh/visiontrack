@@ -1,0 +1,80 @@
+{
+ "half the junctions watched, light traffic": {
+  "nothing": {
+   "score": 0.7646131229990168,
+   "pairs": 0,
+   "right": 0,
+   "roads": 0,
+   "busy_found": 0,
+   "busy": 138
+  },
+  "first": {
+   "score": 0.8534918155540373,
+   "pairs": 1044,
+   "right": 916,
+   "roads": 75,
+   "busy_found": 69,
+   "busy": 138
+  },
+  "joint": {
+   "score": 0.8698149326924565,
+   "pairs": 1102,
+   "right": 1013,
+   "roads": 72,
+   "busy_found": 71,
+   "busy": 138
+  }
+ },
+ "half the junctions watched, busier": {
+  "nothing": {
+   "score": 0.7453752399166559,
+   "pairs": 0,
+   "right": 0,
+   "roads": 0,
+   "busy_found": 0,
+   "busy": 178
+  },
+  "first": {
+   "score": 0.8407713590835506,
+   "pairs": 3405,
+   "right": 2303,
+   "roads": 166,
+   "busy_found": 92,
+   "busy": 178
+  },
+  "joint": {
+   "score": 0.8646794290153181,
+   "pairs": 3066,
+   "right": 2505,
+   "roads": 100,
+   "busy_found": 92,
+   "busy": 178
+  }
+ },
+ "a quarter of the junctions watched, busy": {
+  "nothing": {
+   "score": 0.8416729870831454,
+   "pairs": 0,
+   "right": 0,
+   "roads": 0,
+   "busy_found": 0,
+   "busy": 122
+  },
+  "first": {
+   "score": 0.8651402708061916,
+   "pairs": 1777,
+   "right": 888,
+   "roads": 82,
+   "busy_found": 39,
+   "busy": 122
+  },
+  "joint": {
+   "score": 0.8862553735267253,
+   "pairs": 1310,
+   "right": 933,
+   "roads": 46,
+   "busy_found": 39,
+   "busy": 122
+  }
+ }
+}
