@@ -1,5 +1,8 @@
 # One more try at finding the roads
 
+**Status, 29 December, night:** it **helps, but not enough**. See the
+[result](#result-on-towns-1-to-5). Appearance comes next.
+
 Written 2026-12-29, before this version was run on any Synthehicle town. It follows the
 [first matcher](MULTI_CAMERA_MATCHER.md), which did no better than not matching. The owner
 chose this try over going straight to appearance.
@@ -91,3 +94,45 @@ about 30%.
 
 **Reported either way:** every setting, every town, right and wrong pairs, and how many of the
 busy real roads were found.
+
+## Result on towns 1 to 5
+
+Added 2026-12-29, after the one run. Code: `experiments/multi_camera_joint_synthehicle.py`.
+Every setting and town: `experiments/multi_camera_joint_v1_result.json`.
+
+**It helps, but not enough.** It scored 71.8% on average, against 69.1% for no matching and
+68.4% for blind matching. Each town is scored with the setting chosen on the other four.
+
+| Town | New version | No matching | Blind | Distance to perfect closed |
+|---|---|---|---|---|
+| 1 | 79.0% | 75.2% | 73.0% | 15% |
+| 2 | 66.1% | 64.0% | 63.9% | 6% |
+| 3 | 78.9% | 77.6% | 77.1% | 6% |
+| 4 | 66.4% | 61.3% | 61.1% | 13% |
+| 5 | 68.7% | 67.1% | 66.8% | 5% |
+| **Average** | **71.8%** | **69.1%** | **68.4%** | **9%** |
+
+- It beat both rivals in **all five towns**. The bar for the test towns also asked for a
+  quarter of the distance on average, and it closed 9%.
+- **Its pairs are mostly right:** 704 of 921, about three in four. The first matcher had 789
+  right of 3,108, about one in four.
+- **It stays silent too often.** The vehicles made 3,752 real trips between cameras. It kept 36
+  roads, and 22 of them are among the 92 busy real ones.
+- Four of the five towns chose 60 seconds and 1 second of smoothing. All eight settings
+  averaged between 70.8% and 71.9%.
+
+The first matcher, scored the same way, got 67.8%.
+
+### What follows
+
+By the rules above: this version is kept as the time part, **appearance is next**, and the
+labels of towns 6, 7 and 10 stay closed. There is no third try at the roads.
+
+Appearance needs videos and heavy runs, so the owner decides on both first. The videos of
+towns 1 to 5 are 104 files, about 5.6 GB together; only their listed sizes were looked up.
+
+### What this does not show
+
+These towns were already known to us, the traffic is computer-made and the tracks are
+perfect. The gain is small and has not been checked on towns we had not seen. It says nothing
+yet about real roads, RoundaboutHD or the motion gate.

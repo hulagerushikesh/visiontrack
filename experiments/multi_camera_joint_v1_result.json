@@ -1,0 +1,494 @@
+{
+ "grid": [
+  {
+   "max_travel": 30.0,
+   "blur": 1.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 30.0,
+   "blur": 2.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 60.0,
+   "blur": 1.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 60.0,
+   "blur": 2.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 90.0,
+   "blur": 1.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 90.0,
+   "blur": 2.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 120.0,
+   "blur": 1.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  },
+  {
+   "max_travel": 120.0,
+   "blur": 2.0,
+   "evidence": 4.0,
+   "sure": 0.3,
+   "rounds": 150,
+   "bin": 0.5
+  }
+ ],
+ "chosen": 2,
+ "verdict": "helps, but not enough",
+ "held_out": [
+  {
+   "town": 1,
+   "chosen": 2,
+   "nothing": 0.7520805964491641,
+   "matcher": 0.7903040638556474,
+   "blind": 0.7300804838534359,
+   "pairs": 221,
+   "right_pairs": 170,
+   "roads": 8,
+   "busy_real_roads_found": 5,
+   "distance_closed": 0.15417699001782884
+  },
+  {
+   "town": 2,
+   "chosen": 2,
+   "nothing": 0.6404206582057482,
+   "matcher": 0.6608579393796511,
+   "blind": 0.6388802577213193,
+   "pairs": 57,
+   "right_pairs": 50,
+   "roads": 2,
+   "busy_real_roads_found": 2,
+   "distance_closed": 0.05683663881223995
+  },
+  {
+   "town": 3,
+   "chosen": 2,
+   "nothing": 0.7759378242908417,
+   "matcher": 0.7887058303291032,
+   "blind": 0.7714811474774321,
+   "pairs": 74,
+   "right_pairs": 50,
+   "roads": 3,
+   "busy_real_roads_found": 2,
+   "distance_closed": 0.056984209841981284
+  },
+  {
+   "town": 4,
+   "chosen": 2,
+   "nothing": 0.6127334007588793,
+   "matcher": 0.6642362682938341,
+   "blind": 0.6109864647209855,
+   "pairs": 498,
+   "right_pairs": 397,
+   "roads": 15,
+   "busy_real_roads_found": 10,
+   "distance_closed": 0.13299072947648652
+  },
+  {
+   "town": 5,
+   "chosen": 6,
+   "nothing": 0.6713465825297154,
+   "matcher": 0.6870798136706361,
+   "blind": 0.6681898504796611,
+   "pairs": 71,
+   "right_pairs": 37,
+   "roads": 8,
+   "busy_real_roads_found": 3,
+   "distance_closed": 0.047871801431498155
+  }
+ ],
+ "towns": [
+  {
+   "town": 1,
+   "nothing": 0.7520805964491641,
+   "real_trips": 616,
+   "busy_real_roads": 17,
+   "settings": [
+    {
+     "matcher": 0.7885858962241309,
+     "blind": 0.7298909678434783,
+     "pairs": 214,
+     "right_pairs": 169,
+     "roads": 10,
+     "busy_real_roads_found": 4
+    },
+    {
+     "matcher": 0.792078394476806,
+     "blind": 0.734184704663439,
+     "pairs": 179,
+     "right_pairs": 153,
+     "roads": 6,
+     "busy_real_roads_found": 3
+    },
+    {
+     "matcher": 0.7903040638556474,
+     "blind": 0.7300804838534359,
+     "pairs": 221,
+     "right_pairs": 170,
+     "roads": 8,
+     "busy_real_roads_found": 5
+    },
+    {
+     "matcher": 0.7920087387852004,
+     "blind": 0.7362990686259625,
+     "pairs": 164,
+     "right_pairs": 153,
+     "roads": 6,
+     "busy_real_roads_found": 4
+    },
+    {
+     "matcher": 0.7903040638556474,
+     "blind": 0.7321604541663239,
+     "pairs": 221,
+     "right_pairs": 170,
+     "roads": 8,
+     "busy_real_roads_found": 5
+    },
+    {
+     "matcher": 0.7920087387852004,
+     "blind": 0.7371325587365567,
+     "pairs": 164,
+     "right_pairs": 153,
+     "roads": 6,
+     "busy_real_roads_found": 4
+    },
+    {
+     "matcher": 0.7903040638556474,
+     "blind": 0.7326973381259334,
+     "pairs": 221,
+     "right_pairs": 170,
+     "roads": 8,
+     "busy_real_roads_found": 5
+    },
+    {
+     "matcher": 0.7920087387852004,
+     "blind": 0.7387084977673288,
+     "pairs": 164,
+     "right_pairs": 153,
+     "roads": 6,
+     "busy_real_roads_found": 4
+    }
+   ]
+  },
+  {
+   "town": 2,
+   "nothing": 0.6404206582057482,
+   "real_trips": 450,
+   "busy_real_roads": 20,
+   "settings": [
+    {
+     "matcher": 0.6608579393796511,
+     "blind": 0.6387380585030444,
+     "pairs": 57,
+     "right_pairs": 50,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.6404206582057482,
+     "blind": 0.6404206582057483,
+     "pairs": 0,
+     "right_pairs": 0,
+     "roads": 0,
+     "busy_real_roads_found": 0
+    },
+    {
+     "matcher": 0.6608579393796511,
+     "blind": 0.6388802577213193,
+     "pairs": 57,
+     "right_pairs": 50,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.6404206582057482,
+     "blind": 0.6404206582057483,
+     "pairs": 0,
+     "right_pairs": 0,
+     "roads": 0,
+     "busy_real_roads_found": 0
+    },
+    {
+     "matcher": 0.6608579393796511,
+     "blind": 0.6386801720018461,
+     "pairs": 57,
+     "right_pairs": 50,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.6404206582057482,
+     "blind": 0.6404206582057483,
+     "pairs": 0,
+     "right_pairs": 0,
+     "roads": 0,
+     "busy_real_roads_found": 0
+    },
+    {
+     "matcher": 0.6608579393796511,
+     "blind": 0.63927699310631,
+     "pairs": 57,
+     "right_pairs": 50,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.6404206582057482,
+     "blind": 0.6404206582057483,
+     "pairs": 0,
+     "right_pairs": 0,
+     "roads": 0,
+     "busy_real_roads_found": 0
+    }
+   ]
+  },
+  {
+   "town": 3,
+   "nothing": 0.7759378242908417,
+   "real_trips": 503,
+   "busy_real_roads": 20,
+   "settings": [
+    {
+     "matcher": 0.7887058303291032,
+     "blind": 0.7713595929521526,
+     "pairs": 74,
+     "right_pairs": 50,
+     "roads": 3,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7885150391370028,
+     "blind": 0.7718994199044787,
+     "pairs": 59,
+     "right_pairs": 46,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7887058303291032,
+     "blind": 0.7714811474774321,
+     "pairs": 74,
+     "right_pairs": 50,
+     "roads": 3,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7885150391370028,
+     "blind": 0.7727110948802864,
+     "pairs": 59,
+     "right_pairs": 46,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7887058303291032,
+     "blind": 0.77139350860121,
+     "pairs": 74,
+     "right_pairs": 50,
+     "roads": 3,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7885150391370028,
+     "blind": 0.772888360958522,
+     "pairs": 59,
+     "right_pairs": 46,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7887058303291032,
+     "blind": 0.7716985120460496,
+     "pairs": 74,
+     "right_pairs": 50,
+     "roads": 3,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.7885150391370028,
+     "blind": 0.7724098106513493,
+     "pairs": 59,
+     "right_pairs": 46,
+     "roads": 2,
+     "busy_real_roads_found": 2
+    }
+   ]
+  },
+  {
+   "town": 4,
+   "nothing": 0.6127334007588793,
+   "real_trips": 1702,
+   "busy_real_roads": 15,
+   "settings": [
+    {
+     "matcher": 0.6650647003225167,
+     "blind": 0.6096709240867119,
+     "pairs": 496,
+     "right_pairs": 410,
+     "roads": 12,
+     "busy_real_roads_found": 10
+    },
+    {
+     "matcher": 0.639226840286934,
+     "blind": 0.6122592230844144,
+     "pairs": 226,
+     "right_pairs": 200,
+     "roads": 11,
+     "busy_real_roads_found": 9
+    },
+    {
+     "matcher": 0.6642362682938341,
+     "blind": 0.6109864647209855,
+     "pairs": 498,
+     "right_pairs": 397,
+     "roads": 15,
+     "busy_real_roads_found": 10
+    },
+    {
+     "matcher": 0.6381286362767277,
+     "blind": 0.6123461348674049,
+     "pairs": 215,
+     "right_pairs": 191,
+     "roads": 14,
+     "busy_real_roads_found": 10
+    },
+    {
+     "matcher": 0.664339362608485,
+     "blind": 0.6111834453715558,
+     "pairs": 495,
+     "right_pairs": 395,
+     "roads": 15,
+     "busy_real_roads_found": 10
+    },
+    {
+     "matcher": 0.6381286362767277,
+     "blind": 0.6125186268143812,
+     "pairs": 215,
+     "right_pairs": 191,
+     "roads": 14,
+     "busy_real_roads_found": 10
+    },
+    {
+     "matcher": 0.6646313408908504,
+     "blind": 0.6119591822854796,
+     "pairs": 482,
+     "right_pairs": 395,
+     "roads": 15,
+     "busy_real_roads_found": 11
+    },
+    {
+     "matcher": 0.6381286362767277,
+     "blind": 0.6125660103902854,
+     "pairs": 215,
+     "right_pairs": 191,
+     "roads": 14,
+     "busy_real_roads_found": 10
+    }
+   ]
+  },
+  {
+   "town": 5,
+   "nothing": 0.6713465825297154,
+   "real_trips": 481,
+   "busy_real_roads": 20,
+   "settings": [
+    {
+     "matcher": 0.6902320055440024,
+     "blind": 0.6661327133212045,
+     "pairs": 84,
+     "right_pairs": 52,
+     "roads": 5,
+     "busy_real_roads_found": 3
+    },
+    {
+     "matcher": 0.6830893646747274,
+     "blind": 0.6695729323705129,
+     "pairs": 36,
+     "right_pairs": 28,
+     "roads": 3,
+     "busy_real_roads_found": 2
+    },
+    {
+     "matcher": 0.6913372163188746,
+     "blind": 0.6673099483957403,
+     "pairs": 96,
+     "right_pairs": 53,
+     "roads": 8,
+     "busy_real_roads_found": 5
+    },
+    {
+     "matcher": 0.682593158386577,
+     "blind": 0.6693597027202204,
+     "pairs": 44,
+     "right_pairs": 28,
+     "roads": 6,
+     "busy_real_roads_found": 4
+    },
+    {
+     "matcher": 0.6905395243213831,
+     "blind": 0.6674539088439588,
+     "pairs": 92,
+     "right_pairs": 52,
+     "roads": 8,
+     "busy_real_roads_found": 4
+    },
+    {
+     "matcher": 0.6828154691924153,
+     "blind": 0.6690547977363048,
+     "pairs": 45,
+     "right_pairs": 28,
+     "roads": 6,
+     "busy_real_roads_found": 3
+    },
+    {
+     "matcher": 0.6870798136706361,
+     "blind": 0.6681898504796611,
+     "pairs": 71,
+     "right_pairs": 37,
+     "roads": 8,
+     "busy_real_roads_found": 3
+    },
+    {
+     "matcher": 0.6828154691924153,
+     "blind": 0.6699632550317709,
+     "pairs": 46,
+     "right_pairs": 28,
+     "roads": 7,
+     "busy_real_roads_found": 3
+    }
+   ]
+  }
+ ]
+}

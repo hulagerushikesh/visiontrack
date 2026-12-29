@@ -109,9 +109,11 @@ Stage 2 has also begun. **Done 29 December:** the [simple matcher](MULTI_CAMERA_
 tested on made-up roads, and the rules for choosing its settings. The same day the owner
 approved the Synthehicle labels for towns 1 to 5 (44 MB), and the matcher was tried on
 them: [no better than not matching](MULTI_CAMERA_MATCHER.md#result-on-towns-1-to-5). Its
-weak step is finding which cameras are joined by a road. By the table above, appearance
-comes next. We have [proposed one more try](MULTI_CAMERA_MATCHER.md#what-follows) at finding
-roads first; the owner decides.
+weak step is finding which cameras are joined by a road. The owner
+chose [one more try](MULTI_CAMERA_ROADS.md) at finding the roads, with its rules written
+first. It scored 71.8% against 69.1% for no matching: a small gain in all five towns, but
+below the bar. It is kept as the time part, and **appearance comes next**. That needs the
+owner's yes for the videos and for the heavy runs.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the
