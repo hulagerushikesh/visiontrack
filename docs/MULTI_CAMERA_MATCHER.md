@@ -164,11 +164,15 @@ and 3 look directly joined.
 
 ### What follows
 
-The rules above say nothing about failing at this stage, so this is a proposal, not a
-rule. Try **one** better way of finding roads on towns 1 to 5, with its rules written
-first. If it also fails, go to appearance. RoundaboutHD may need less: it has four
-cameras, and the [data rules](MULTI_CAMERA_DATA_RULES.md) allow their published positions
-to be used.
+The [plan](MULTI_CAMERA_PLAN.md#stages) was written before this result. It says: if
+perfect tracks do not score clearly better than chance, go to stage 4 (appearance) first.
+The matcher beat blind matching by 2.6 points and did not beat no matching. We do not call
+that clearly better, so **the plan points to appearance**.
+
+We propose one change to that, and the owner has not decided yet. Try **one** better way of
+finding roads on towns 1 to 5 first, with its rules written before it runs. The reason is
+the table above, which was made after the result. If that version does not beat no matching
+either, go to appearance.
 
 ## What this does not show
 

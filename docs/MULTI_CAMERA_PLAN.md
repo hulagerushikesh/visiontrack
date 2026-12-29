@@ -109,11 +109,21 @@ Stage 2 has also begun. **Done 29 December:** the [simple matcher](MULTI_CAMERA_
 tested on made-up roads, and the rules for choosing its settings. The same day the owner
 approved the Synthehicle labels for towns 1 to 5 (44 MB), and the matcher was tried on
 them: [no better than not matching](MULTI_CAMERA_MATCHER.md#result-on-towns-1-to-5). Its
-weak step is finding which cameras are joined by a road. One better version comes next.
+weak step is finding which cameras are joined by a road. By the table above, appearance
+comes next. We have [proposed one more try](MULTI_CAMERA_MATCHER.md#what-follows) at finding
+roads first; the owner decides.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the
 dates above already assume a start on 14 January.
+
+### A separate study, 14 to 24 January
+
+Agreed with the owner on 29 December: what happens to tracking when the time between frames
+is uneven. We remove frames unevenly from public video already held, and compare the usual
+tracker, one that uses the real frame times, and one with no gate. Using real frame times is
+not a new idea, so published work is checked first. A fair final test needs video not used
+before. The gate paper does not change for it.
 
 ## Data
 
