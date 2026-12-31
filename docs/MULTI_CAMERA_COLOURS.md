@@ -68,3 +68,48 @@ result only says that real video is worth trying**. It is not a third try at fin
 time alone, and the test towns stay closed.
 
 Code: `experiments/multi_camera_colours.py`.
+
+## Result
+
+*Added 2026-12-31, after the run. The rules above are unchanged.* Average score in percent. No
+matching scores 69.1. The first three cases gave exactly the earlier numbers where they overlap
+(60 of 60 scores), so the run counts.
+
+| Case | Looks added at the end | Learned together, no repair | **Average removed** | Shift learned too | True shift given |
+|---|---|---|---|---|---|
+| No shift | 75.3 | 84.1 | **84.0** | 84.0 | 84.1 |
+| Small shift | 75.2 | 81.4 | **84.0** | 84.0 | 84.1 |
+| **Large shift** | 74.4 | 73.7 | **84.0** | 84.0 | 84.1 |
+| Very large shift | 71.2 | 68.8 | **84.0** | 84.0 | 84.1 |
+| New in each recording | 74.3 | 73.7 | **84.0** | 84.0 | 84.1 |
+| Weak looks, large shift | 73.5 | 73.9 | **77.7** | 78.0 | 78.0 |
+| Stretched colours, large shift | 73.9 | 73.2 | **81.6** | 81.9 | 84.1 |
+| Different traffic, no shift | 73.9 | 80.5 | **80.8** | 80.9 | 80.5 |
+| Different traffic, large shift | 73.4 | 73.0 | **80.8** | 80.9 | 80.5 |
+
+Removing the average also helps looks that are added at the end, but only to between 73.7 and 75.3.
+
+**Read by the rules**
+
+1. **The repair works.** 84.0 against the 78.9 asked for: almost everything lost is won back.
+2. **It is safe.** With no shift it costs 0.07 of a point.
+3. **We use the simple one.** Learning the shift in the loop was at most 0.3 better. Our cleverer
+   repair is not needed here.
+4. So asking for video is back on the table. It still needs the owner's yes.
+
+### This test was easier than it looks
+
+**The five 84.0s are one result, not five.** Subtracting a camera's average cancels any fixed
+shift exactly, whatever its size. We should have seen that before the run. What those rows really
+measure is the price of estimating the average from the 25 to 135 tracks each camera had in a
+recording, and that price is small.
+
+The informative rows are the last ones:
+
+- **Stretched colours cost 2.4 points**, and neither repair wins that back. Real cameras will
+  change colours in more ways than a fixed shift.
+- **Different traffic did no harm** in the form we made up. We expected it to. One made-up form
+  does not show that it never will.
+- With weak looks the repaired matcher is still well ahead of looks added at the end.
+
+So one known way of failing is gone. The unknown ones can only be found on real pictures.

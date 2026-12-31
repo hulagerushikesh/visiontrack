@@ -135,8 +135,9 @@ their surest matches. We tried it with roads needing one join and four, and show
 It is not their code and may be weaker than theirs.
 
 - **It fails when cameras see colours very differently.** Then learning together is worse than
-  adding looks at the end. That is a real risk, because light and angle do differ. The obvious
-  repair, learning each camera's shift in the same loop, has not been tried.
+  adding looks at the end. That is a real risk, because light and angle do differ.
+  **Repaired later the same day:** [removing each camera's average look](MULTI_CAMERA_COLOURS.md)
+  brings 73.7 back to 84.0, for a fixed shift.
 - **It must know how good its eyes are.** Overconfidence cost 6.6 of its 15 points.
 
 ### What this does not show
@@ -152,7 +153,7 @@ RoundaboutHD authors' three models, trained on ordinary pictures only, put the r
 
 | | Direction | Why it is worth it | Cost | Stop when |
 |---|---|---|---|---|
-| **1** | **Cameras that learn their own map.** Roads, travel times, looks and each camera's colour shift, learned together without labels | It aims at the part everyone else does by hand. Strongest number we have | Next: the colour shift, on made-up looks, free and light. Then 5.6 GB of video and heavy runs, with the owner's yes | Real looks do not beat adding them at the end in at least four of five towns |
+| **1** | **Cameras that learn their own map.** Roads, travel times, looks and each camera's colour shift, learned together without labels | It aims at the part everyone else does by hand. Strongest number we have | The [colour shift](MULTI_CAMERA_COLOURS.md) is done, on made-up looks. Next: real looks, 5.6 GB of video and heavy runs, with the owner's yes | Real looks do not beat adding them at the end in at least four of five towns |
 | **2** | **Does a tracker setting still matter after broken tracks are rejoined?** The [plan's](MULTI_CAMERA_PLAN.md) main question | It continues the gate paper, on real cameras, and nobody we found has tested it | Light. 8 to 21 February, rules first | It is reported either way |
 | **3** | **Say how sure each match is, and leave the doubtful ones out** | A city can use "these 70% are right" more safely than one overall score | Light, part of direction 1 | Stated chances stay more than 5 points off on towns not used to correct them |
 | **4** | **Counts and travel times between cameras instead of single cars** | What traffic engineers use, and it needs no list of who went where | Light once 1 works | Counts are no better than those from joined pairs |

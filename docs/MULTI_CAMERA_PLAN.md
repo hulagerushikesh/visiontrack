@@ -118,6 +118,8 @@ owner's yes for the videos and for the heavy runs.
 **Added 31 December:** the [research page](MULTI_CAMERA_RESEARCH.md) compares published work and
 tests, with made-up looks, how good appearance must be. Weak looks may be enough if roads and
 looks are learned together. That is now the first direction, next to the stage 3 question.
+The idea broke when cameras change colours a lot; [removing each camera's average
+look](MULTI_CAMERA_COLOURS.md) repairs that for a fixed shift. The next step needs real pictures.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the

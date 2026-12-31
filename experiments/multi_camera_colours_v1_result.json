@@ -1,0 +1,4429 @@
+{
+ "cases": [
+  {
+   "name": "no shift",
+   "shift": 0.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "small shift",
+   "shift": 0.5,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "large shift",
+   "shift": 1.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "very large shift",
+   "shift": 2.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "large shift, new in each recording",
+   "shift": 1.0,
+   "noise": 1.1,
+   "each_time": true,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "large shift, weak looks",
+   "shift": 1.0,
+   "noise": 1.5,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.0
+  },
+  {
+   "name": "large shift, stretched colours",
+   "shift": 1.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.0,
+   "stretch": 0.3
+  },
+  {
+   "name": "no shift, different traffic",
+   "shift": 0.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.5,
+   "stretch": 0.0
+  },
+  {
+   "name": "large shift, different traffic",
+   "shift": 1.0,
+   "noise": 1.1,
+   "each_time": false,
+   "mix": 0.5,
+   "stretch": 0.0
+  }
+ ],
+ "pull": 5.0,
+ "towns": [
+  {
+   "town": 1,
+   "nothing": 0.7520805964491641,
+   "rows": [
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8196029307110626,
+     "pairs": 294,
+     "right_pairs": 216
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8191797966657459,
+     "pairs": 292,
+     "right_pairs": 216
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.9033030250769659,
+     "pairs": 445,
+     "right_pairs": 404
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.9050437447708732,
+     "pairs": 447,
+     "right_pairs": 404
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.814827852150573,
+     "pairs": 287,
+     "right_pairs": 205
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8153047411641992,
+     "pairs": 288,
+     "right_pairs": 204
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.896960434614528,
+     "pairs": 470,
+     "right_pairs": 416
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.9029333577043389,
+     "pairs": 477,
+     "right_pairs": 421
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8219362493264887,
+     "pairs": 282,
+     "right_pairs": 215
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8191797966657459,
+     "pairs": 292,
+     "right_pairs": 216
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8969447584142843,
+     "pairs": 433,
+     "right_pairs": 388
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.9033030250769659,
+     "pairs": 445,
+     "right_pairs": 404
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.9050437447708732,
+     "pairs": 447,
+     "right_pairs": 404
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.8120831395330693,
+     "pairs": 281,
+     "right_pairs": 202
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8153047411641992,
+     "pairs": 288,
+     "right_pairs": 204
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8915619919346618,
+     "pairs": 406,
+     "right_pairs": 375
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.896960434614528,
+     "pairs": 470,
+     "right_pairs": 416
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.9029333577043389,
+     "pairs": 477,
+     "right_pairs": 421
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8181871522704363,
+     "pairs": 260,
+     "right_pairs": 200
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8191797966657459,
+     "pairs": 292,
+     "right_pairs": 216
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8057483189043768,
+     "pairs": 332,
+     "right_pairs": 247
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.9033030250769659,
+     "pairs": 445,
+     "right_pairs": 404
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.9050437447708732,
+     "pairs": 447,
+     "right_pairs": 404
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.8025299807207144,
+     "pairs": 256,
+     "right_pairs": 186
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8153047411641992,
+     "pairs": 288,
+     "right_pairs": 204
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8118058386332386,
+     "pairs": 236,
+     "right_pairs": 209
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.896960434614528,
+     "pairs": 470,
+     "right_pairs": 416
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.9029333577043389,
+     "pairs": 477,
+     "right_pairs": 421
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7934370869406092,
+     "pairs": 178,
+     "right_pairs": 129
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8191797966657459,
+     "pairs": 292,
+     "right_pairs": 216
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7064219890265429,
+     "pairs": 454,
+     "right_pairs": 57
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.9033030250769659,
+     "pairs": 445,
+     "right_pairs": 404
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.9050437447708732,
+     "pairs": 447,
+     "right_pairs": 404
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7796875508089167,
+     "pairs": 163,
+     "right_pairs": 122
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8153047411641992,
+     "pairs": 288,
+     "right_pairs": 204
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7518997998303766,
+     "pairs": 83,
+     "right_pairs": 30
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.896960434614528,
+     "pairs": 470,
+     "right_pairs": 416
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.9029333577043389,
+     "pairs": 477,
+     "right_pairs": 421
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8157428023337007,
+     "pairs": 255,
+     "right_pairs": 195
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8191797966657459,
+     "pairs": 292,
+     "right_pairs": 216
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8108044684268172,
+     "pairs": 187,
+     "right_pairs": 183
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.9033030250769659,
+     "pairs": 445,
+     "right_pairs": 404
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.9050437447708732,
+     "pairs": 447,
+     "right_pairs": 404
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.8105277308179938,
+     "pairs": 263,
+     "right_pairs": 199
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8153047411641992,
+     "pairs": 288,
+     "right_pairs": 204
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.785148793865703,
+     "pairs": 220,
+     "right_pairs": 186
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.896960434614528,
+     "pairs": 470,
+     "right_pairs": 416
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.9029333577043389,
+     "pairs": 477,
+     "right_pairs": 421
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8097473070350247,
+     "pairs": 272,
+     "right_pairs": 195
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8059849742329874,
+     "pairs": 276,
+     "right_pairs": 193
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8064905117153125,
+     "pairs": 390,
+     "right_pairs": 256
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8558444971628729,
+     "pairs": 361,
+     "right_pairs": 302
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8707285198438455,
+     "pairs": 403,
+     "right_pairs": 327
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8579071510446739,
+     "pairs": 366,
+     "right_pairs": 304
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7998771346753788,
+     "pairs": 276,
+     "right_pairs": 184
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8023698184928111,
+     "pairs": 282,
+     "right_pairs": 189
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8093455367410907,
+     "pairs": 240,
+     "right_pairs": 201
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.853271057603809,
+     "pairs": 304,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8476062196733903,
+     "pairs": 337,
+     "right_pairs": 278
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8605775495608459,
+     "pairs": 335,
+     "right_pairs": 302
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.815739092760423,
+     "pairs": 256,
+     "right_pairs": 194
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.8204920247303472,
+     "pairs": 282,
+     "right_pairs": 212
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8169335307699835,
+     "pairs": 315,
+     "right_pairs": 248
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8965518070144771,
+     "pairs": 446,
+     "right_pairs": 395
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8978308385298177,
+     "pairs": 430,
+     "right_pairs": 391
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.9084474596588614,
+     "pairs": 462,
+     "right_pairs": 419
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.802513329122385,
+     "pairs": 245,
+     "right_pairs": 177
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8190479272268193,
+     "pairs": 286,
+     "right_pairs": 211
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8045156624016445,
+     "pairs": 220,
+     "right_pairs": 190
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8829569780548547,
+     "pairs": 403,
+     "right_pairs": 362
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8877444881607746,
+     "pairs": 429,
+     "right_pairs": 372
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.9016601512238878,
+     "pairs": 468,
+     "right_pairs": 419
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8116965384478114,
+     "pairs": 288,
+     "right_pairs": 206
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.811836693703868,
+     "pairs": 285,
+     "right_pairs": 207
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8843630531984765,
+     "pairs": 493,
+     "right_pairs": 391
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8908833587166305,
+     "pairs": 440,
+     "right_pairs": 374
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8945738893414219,
+     "pairs": 450,
+     "right_pairs": 382
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8843630531984765,
+     "pairs": 493,
+     "right_pairs": 391
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.8039531360670608,
+     "pairs": 284,
+     "right_pairs": 194
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8053564175517103,
+     "pairs": 275,
+     "right_pairs": 192
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8876387811740333,
+     "pairs": 493,
+     "right_pairs": 388
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8830176692521414,
+     "pairs": 435,
+     "right_pairs": 362
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8842651745278212,
+     "pairs": 494,
+     "right_pairs": 388
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8876387811740333,
+     "pairs": 493,
+     "right_pairs": 388
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.8114253996177303,
+     "pairs": 256,
+     "right_pairs": 190
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.811836693703868,
+     "pairs": 285,
+     "right_pairs": 207
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7759604836216087,
+     "pairs": 411,
+     "right_pairs": 228
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8908833587166305,
+     "pairs": 440,
+     "right_pairs": 374
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8945738893414219,
+     "pairs": 450,
+     "right_pairs": 382
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8843630531984765,
+     "pairs": 493,
+     "right_pairs": 391
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.8003744767050904,
+     "pairs": 265,
+     "right_pairs": 176
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8053564175517103,
+     "pairs": 275,
+     "right_pairs": 192
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7920162663678381,
+     "pairs": 316,
+     "right_pairs": 192
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8830176692521414,
+     "pairs": 435,
+     "right_pairs": 362
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8842651745278212,
+     "pairs": 494,
+     "right_pairs": 388
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8876387811740333,
+     "pairs": 493,
+     "right_pairs": 388
+    }
+   ]
+  },
+  {
+   "town": 2,
+   "nothing": 0.6404206582057482,
+   "rows": [
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8079484032189309,
+     "pairs": 344,
+     "right_pairs": 301
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8129624168504032,
+     "pairs": 346,
+     "right_pairs": 308
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6609565708402533,
+     "pairs": 52,
+     "right_pairs": 51
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 52
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8060517598116484,
+     "pairs": 324,
+     "right_pairs": 280
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8021362991027022,
+     "pairs": 332,
+     "right_pairs": 280
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6609565708402533,
+     "pairs": 51,
+     "right_pairs": 51
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7962737561844956,
+     "pairs": 316,
+     "right_pairs": 283
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8079484032189309,
+     "pairs": 344,
+     "right_pairs": 301
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8129624168504032,
+     "pairs": 346,
+     "right_pairs": 308
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6608579393796511,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 52
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7463852051996573,
+     "pairs": 248,
+     "right_pairs": 218
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8060517598116484,
+     "pairs": 324,
+     "right_pairs": 280
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8021362991027022,
+     "pairs": 332,
+     "right_pairs": 280
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6588849432751548,
+     "pairs": 41,
+     "right_pairs": 41
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6988224685372165,
+     "pairs": 146,
+     "right_pairs": 122
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8079484032189309,
+     "pairs": 344,
+     "right_pairs": 301
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8129624168504032,
+     "pairs": 346,
+     "right_pairs": 308
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6585717902399537,
+     "pairs": 47,
+     "right_pairs": 46
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 52
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6661377136321333,
+     "pairs": 78,
+     "right_pairs": 66
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8060517598116484,
+     "pairs": 324,
+     "right_pairs": 280
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8021362991027022,
+     "pairs": 332,
+     "right_pairs": 280
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6515490387750624,
+     "pairs": 18,
+     "right_pairs": 18
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6425453322226364,
+     "pairs": 81,
+     "right_pairs": 23
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8079484032189309,
+     "pairs": 344,
+     "right_pairs": 301
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8129624168504032,
+     "pairs": 346,
+     "right_pairs": 308
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6463203815975804,
+     "pairs": 13,
+     "right_pairs": 12
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 52
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6404206582057482,
+     "pairs": 0,
+     "right_pairs": 0
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8060517598116484,
+     "pairs": 324,
+     "right_pairs": 280
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8021362991027022,
+     "pairs": 332,
+     "right_pairs": 280
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6604062106845674,
+     "pairs": 51,
+     "right_pairs": 47
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7370897510218875,
+     "pairs": 198,
+     "right_pairs": 179
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8079484032189309,
+     "pairs": 344,
+     "right_pairs": 301
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8129624168504032,
+     "pairs": 346,
+     "right_pairs": 308
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6580644326302951,
+     "pairs": 47,
+     "right_pairs": 44
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 53,
+     "right_pairs": 52
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.696380181122282,
+     "pairs": 125,
+     "right_pairs": 112
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8060517598116484,
+     "pairs": 324,
+     "right_pairs": 280
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8021362991027022,
+     "pairs": 332,
+     "right_pairs": 280
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6599861688930446,
+     "pairs": 51,
+     "right_pairs": 48
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6875421609497179,
+     "pairs": 132,
+     "right_pairs": 106
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7201849340511306,
+     "pairs": 240,
+     "right_pairs": 193
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7373971982351046,
+     "pairs": 260,
+     "right_pairs": 206
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7247363737685639,
+     "pairs": 239,
+     "right_pairs": 193
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6608579393796511,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6608579393796511,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6865605042224996,
+     "pairs": 115,
+     "right_pairs": 98
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7259729593187466,
+     "pairs": 206,
+     "right_pairs": 171
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.723099337631287,
+     "pairs": 216,
+     "right_pairs": 174
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7245529636276508,
+     "pairs": 205,
+     "right_pairs": 170
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6588849432751548,
+     "pairs": 41,
+     "right_pairs": 41
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 52,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6861081172393599,
+     "pairs": 128,
+     "right_pairs": 101
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7965930472754239,
+     "pairs": 325,
+     "right_pairs": 284
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7986428480595935,
+     "pairs": 327,
+     "right_pairs": 286
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8170434516639954,
+     "pairs": 354,
+     "right_pairs": 313
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6566642392954438,
+     "pairs": 43,
+     "right_pairs": 41
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609565708402533,
+     "pairs": 51,
+     "right_pairs": 49
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6658312964656614,
+     "pairs": 71,
+     "right_pairs": 60
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7805360127546517,
+     "pairs": 278,
+     "right_pairs": 242
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.784273511584304,
+     "pairs": 288,
+     "right_pairs": 249
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8020586534786429,
+     "pairs": 325,
+     "right_pairs": 279
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 51
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 51
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7958899954943419,
+     "pairs": 348,
+     "right_pairs": 287
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8005061891154936,
+     "pairs": 339,
+     "right_pairs": 289
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8055003039878823,
+     "pairs": 349,
+     "right_pairs": 292
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7958899954943419,
+     "pairs": 348,
+     "right_pairs": 287
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7924480538632348,
+     "pairs": 340,
+     "right_pairs": 276
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7872081442289282,
+     "pairs": 319,
+     "right_pairs": 262
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7878209983960575,
+     "pairs": 345,
+     "right_pairs": 271
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7924480538632348,
+     "pairs": 340,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6593497824887612,
+     "pairs": 42,
+     "right_pairs": 39
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7122296885412269,
+     "pairs": 184,
+     "right_pairs": 148
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8005061891154936,
+     "pairs": 339,
+     "right_pairs": 289
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8055003039878823,
+     "pairs": 349,
+     "right_pairs": 292
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7958899954943419,
+     "pairs": 348,
+     "right_pairs": 287
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6591355505744081,
+     "pairs": 48,
+     "right_pairs": 45
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6609121711244115,
+     "pairs": 54,
+     "right_pairs": 50
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7037163870946612,
+     "pairs": 151,
+     "right_pairs": 118
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7872081442289282,
+     "pairs": 319,
+     "right_pairs": 262
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7878209983960575,
+     "pairs": 345,
+     "right_pairs": 271
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7924480538632348,
+     "pairs": 340,
+     "right_pairs": 276
+    }
+   ]
+  },
+  {
+   "town": 3,
+   "nothing": 0.7759378242908417,
+   "rows": [
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7935364144588529,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7935364144588529,
+     "pairs": 92,
+     "right_pairs": 68
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8486718639292005,
+     "pairs": 316,
+     "right_pairs": 260
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8498231088235366,
+     "pairs": 321,
+     "right_pairs": 263
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7959436897864108,
+     "pairs": 90,
+     "right_pairs": 68
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7959436897864108,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8600044371853952,
+     "pairs": 338,
+     "right_pairs": 282
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8563023366104391,
+     "pairs": 345,
+     "right_pairs": 275
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7945552812025827,
+     "pairs": 89,
+     "right_pairs": 69
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7935364144588529,
+     "pairs": 92,
+     "right_pairs": 68
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8319630674887849,
+     "pairs": 219,
+     "right_pairs": 190
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8486718639292005,
+     "pairs": 316,
+     "right_pairs": 260
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8498231088235366,
+     "pairs": 321,
+     "right_pairs": 263
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7983069295546067,
+     "pairs": 91,
+     "right_pairs": 72
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7959436897864108,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8492854236973996,
+     "pairs": 266,
+     "right_pairs": 235
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8600044371853952,
+     "pairs": 338,
+     "right_pairs": 282
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8563023366104391,
+     "pairs": 345,
+     "right_pairs": 275
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7933137556915291,
+     "pairs": 72,
+     "right_pairs": 62
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7935364144588529,
+     "pairs": 92,
+     "right_pairs": 68
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7891637980502082,
+     "pairs": 142,
+     "right_pairs": 71
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8486718639292005,
+     "pairs": 316,
+     "right_pairs": 260
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8498231088235366,
+     "pairs": 321,
+     "right_pairs": 263
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7948357383128614,
+     "pairs": 69,
+     "right_pairs": 56
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7959436897864108,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7902349688916332,
+     "pairs": 80,
+     "right_pairs": 57
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8600044371853952,
+     "pairs": 338,
+     "right_pairs": 282
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8563023366104391,
+     "pairs": 345,
+     "right_pairs": 275
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7847089454800282,
+     "pairs": 41,
+     "right_pairs": 37
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7935364144588529,
+     "pairs": 92,
+     "right_pairs": 68
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7710247986444057,
+     "pairs": 288,
+     "right_pairs": 65
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8486718639292005,
+     "pairs": 316,
+     "right_pairs": 260
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8498231088235366,
+     "pairs": 321,
+     "right_pairs": 263
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7833619016377301,
+     "pairs": 14,
+     "right_pairs": 12
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7959436897864108,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7684381148014309,
+     "pairs": 121,
+     "right_pairs": 1
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8600044371853952,
+     "pairs": 338,
+     "right_pairs": 282
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8563023366104391,
+     "pairs": 345,
+     "right_pairs": 275
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.79148531233442,
+     "pairs": 77,
+     "right_pairs": 56
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7935364144588529,
+     "pairs": 92,
+     "right_pairs": 68
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7975229916459771,
+     "pairs": 107,
+     "right_pairs": 72
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8486718639292005,
+     "pairs": 316,
+     "right_pairs": 260
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8498231088235366,
+     "pairs": 321,
+     "right_pairs": 263
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7936772776292539,
+     "pairs": 72,
+     "right_pairs": 55
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7959436897864108,
+     "pairs": 89,
+     "right_pairs": 68
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8011257663978051,
+     "pairs": 139,
+     "right_pairs": 107
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8600044371853952,
+     "pairs": 338,
+     "right_pairs": 282
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8563023366104391,
+     "pairs": 345,
+     "right_pairs": 275
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7905607672865583,
+     "pairs": 84,
+     "right_pairs": 59
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7899098569144622,
+     "pairs": 93,
+     "right_pairs": 58
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7870970968468736,
+     "pairs": 149,
+     "right_pairs": 64
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.815999202213252,
+     "pairs": 168,
+     "right_pairs": 128
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8209868173350725,
+     "pairs": 194,
+     "right_pairs": 142
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8172054521251133,
+     "pairs": 169,
+     "right_pairs": 129
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7926709712096605,
+     "pairs": 85,
+     "right_pairs": 58
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7928172578609676,
+     "pairs": 91,
+     "right_pairs": 61
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.811327793823688,
+     "pairs": 173,
+     "right_pairs": 121
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8335926862953489,
+     "pairs": 264,
+     "right_pairs": 192
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.831791818023838,
+     "pairs": 275,
+     "right_pairs": 192
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8320527419618355,
+     "pairs": 261,
+     "right_pairs": 188
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7912116716456118,
+     "pairs": 70,
+     "right_pairs": 57
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7936405255617696,
+     "pairs": 86,
+     "right_pairs": 65
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7857123634437316,
+     "pairs": 130,
+     "right_pairs": 58
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8312524502061286,
+     "pairs": 229,
+     "right_pairs": 184
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8356078012720889,
+     "pairs": 240,
+     "right_pairs": 190
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8503302448532291,
+     "pairs": 324,
+     "right_pairs": 268
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7941916569609077,
+     "pairs": 63,
+     "right_pairs": 53
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.797688225734961,
+     "pairs": 88,
+     "right_pairs": 69
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7957049425615492,
+     "pairs": 101,
+     "right_pairs": 66
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8521389058251122,
+     "pairs": 289,
+     "right_pairs": 253
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8526978949132755,
+     "pairs": 301,
+     "right_pairs": 251
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.85570572008734,
+     "pairs": 335,
+     "right_pairs": 276
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7913727032937338,
+     "pairs": 91,
+     "right_pairs": 60
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7914434767055785,
+     "pairs": 88,
+     "right_pairs": 59
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8223044762997045,
+     "pairs": 380,
+     "right_pairs": 215
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8317630001556601,
+     "pairs": 285,
+     "right_pairs": 207
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8289840758497891,
+     "pairs": 315,
+     "right_pairs": 211
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8223044762997045,
+     "pairs": 380,
+     "right_pairs": 215
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7938654015991923,
+     "pairs": 89,
+     "right_pairs": 63
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7930065744167932,
+     "pairs": 89,
+     "right_pairs": 60
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.832329927970632,
+     "pairs": 380,
+     "right_pairs": 237
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8340955377833879,
+     "pairs": 296,
+     "right_pairs": 216
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8357136636787864,
+     "pairs": 322,
+     "right_pairs": 229
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.832329927970632,
+     "pairs": 380,
+     "right_pairs": 237
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7898008426303931,
+     "pairs": 77,
+     "right_pairs": 56
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7914434767055785,
+     "pairs": 88,
+     "right_pairs": 59
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7851484814659209,
+     "pairs": 320,
+     "right_pairs": 96
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8317630001556601,
+     "pairs": 285,
+     "right_pairs": 207
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8289840758497891,
+     "pairs": 315,
+     "right_pairs": 211
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8223044762997045,
+     "pairs": 380,
+     "right_pairs": 215
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7922698035301194,
+     "pairs": 67,
+     "right_pairs": 47
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7930065744167932,
+     "pairs": 89,
+     "right_pairs": 60
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7934393312023303,
+     "pairs": 150,
+     "right_pairs": 74
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8340955377833879,
+     "pairs": 296,
+     "right_pairs": 216
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8357136636787864,
+     "pairs": 322,
+     "right_pairs": 229
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.832329927970632,
+     "pairs": 380,
+     "right_pairs": 237
+    }
+   ]
+  },
+  {
+   "town": 4,
+   "nothing": 0.6127334007588793,
+   "rows": [
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.794624284073983,
+     "pairs": 1465,
+     "right_pairs": 1220
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7956161924564775,
+     "pairs": 1468,
+     "right_pairs": 1220
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8495168419486023,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8492965737500437,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7990186878221234,
+     "pairs": 1477,
+     "right_pairs": 1235
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8012416434733273,
+     "pairs": 1481,
+     "right_pairs": 1235
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8480190673576703,
+     "pairs": 1505,
+     "right_pairs": 1342
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8460873402760942,
+     "pairs": 1476,
+     "right_pairs": 1312
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7940386781360566,
+     "pairs": 1452,
+     "right_pairs": 1211
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7956161924564775,
+     "pairs": 1468,
+     "right_pairs": 1220
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.8123511389166618,
+     "pairs": 1358,
+     "right_pairs": 1210
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8495168419486023,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8492965737500437,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7941606866825445,
+     "pairs": 1470,
+     "right_pairs": 1218
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8012416434733273,
+     "pairs": 1481,
+     "right_pairs": 1235
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.816159001281539,
+     "pairs": 1375,
+     "right_pairs": 1216
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8480190673576703,
+     "pairs": 1505,
+     "right_pairs": 1342
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8460873402760942,
+     "pairs": 1476,
+     "right_pairs": 1312
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7619519285413586,
+     "pairs": 1309,
+     "right_pairs": 1043
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7956161924564775,
+     "pairs": 1468,
+     "right_pairs": 1220
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6784915917441554,
+     "pairs": 688,
+     "right_pairs": 552
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8495168419486023,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8492965737500437,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7786061794230155,
+     "pairs": 1388,
+     "right_pairs": 1146
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8012416434733273,
+     "pairs": 1481,
+     "right_pairs": 1235
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7163867513619685,
+     "pairs": 935,
+     "right_pairs": 769
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8480190673576703,
+     "pairs": 1505,
+     "right_pairs": 1342
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8460873402760942,
+     "pairs": 1476,
+     "right_pairs": 1312
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6412771088710791,
+     "pairs": 520,
+     "right_pairs": 305
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7956161924564775,
+     "pairs": 1468,
+     "right_pairs": 1220
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6158451667483289,
+     "pairs": 87,
+     "right_pairs": 29
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8495168419486023,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8492965737500437,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6825114882372121,
+     "pairs": 866,
+     "right_pairs": 624
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8012416434733273,
+     "pairs": 1481,
+     "right_pairs": 1235
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6366146168106855,
+     "pairs": 442,
+     "right_pairs": 280
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8480190673576703,
+     "pairs": 1505,
+     "right_pairs": 1342
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8460873402760942,
+     "pairs": 1476,
+     "right_pairs": 1312
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7623787668852715,
+     "pairs": 1338,
+     "right_pairs": 1091
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7956161924564775,
+     "pairs": 1468,
+     "right_pairs": 1220
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6780355150854926,
+     "pairs": 721,
+     "right_pairs": 625
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.8495168419486023,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.8492965737500437,
+     "pairs": 1494,
+     "right_pairs": 1345
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7633658396049616,
+     "pairs": 1305,
+     "right_pairs": 1069
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.8012416434733273,
+     "pairs": 1481,
+     "right_pairs": 1235
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.685917567910791,
+     "pairs": 730,
+     "right_pairs": 599
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.8480190673576703,
+     "pairs": 1505,
+     "right_pairs": 1342
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8460873402760942,
+     "pairs": 1476,
+     "right_pairs": 1312
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7264819251181707,
+     "pairs": 1158,
+     "right_pairs": 891
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7332491280181979,
+     "pairs": 1200,
+     "right_pairs": 927
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6864601311149688,
+     "pairs": 810,
+     "right_pairs": 627
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7527556616672763,
+     "pairs": 1249,
+     "right_pairs": 1001
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7513598169264544,
+     "pairs": 1249,
+     "right_pairs": 997
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7529343254004515,
+     "pairs": 1247,
+     "right_pairs": 1001
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7411117868791701,
+     "pairs": 1187,
+     "right_pairs": 933
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7391648817716121,
+     "pairs": 1180,
+     "right_pairs": 938
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7172654389883603,
+     "pairs": 985,
+     "right_pairs": 789
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.759395973673186,
+     "pairs": 1220,
+     "right_pairs": 1015
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7591344898512177,
+     "pairs": 1213,
+     "right_pairs": 1012
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7548673756027243,
+     "pairs": 1206,
+     "right_pairs": 996
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7461422969563675,
+     "pairs": 1245,
+     "right_pairs": 968
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7869876363652675,
+     "pairs": 1441,
+     "right_pairs": 1186
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6654029778378867,
+     "pairs": 630,
+     "right_pairs": 462
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7949458496993156,
+     "pairs": 1331,
+     "right_pairs": 1163
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7930697033733816,
+     "pairs": 1327,
+     "right_pairs": 1156
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.8487065678127832,
+     "pairs": 1493,
+     "right_pairs": 1343
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7546230612762296,
+     "pairs": 1378,
+     "right_pairs": 1038
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7801937780238716,
+     "pairs": 1484,
+     "right_pairs": 1158
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7014021340593539,
+     "pairs": 922,
+     "right_pairs": 666
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.806733711394631,
+     "pairs": 1371,
+     "right_pairs": 1164
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.8092311604733642,
+     "pairs": 1380,
+     "right_pairs": 1173
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.8469363897428865,
+     "pairs": 1498,
+     "right_pairs": 1335
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7396662069855453,
+     "pairs": 1323,
+     "right_pairs": 960
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7417375973416577,
+     "pairs": 1322,
+     "right_pairs": 961
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7637738986754792,
+     "pairs": 1382,
+     "right_pairs": 1028
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.766210842090177,
+     "pairs": 1355,
+     "right_pairs": 1027
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7649178453786422,
+     "pairs": 1363,
+     "right_pairs": 1025
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7637738986754792,
+     "pairs": 1382,
+     "right_pairs": 1028
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7488379289933496,
+     "pairs": 1322,
+     "right_pairs": 971
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7485874620583882,
+     "pairs": 1308,
+     "right_pairs": 971
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7520005684885271,
+     "pairs": 1383,
+     "right_pairs": 1038
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.768537386670386,
+     "pairs": 1330,
+     "right_pairs": 1027
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7703410538586078,
+     "pairs": 1334,
+     "right_pairs": 1034
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7520005684885271,
+     "pairs": 1383,
+     "right_pairs": 1038
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.7155834186655244,
+     "pairs": 1173,
+     "right_pairs": 807
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.7417375973416577,
+     "pairs": 1322,
+     "right_pairs": 961
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6494610410442605,
+     "pairs": 619,
+     "right_pairs": 384
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.766210842090177,
+     "pairs": 1355,
+     "right_pairs": 1027
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7649178453786422,
+     "pairs": 1363,
+     "right_pairs": 1025
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7637738986754792,
+     "pairs": 1382,
+     "right_pairs": 1028
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.7377438966180597,
+     "pairs": 1281,
+     "right_pairs": 934
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.7485874620583882,
+     "pairs": 1308,
+     "right_pairs": 971
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6644076520587394,
+     "pairs": 986,
+     "right_pairs": 600
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.768537386670386,
+     "pairs": 1330,
+     "right_pairs": 1027
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7703410538586078,
+     "pairs": 1334,
+     "right_pairs": 1034
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7520005684885271,
+     "pairs": 1383,
+     "right_pairs": 1038
+    }
+   ]
+  },
+  {
+   "town": 5,
+   "nothing": 0.6713465825297154,
+   "rows": [
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.696444606208938,
+     "pairs": 205,
+     "right_pairs": 83
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.69411337278951,
+     "pairs": 207,
+     "right_pairs": 82
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7888322568254089,
+     "pairs": 322,
+     "right_pairs": 259
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7885704548509498,
+     "pairs": 333,
+     "right_pairs": 264
+    },
+    {
+     "case": "no shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6915485013604631,
+     "pairs": 210,
+     "right_pairs": 80
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6925719296594639,
+     "pairs": 207,
+     "right_pairs": 80
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7910697481489093,
+     "pairs": 356,
+     "right_pairs": 275
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7891035634470481,
+     "pairs": 368,
+     "right_pairs": 276
+    },
+    {
+     "case": "no shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.696066835033131,
+     "pairs": 199,
+     "right_pairs": 78
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.69411337278951,
+     "pairs": 207,
+     "right_pairs": 82
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7475370389434212,
+     "pairs": 271,
+     "right_pairs": 208
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7888322568254089,
+     "pairs": 322,
+     "right_pairs": 259
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7885704548509498,
+     "pairs": 333,
+     "right_pairs": 264
+    },
+    {
+     "case": "small shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6902897411186248,
+     "pairs": 195,
+     "right_pairs": 76
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6925719296594639,
+     "pairs": 207,
+     "right_pairs": 80
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7520972370328549,
+     "pairs": 276,
+     "right_pairs": 215
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7910697481489093,
+     "pairs": 356,
+     "right_pairs": 275
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7891035634470481,
+     "pairs": 368,
+     "right_pairs": 276
+    },
+    {
+     "case": "small shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.681437698017632,
+     "pairs": 167,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.69411337278951,
+     "pairs": 207,
+     "right_pairs": 82
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6975106497096798,
+     "pairs": 197,
+     "right_pairs": 92
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7888322568254089,
+     "pairs": 322,
+     "right_pairs": 259
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7885704548509498,
+     "pairs": 333,
+     "right_pairs": 264
+    },
+    {
+     "case": "large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6899897544392599,
+     "pairs": 169,
+     "right_pairs": 65
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6925719296594639,
+     "pairs": 207,
+     "right_pairs": 80
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7150633003667994,
+     "pairs": 114,
+     "right_pairs": 102
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7910697481489093,
+     "pairs": 356,
+     "right_pairs": 275
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7891035634470481,
+     "pairs": 368,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6720791098626252,
+     "pairs": 109,
+     "right_pairs": 18
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.69411337278951,
+     "pairs": 207,
+     "right_pairs": 82
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.672077511190061,
+     "pairs": 229,
+     "right_pairs": 23
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7888322568254089,
+     "pairs": 322,
+     "right_pairs": 259
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7885704548509498,
+     "pairs": 333,
+     "right_pairs": 264
+    },
+    {
+     "case": "very large shift",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6837916208452574,
+     "pairs": 74,
+     "right_pairs": 28
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6925719296594639,
+     "pairs": 207,
+     "right_pairs": 80
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6713465825297154,
+     "pairs": 0,
+     "right_pairs": 0
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7910697481489093,
+     "pairs": 356,
+     "right_pairs": 275
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7891035634470481,
+     "pairs": 368,
+     "right_pairs": 276
+    },
+    {
+     "case": "very large shift",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6888113274403758,
+     "pairs": 160,
+     "right_pairs": 63
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.69411337278951,
+     "pairs": 207,
+     "right_pairs": 82
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6840026966801873,
+     "pairs": 57,
+     "right_pairs": 49
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7888322568254089,
+     "pairs": 322,
+     "right_pairs": 259
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7885704548509498,
+     "pairs": 333,
+     "right_pairs": 264
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6890179377817641,
+     "pairs": 146,
+     "right_pairs": 58
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6925719296594639,
+     "pairs": 207,
+     "right_pairs": 80
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.6959443445150997,
+     "pairs": 88,
+     "right_pairs": 78
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7910697481489093,
+     "pairs": 356,
+     "right_pairs": 275
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7891035634470481,
+     "pairs": 368,
+     "right_pairs": 276
+    },
+    {
+     "case": "large shift, new in each recording",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6812881603645867,
+     "pairs": 163,
+     "right_pairs": 55
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6923864551985249,
+     "pairs": 189,
+     "right_pairs": 73
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6885505100872862,
+     "pairs": 192,
+     "right_pairs": 86
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7332913683436703,
+     "pairs": 243,
+     "right_pairs": 159
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.735151492140717,
+     "pairs": 272,
+     "right_pairs": 161
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.736105922815848,
+     "pairs": 259,
+     "right_pairs": 161
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.687767585895209,
+     "pairs": 175,
+     "right_pairs": 63
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6914552506255551,
+     "pairs": 190,
+     "right_pairs": 69
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7129759201998807,
+     "pairs": 168,
+     "right_pairs": 101
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7237792947765167,
+     "pairs": 269,
+     "right_pairs": 160
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7250557207035848,
+     "pairs": 267,
+     "right_pairs": 161
+    },
+    {
+     "case": "large shift, weak looks",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.7357022290954888,
+     "pairs": 262,
+     "right_pairs": 174
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6803588823760113,
+     "pairs": 162,
+     "right_pairs": 51
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6898802163011107,
+     "pairs": 194,
+     "right_pairs": 76
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6974288728205026,
+     "pairs": 171,
+     "right_pairs": 88
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7604521955345768,
+     "pairs": 260,
+     "right_pairs": 216
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7657263748698183,
+     "pairs": 293,
+     "right_pairs": 219
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7872048690803256,
+     "pairs": 324,
+     "right_pairs": 260
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6925465591679548,
+     "pairs": 164,
+     "right_pairs": 64
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6899285296197837,
+     "pairs": 205,
+     "right_pairs": 77
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7029017332406854,
+     "pairs": 95,
+     "right_pairs": 78
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7599797395600428,
+     "pairs": 280,
+     "right_pairs": 221
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7624161066734862,
+     "pairs": 304,
+     "right_pairs": 223
+    },
+    {
+     "case": "large shift, stretched colours",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.788622939042197,
+     "pairs": 348,
+     "right_pairs": 269
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6893718579926547,
+     "pairs": 210,
+     "right_pairs": 73
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6884377770227188,
+     "pairs": 207,
+     "right_pairs": 70
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.7560618386339746,
+     "pairs": 380,
+     "right_pairs": 207
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7661893246015419,
+     "pairs": 301,
+     "right_pairs": 207
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7653304854911313,
+     "pairs": 334,
+     "right_pairs": 210
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7560618386339746,
+     "pairs": 380,
+     "right_pairs": 207
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6927997818558924,
+     "pairs": 210,
+     "right_pairs": 73
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6941464502448658,
+     "pairs": 202,
+     "right_pairs": 73
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.768073556481513,
+     "pairs": 460,
+     "right_pairs": 242
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7551313907162612,
+     "pairs": 334,
+     "right_pairs": 211
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7569982282856726,
+     "pairs": 382,
+     "right_pairs": 222
+    },
+    {
+     "case": "no shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.768073556481513,
+     "pairs": 460,
+     "right_pairs": 242
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end",
+     "score": 0.6801700129243522,
+     "pairs": 157,
+     "right_pairs": 48
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "added at the end, average removed",
+     "score": 0.6884377770227188,
+     "pairs": 207,
+     "right_pairs": 70
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together",
+     "score": 0.6918319636334533,
+     "pairs": 162,
+     "right_pairs": 69
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, average removed",
+     "score": 0.7661893246015419,
+     "pairs": 301,
+     "right_pairs": 207
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift learned too",
+     "score": 0.7653304854911313,
+     "pairs": 334,
+     "right_pairs": 210
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 0,
+     "way": "learned together, shift known",
+     "score": 0.7560618386339746,
+     "pairs": 380,
+     "right_pairs": 207
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end",
+     "score": 0.6939727337890738,
+     "pairs": 174,
+     "right_pairs": 65
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "added at the end, average removed",
+     "score": 0.6941464502448658,
+     "pairs": 202,
+     "right_pairs": 73
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together",
+     "score": 0.7289061042670295,
+     "pairs": 291,
+     "right_pairs": 154
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, average removed",
+     "score": 0.7551313907162612,
+     "pairs": 334,
+     "right_pairs": 211
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift learned too",
+     "score": 0.7569982282856726,
+     "pairs": 382,
+     "right_pairs": 222
+    },
+    {
+     "case": "large shift, different traffic",
+     "seed": 1,
+     "way": "learned together, shift known",
+     "score": 0.768073556481513,
+     "pairs": 460,
+     "right_pairs": 242
+    }
+   ]
+  }
+ ]
+}
