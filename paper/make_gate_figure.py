@@ -63,6 +63,7 @@ def main() -> None:
         "aspect_free_gate": "aspect-free gate",
     }
     colours = {"gate_on": "#8a8f98", "gate_off": "#2a6fdb", "aspect_free_gate": "#9cc0f5"}
+    hatches = {"gate_on": "", "gate_off": "//", "aspect_free_gate": ".."}
     width = 0.27
     fig, ax = plt.subplots(figsize=(7.2, 2.9))
     for i, v in enumerate(VARIANTS):
@@ -71,7 +72,10 @@ def main() -> None:
             if m[v] is not None:
                 xs.append(j + (i - 1) * width)
                 ys.append(100.0 * m[v] / ref)
-        ax.bar(xs, ys, width, label=labels[v], color=colours[v])
+        ax.bar(
+            xs, ys, width, label=labels[v], color=colours[v],
+            hatch=hatches[v], edgecolor="#354052", linewidth=0.35,
+        )
     ax.set_xticks(range(len(data)))
     ax.set_xticklabels([f"{name}\n({ref})" for name, ref, _ in data], fontsize=8)
     ax.set_ylabel("missed crossings (%)")
