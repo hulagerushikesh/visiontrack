@@ -8,8 +8,10 @@ when and where it is published.
 
 ## Working title
 
-*A motion gate tuned for pedestrians loses vehicles: frozen line-crossing
-tests on fixed traffic cameras.*
+*When Pedestrian-Tuned Motion Gating Fails for Vehicles: A Controlled Study of
+Traffic Counting.* This is the title of the fifteenth draft, not yet final. The
+earlier one was *A motion gate tuned for pedestrians loses vehicles: frozen
+line-crossing tests on fixed traffic cameras.*
 
 ## The one-sentence finding
 

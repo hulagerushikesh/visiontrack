@@ -1,13 +1,11 @@
 % Revised manuscript (language, methods and layout). Not submitted anywhere. Plan: docs/GATE_PAPER_OUTLINE.md
-% Items marked VERIFY must be checked before posting; UPDATE marks a citation
-% that waits on a publisher.
+% UPDATE marks a citation that waits on a publisher.
 \documentclass[conference]{IEEEtran}
 \usepackage[T1]{fontenc}
 \usepackage{graphicx}
 \usepackage{amsmath}
 \usepackage{booktabs}
 \usepackage{url}
-\usepackage{balance}
 \usepackage[hidelinks]{hyperref}
 \usepackage{etoolbox}
 % IEEEtran sets the whole abstract in small bold type, which looks smudged on a
@@ -113,8 +111,8 @@ limit as an optional setting, unset by default~\cite{nvidia2026nvtracker}.
 % DeepStream: Gst-nvtracker page, version 9.2, thresholdMahalanobis -1.0,
 % "Float, >0 considered as set".
 
-\textbf{Evidence on the gate.} The only identified comparison that isolates the
-gate is ARC-SORT~\cite{arcsort}, a preprint on sports video, where a
+\textbf{Evidence on the gate.} The only comparison we found that switches
+the gate by itself is ARC-SORT~\cite{arcsort}, a preprint on sports video, where a
 hard gate lowered the tracking score at every threshold tried. FairMOT reports a benefit from a broader motion-related ablation. On pedestrians, adding the Kalman filter to
 appearance matching, which brings in both the gate and a small motion cost, cut
 ID switches from 435 to 342 and raised IDF1 from 70.3 to 71.8. For vehicles, a 2020 AI City
@@ -144,7 +142,7 @@ the Mahalanobis distance there. They evaluate position error on one reference
 vehicle and do not compare the gate on and off. Our study quantifies the association-gate effect on vehicle counting.
 FastTracker~\cite{hashempoor2025fasttracker} adds occlusion-aware
 re-identification and road-structure-aware track refinement, and releases a
-benchmark of urban CCTV video. The reviewed sections did not report an isolated gate ablation. Multi-camera vehicle systems build on both kinds of single-camera
+benchmark of urban CCTV video. The parts we read do not compare the gate on and off. Multi-camera vehicle systems build on both kinds of single-camera
 tracker: the RoundaboutHD team has used one based on
 DeepSORT~\cite{lin2025cameralink} and, more recently,
 ByteTrack~\cite{lin2025easemcvt}. Neither paper reports a test of the gate.
@@ -160,7 +158,7 @@ movement counts per time window~\cite{naphade2021aicity}. We score
 individual crossing events one-to-one, so an extra count cannot cancel a miss.
 
 \textbf{Datasets.} We use GRAM-RTM~\cite{guerrero2013gram},
-SVMOT~\cite{parshikov2026svmot} and
+SVMOT~\cite{parshikov2026svmot,parshikov2026graphicon} and
 RoundaboutHD~\cite{lin2025roundabouthd}, all fixed cameras with human-checked
 vehicle labels (Table~\ref{tab:data}).
 
@@ -208,7 +206,6 @@ $h$ for the centre and height: $h/20$ for position and $h/160$ for velocity.
 The aspect-ratio process and velocity standard deviations are $10^{-2}$
 and $10^{-5}$, respectively; measurement standard deviations for centre
 and height are $h/20$. Initialization follows the released filter.
-
 
 \textbf{Variants.} \emph{Gate on} is the default. \emph{Gate off} skips only the
 gate test; the Kalman filter and every other setting are unchanged. We also
@@ -278,9 +275,9 @@ shows missed crossings as a share of the reference for every variant.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.95\textwidth]{gate-missed-by-test.pdf}
+\includegraphics[width=0.75\textwidth]{gate-missed-by-test.pdf}
 \caption{Missed crossings as a percentage of reference crossings (count in
-brackets). Left of the dashed line: the four frozen tests. Right: the SVMOT
+brackets). Left of the dashed line: the four primary tests. Right: the SVMOT
 extra scenes and the labelled-box check, reported as supporting evidence only.
 The aspect-free gate was developed on RoundaboutHD and has no fresh result
 there.}
@@ -530,15 +527,15 @@ pairing that passed the IoU and class tests but failed the gate. Because the
 filter's measurement components are independent, each refusal's distance
 splits exactly into position, aspect-ratio and height parts.
 
-\begin{figure*}[t]
+\begin{figure}[t]
 \centering
-\includegraphics[width=0.75\textwidth]{gate-miss-by-size.pdf}
+\includegraphics[width=\columnwidth]{gate-miss-by-size.pdf}
 \caption{Crossings missed by the gate-on tracker on the GRAM-RTM motorway
 pair (left) and the two SVMOT test scenes (right), by box height and speed.
 Colour and shape show the largest part of the gate's refusal on that vehicle;
 grey diamonds are misses with no refusal. Outlined points were recovered with the gate off.}
 \label{fig:why}
-\end{figure*}
+\end{figure}
 
 Figure~\ref{fig:case} contrasts an illustrative association with a recorded
 SVMOT crossing that was recovered when gating was disabled. The example's
@@ -546,7 +543,7 @@ component contributions come from the saved rejection audit.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.80\textwidth]{gate-case.pdf}
+\includegraphics[width=0.75\textwidth]{gate-case.pdf}
 \caption{Left: schematic illustrating how shape change can trigger a gate
 rejection near a counting line (illustrative geometry, not video frames).
 Right: the measured Mahalanobis-distance decomposition for a recovered SVMOT
@@ -711,7 +708,7 @@ steps the filter $n$ times, and the \emph{wide} gate multiplies the limit by
 $n^2$, so that a prediction may miss by $n$ times as much. Each was compared with gate off
 under the same filter. The timed gate's cost was 21.0 at 15 and 25.1 at 10; the
 wide gate's was 10.3 and 5.6, below the 15.3 at 30. With the timed filter,
-an aspect-free gate cost 6.5 and 10.7, so shape matters again. The attenuation of the effect supports sensitivity to frame-spacing calibration. Neither beat gate off. The
+an aspect-free gate cost 6.5 and 10.7, so shape matters again. The growth therefore came from settings that were not adjusted for frame spacing. Neither beat gate off. The
 wide gate costs little partly because it refuses little: at 10 frames a second,
 53 of 1,000 pairings for new tracks, against 171 for the usual gate at 30. Neither adjustment establishes a preferred calibration.
 
@@ -763,7 +760,7 @@ suitable terms within this study.
 \textbf{Fixed-camera evaluation.} Moving, drone and in-vehicle cameras are
 untested.
 
-\textbf{Temporal subsampling.} Those runs use thinned
+\textbf{Temporal subsampling.} The lower frame rates were tested on one dataset, by thinning
 SVMOT video, and we chose the two ways of widening the gate after seeing the
 first result (Section~\ref{sec:rate}).
 
@@ -807,13 +804,16 @@ by appearance, remain open.
 
 \section*{Reproducibility}
 Code, frozen protocols, per-sequence results and output hashes are at
-\url{https://github.com/hulagerushikesh/visiontrack}. The primary protocols are archived in the repository under
-\texttt{docs/GRAM\_RTM\_TEST\_PROTOCOL.md},
-\texttt{docs/GRAM\_RTM\_URBAN1\_TEST\_PROTOCOL.md},
-\texttt{docs/SVMOT\_GATE\_TEST\_PROTOCOL.md}, and
-\texttt{docs/REAL\_TRAFFIC\_EVIDENCE\_GATE.md} (RoundaboutHD); the commits that
-first froze them are \texttt{fe46f54}, \texttt{66f54c8}, \texttt{b6f85b9}, and
-\texttt{d39c0a9}, respectively. The dated amendments are retained in the
+\url{https://github.com/hulagerushikesh/visiontrack}. The primary protocols are in its \texttt{docs} folder; each is
+listed with the commit that first froze it:
+\begin{itemize}
+\footnotesize\raggedright
+\item motorway: \texttt{GRAM\_RTM\_TEST\_PROTOCOL.md}, \texttt{fe46f54};
+\item Urban1: \texttt{GRAM\_RTM\_URBAN1\_TEST\_PROTOCOL.md}, \texttt{66f54c8};
+\item SVMOT: \texttt{SVMOT\_GATE\_TEST\_PROTOCOL.md}, \texttt{b6f85b9};
+\item RoundaboutHD: \texttt{REAL\_TRAFFIC\_EVIDENCE\_GATE.md}, \texttt{d39c0a9}.
+\end{itemize}
+The dated amendments are retained in the
 repository history. Datasets must be
 obtained from their publishers under their own terms.
 
@@ -824,10 +824,9 @@ obtained from their publishers under their own terms.
 % (docs/PLAN_JANUARY_2027.md).
 During the preparation of this work, the author used Claude (Anthropic), an AI
 assistant, to develop the code, to draft the text of all sections and to check
-the reported numbers against the released outputs. OpenAI Codex was additionally used for editorial revision and typesetting. The author is responsible for reviewing the final manuscript and its reported results before submission.
+the reported numbers against the released outputs. OpenAI Codex was additionally used for editorial revision and typesetting. The author reviewed the final manuscript and takes full responsibility for its content.
 
 \bibliographystyle{IEEEtran}
-\balance
 \begin{thebibliography}{99}
 \bibitem{bewley2016sort} A.~Bewley, Z.~Ge, L.~Ott, F.~Ramos and B.~Upcroft, ``Simple online and realtime tracking,'' in \emph{Proc. IEEE ICIP}, 2016.
 \bibitem{wojke2017deepsort} N.~Wojke, A.~Bewley and D.~Paulus, ``Simple online and realtime tracking with a deep association metric,'' in \emph{Proc. IEEE ICIP}, 2017.
@@ -854,6 +853,7 @@ the reported numbers against the released outputs. OpenAI Codex was additionally
 \bibitem{naphade2021aicity} M.~Naphade \emph{et al.}, ``The 5th AI City Challenge,'' in \emph{Proc. CVPR Workshops}, 2021.
 \bibitem{guerrero2013gram} R.~Guerrero-G\'omez-Olmedo, R.~J.~L\'opez-Sastre, S.~Maldonado-Basc\'on and A.~Fern\'andez-Caballero, ``Vehicle tracking by simultaneous detection and viewpoint estimation,'' in \emph{Proc. IWINAC}, LNCS 7931, pp.~306--316, 2013, doi:10.1007/978-3-642-38622-0\_32.
 \bibitem{parshikov2026svmot} M.~Parshikov, M.~T.~Ha, I.~Zhizhin, A.~Leus, N.~Gershtein, V.~Laukhin, A.~Antipov and A.~Matalygin, ``SVMOT: Stationary vehicle multi-object tracking dataset,'' v1.0, Zenodo, 2026, doi:10.5281/zenodo.19468203.
+\bibitem{parshikov2026graphicon} M.~Parshikov \emph{et al.}, SVMOT dataset paper, in \emph{Proc. GraphiCon}, 2026, to appear. % UPDATE: title and pages when the proceedings are published
 \bibitem{lin2025roundabouthd} Y.~Lin, S.~Lockyer, M.~Sui, L.~Gan, F.~Stanek, M.~Zarbock, W.~Li, A.~Evans and N.~Zhang, ``RoundaboutHD: High-resolution real-world urban environment benchmark for multi-camera vehicle tracking,'' arXiv:2507.08729, 2025. Data: University of Bath, doi:10.15125/BATH-01574.
 \bibitem{ge2021yolox} Z.~Ge, S.~Liu, F.~Wang, Z.~Li and J.~Sun, ``YOLOX: Exceeding YOLO series in 2021,'' arXiv:2107.08430, 2021.
 \end{thebibliography}

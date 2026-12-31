@@ -18,19 +18,20 @@ The manuscript is licensed under
 repository stays under the MIT license. The study's evidence and replay command
 are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 
-# Gate paper — fifteenth draft
+# Gate paper — sixteenth draft
 
 *When Pedestrian-Tuned Motion Gating Fails for Vehicles: A Controlled Study of
-Traffic Counting* (the title may still change). First draft 2026-12-18, fifteenth
+Traffic Counting* (the title may still change). First draft 2026-12-18, sixteenth
 2026-12-31, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — nine IEEE two-column pages, the ninth only references.
-  The fifteenth draft changes no result: it rewords the text, adds the gate's
+- `visiontrack-gate.tex` — eight IEEE two-column pages, references included.
+  The sixteenth draft is a line-by-line reread: it puts back the SVMOT authors'
+  second citation, makes a few sentences exact again and tidies the figures.
+  The fifteenth draft changed no result: it reworded the text, added the gate's
   formula and a third figure, and names where each test's rules were first frozen.
   arXiv has no page limit; conference limits are usually six, so a conference
-  version would need cuts. Lines marked `VERIFY` must be checked before posting,
-  and `UPDATE` marks a citation that waits on a publisher. Figures are read from
+  version would need cuts. `UPDATE` marks a citation that waits on a publisher. Figures are read from
   `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings figure
   and `make_gate_case_figure.py` the refused-crossing figure, both from the saved
   result files.
