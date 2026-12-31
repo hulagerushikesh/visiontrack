@@ -43,6 +43,11 @@ CLEAR = 0.05
 CASES = [(None, None), (2.0, None), (1.5, None), (1.1, None), (0.8, None), (0.6, None),
          (CLEAR, None), (CLEAR, 300), (CLEAR, 100), (CLEAR, 30)]
 SEEDS = (0, 1)
+# Added after the first result: noise, noise the matcher believes, a fixed shift of every look
+# in one camera (light, angle), different-looking vehicles.
+SECOND_CASES = [(1.5, 1.5, 0.0, None), (1.1, 1.1, 0.0, None), (0.8, 0.8, 0.0, None),
+                (1.1, 0.8, 0.0, None), (1.1, 1.5, 0.0, None),
+                (1.1, 1.1, 0.5, None), (1.1, 1.1, 1.0, None), (1.1, 1.1, 0.0, 100)]
 STEPS = (0.05, 0.3, 0.5, 0.7, 0.9, 1.0001)
 
 
@@ -81,6 +86,20 @@ def right_of_100(noise: float, kinds: int | None, tries: int = 4000) -> float:
     return hits / tries
 
 
+def _count_roads(everyone: list[Tracks], counts, leaving, arriving, recordings: int) -> Roads:
+    exits, entries = _places(everyone)
+    bins = counts.shape[2]
+    total = counts.sum(axis=2)
+    smooth = gaussian_filter1d(counts, SETTINGS.blur / SETTINGS.bin, axis=2, mode="constant")
+    smooth += 1e-3 / bins
+    delay = smooth / (smooth.sum(axis=2, keepdims=True) * SETTINGS.bin)
+    share = total / np.maximum(leaving, 1)[:, None]
+    share *= np.minimum(1, 0.98 / np.maximum(share.sum(axis=1, keepdims=True), 1e-9))
+    seconds = recordings * (FRAMES[1] - FRAMES[0]) / FPS
+    alone = np.maximum(arriving - total.sum(axis=0), 0.5) / seconds
+    return Roads(list(exits), list(entries), share, delay, alone)
+
+
 def roads_from_labels(others: list[Recording], everyone: list[Tracks]) -> Roads:
     """Roads and travel times counted in the town's other recordings. Not a method."""
     exits, entries = _places(everyone)
@@ -97,15 +116,30 @@ def roads_from_labels(others: list[Recording], everyone: list[Tracks]) -> Roads:
             step = int((tracks.start[b] - tracks.end[a]) / SETTINGS.bin)
             if tracks.has_end[a] and tracks.has_start[b] and step < bins:
                 counts[exits[leaves(tracks, a)], entries[enters(tracks, b)], step] += 1
-    total = counts.sum(axis=2)
-    smooth = gaussian_filter1d(counts, SETTINGS.blur / SETTINGS.bin, axis=2, mode="constant")
-    smooth += 1e-3 / bins
-    delay = smooth / (smooth.sum(axis=2, keepdims=True) * SETTINGS.bin)
-    share = total / np.maximum(leaving, 1)[:, None]
-    share *= np.minimum(1, 0.98 / np.maximum(share.sum(axis=1, keepdims=True), 1e-9))
-    seconds = len(others) * (FRAMES[1] - FRAMES[0]) / FPS
-    alone = np.maximum(arriving - total.sum(axis=0), 0.5) / seconds
-    return Roads(list(exits), list(entries), share, delay, alone)
+    return _count_roads(everyone, counts, leaving, arriving, len(others))
+
+
+def roads_from_sure_looks(everyone: list[Tracks], looks: list[np.ndarray], least: int) -> Roads:
+    """Join the most alike first, then count roads from those joins, once.
+
+    A simple stand-in for published camera link models that learn travel times from the
+    matches they are surest of. Roads with fewer than ``least`` joins are dropped.
+    """
+    exits, entries = _places(everyone)
+    blank = no_roads(everyone)
+    bins = round(SETTINGS.max_travel / SETTINGS.bin)
+    counts = np.zeros((len(exits), len(entries), bins))
+    leaving, arriving = np.zeros(len(exits)), np.zeros(len(entries))
+    for tracks, look in zip(everyone, looks, strict=True):
+        for i in np.flatnonzero(tracks.has_end):
+            leaving[exits[leaves(tracks, i)]] += 1
+        for i in np.flatnonzero(tracks.has_start):
+            arriving[entries[enters(tracks, i)]] += 1
+        for a, b in joint_pairs(tracks, blank, SETTINGS, look):
+            step = int((tracks.start[b] - tracks.end[a]) / SETTINGS.bin)
+            counts[exits[leaves(tracks, a)], entries[enters(tracks, b)], step] += 1
+    counts[counts.sum(axis=2) < least] = 0
+    return _count_roads(everyone, counts, leaving, arriving, len(everyone))
 
 
 def no_roads(everyone: list[Tracks]) -> Roads:
@@ -182,13 +216,50 @@ def run_town(folder: Path, town: int) -> dict:
             "rows": rows}
 
 
+def run_town_again(folder: Path, town: int) -> dict:
+    """Made after the first result: a rival way, and looks that go wrong in patterns."""
+    recordings = [Recording(load_recording(folder / f"Town{town:02d}-N-{weather}"), 100 * town + i)
+                  for i, weather in enumerate(WEATHERS)]
+    tracks = [recording.tracks[True] for recording in recordings]
+    timed = learn_roads(tracks, SETTINGS)
+    rows = []
+    for (noise, believed, shift, kinds), seed in [(c, s) for c in SECOND_CASES for s in SEEDS]:
+        rng = np.random.default_rng((town, seed))
+        made = [make_looks(r.vehicle, noise, kinds, rng) for r in recordings]
+        offset = shift * np.random.default_rng((town, seed, 9)).normal(size=(100, SIZE))
+        looks = []
+        for look, t in zip(made, tracks, strict=True):
+            seen = look + offset[t.keys[:, 0]]
+            looks.append(likeness(seen, seen, believed, kinds))
+        ways = {"added at the end": timed, "learned together": learn_roads(tracks, SETTINGS, looks),
+                "sure looks first, any join": roads_from_sure_looks(tracks, looks, 1),
+                "sure looks first, 4 joins": roads_from_sure_looks(tracks, looks, 4)}
+        for way, roads in ways.items():
+            pairs = [joint_pairs(t, roads, SETTINGS, look)
+                     for t, look in zip(tracks, looks, strict=True)]
+            rows.append({"noise": noise, "believed": believed, "shift": shift, "kinds": kinds,
+                         "seed": seed, "way": way,
+                         "score": float(np.mean([r.idf1(p) for r, p in
+                                                 zip(recordings, pairs, strict=True)])),
+                         "pairs": sum(map(len, pairs)),
+                         "right_pairs": int(sum(r.right(p) for r, p in
+                                                zip(recordings, pairs, strict=True)))})
+    return {"town": town, "nothing": float(np.mean([r.idf1([]) for r in recordings])),
+            "rows": rows}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("labels", type=Path)
     parser.add_argument("result", type=Path)
+    parser.add_argument("--again", action="store_true", help="the checks added afterwards")
     args = parser.parse_args()
     with ProcessPoolExecutor(3) as pool:
-        towns = list(pool.map(run_town, [args.labels] * len(TOWNS), TOWNS))
+        towns = list(pool.map(run_town_again if args.again else run_town,
+                              [args.labels] * len(TOWNS), TOWNS))
+    if args.again:
+        args.result.write_text(json.dumps({"towns": towns}, indent=1) + "\n", encoding="utf-8")
+        return
     strength = [{"noise": noise, "kinds": kinds, "right_of_100": right_of_100(noise, kinds)}
                 for noise, kinds in CASES if noise is not None]
     args.result.write_text(json.dumps({"strength": strength, "towns": towns}, indent=1) + "\n",

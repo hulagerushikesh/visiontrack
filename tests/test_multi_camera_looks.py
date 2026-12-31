@@ -12,6 +12,7 @@ from experiments.multi_camera_looks import (
     missed_flow,
     no_roads,
     right_of_100,
+    roads_from_sure_looks,
 )
 from experiments.multi_camera_made_up_town import Town
 
@@ -56,3 +57,17 @@ def test_nothing_known_means_every_road_is_equal():
 
 def test_missed_flow():
     assert missed_flow(Counter({(1, 2): 8, (2, 3): 1}), Counter({(1, 2): 10})) == 0.3
+
+
+def test_sure_looks_find_a_road():
+    recordings = [Town(7).record(part, 20) for part in range(4)]
+    tracks = [r.tracks for r in recordings]
+    looks = [np.zeros((len(t.keys),) * 2) for t in tracks]
+    assert not roads_from_sure_looks(tracks, looks, 1).found()
+    for look, t in zip(looks, tracks, strict=True):
+        look[:] = -20
+        a = int(np.flatnonzero(t.has_end)[0])
+        later = (t.start > t.end[a]) & (t.start < t.end[a] + 50) & t.has_start
+        b = int(np.flatnonzero(later & (t.keys[:, 0] != t.keys[a, 0]))[0])
+        look[a, b] = 20
+    assert 1 <= len(roads_from_sure_looks(tracks, looks, 1).found()) <= 4

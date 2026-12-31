@@ -86,7 +86,7 @@ Each stage ends in a decision, and stopping is an allowed answer.
 | **1. Ruler** | 14–24 Jan | Build the multi-camera score and compare it with the [dataset authors' script](https://github.com/siri-rouser/multi_camera_tracking_labelling_tool). Write down what may be learned from which data | Both give the same score on made-up cases |
 | **2. Simple matcher** | 25 Jan – 7 Feb | Match cameras by travel time and exit/entry zone only. Develop it away from RoundaboutHD. Try it on perfect tracks first, to find its ceiling | Perfect tracks score clearly better than chance. If not, go to stage 4 first |
 | **3. Main test** | 8–21 Feb | Freeze the rules, then run Q1 and Q2 once on RoundaboutHD, with the gate on, off and scaled to the vehicle's shape | Always reported, whichever way it falls |
-| **4. Appearance** | from 22 Feb, owner's choice | Add what the car looks like. Needs the videos (about 8 GB) and a heavy run | The owner approves the download and the run |
+| **4. Appearance** | not before 13 Jan, owner's choice | Add what the car looks like, [learned together with the roads](MULTI_CAMERA_RESEARCH.md). Needs the videos of towns 1 to 5 (about 5.6 GB) and heavy runs | The owner approves the download and the run |
 | **5. Second place** | March | Repeat stage 3 on another set of cameras | A data set with suitable terms exists |
 | **6. Write-up** | from late March | A short second paper, or a section on the site if the result is small | |
 
@@ -114,6 +114,10 @@ chose [one more try](MULTI_CAMERA_ROADS.md) at finding the roads, with its rules
 first. It scored 71.8% against 69.1% for no matching: a small gain in all five towns, but
 below the bar. It is kept as the time part, and **appearance comes next**. That needs the
 owner's yes for the videos and for the heavy runs.
+
+**Added 31 December:** the [research page](MULTI_CAMERA_RESEARCH.md) compares published work and
+tests, with made-up looks, how good appearance must be. Weak looks may be enough if roads and
+looks are learned together. That is now the first direction, next to the stage 3 question.
 
 The real multi-camera labels stay unopened until the stage 3 rules are frozen.
 Finishing early moves stage 2 forward. Not finishing costs nothing, because the

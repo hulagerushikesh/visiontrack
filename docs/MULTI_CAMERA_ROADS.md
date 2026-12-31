@@ -35,7 +35,8 @@ this kind of repeated estimation, was published by
 [Tieu, Dalley and Grimson, 2005](https://people.csail.mit.edu/dalleyg/pubs/iccv05.pdf) also
 handle unknown matches. [Huang and Russell](https://ijcai.org/proceedings/1997/184) matched
 cars between motorway cameras in 1997. We have seen only summaries of these, so they must be
-read in full before anything is claimed.
+read in full before anything is claimed. *(31 December: the two papers from 2005 have now been
+read; see the [research page](MULTI_CAMERA_RESEARCH.md#what-others-have-done).)*
 
 ## Built on made-up towns
 
