@@ -4,7 +4,9 @@ Method and rules: docs/MULTI_CAMERA_ROADS.md. The first matcher asked of every p
 places alone whether arrivals follow departures. Here every arrival is shared out between
 all departures that could explain it, and one departure explains at most one arrival. The
 roads and the sharing are improved in turn until they agree (expectation-maximisation).
-It uses no labels and never looks at the picture.
+It uses no labels and never looks at the picture. ``looks`` lets a caller add what the
+picture says: per recording, a track x track table of log(chance of this much likeness if
+they are one vehicle / chance if they are two).
 """
 from __future__ import annotations
 
@@ -46,7 +48,8 @@ class Roads:
 class _Pairs:
     """Every departure and later arrival of one recording that could be one vehicle."""
 
-    def __init__(self, tracks: Tracks, exits: dict, entries: dict, settings: JointSettings):
+    def __init__(self, tracks: Tracks, exits: dict, entries: dict, settings: JointSettings,
+                 looks: np.ndarray | None = None):
         self.out = np.array([i for i in np.flatnonzero(tracks.has_end)
                              if (tracks.keys[i, 0], tracks.end_side[i]) in exits], dtype=int)
         self.into = np.array([i for i in np.flatnonzero(tracks.has_start)
@@ -59,6 +62,9 @@ class _Pairs:
         other = tracks.keys[self.out, 0][:, None] != tracks.keys[self.into, 0][None, :]
         self.i, self.j = np.nonzero((delay > 0) & (delay < settings.max_travel) & other)
         self.bin = (delay[self.i, self.j] / settings.bin).astype(int)
+        self.like = 1.0
+        if looks is not None:
+            self.like = np.exp(np.clip(looks[self.out[self.i], self.into[self.j]], -50, 50))
         # A vehicle leaving late may arrive after the recording has ended.
         left = np.clip((tracks.last - tracks.end[self.out]) / settings.bin, 0, None)
         self.left = np.minimum(left.astype(int), round(settings.max_travel / settings.bin))
@@ -75,7 +81,7 @@ class _Pairs:
         seen = np.einsum("ij,ij->i", share[self.a], self.in_time(delay, settings))
         stays = np.clip(1 - seen, 0.02, None)
         a, b = self.a[self.i], self.b[self.j]
-        weight = share[a, b] * delay[a, b, self.bin] / (stays[self.i] * alone[b])
+        weight = share[a, b] * delay[a, b, self.bin] / (stays[self.i] * alone[b]) * self.like
         free_out, free_in = np.ones(len(self.a)), np.ones(len(self.b))
         for _ in range(30):
             free_out = 1 / (1 + np.bincount(self.i, weight * free_in[self.j], len(self.a)))
@@ -95,12 +101,14 @@ def _places(recordings: list[Tracks]) -> tuple[dict, dict]:
             {place: n for n, place in enumerate(sorted(entries))})
 
 
-def learn_roads(recordings: list[Tracks], settings: JointSettings) -> Roads:
+def learn_roads(recordings: list[Tracks], settings: JointSettings,
+                looks: list[np.ndarray] | None = None) -> Roads:
     """Learn the roads from several recordings of the same cameras."""
     exits, entries = _places(recordings)
     bins = round(settings.max_travel / settings.bin)
     shape = (len(exits), len(entries))
-    parts = [_Pairs(tracks, exits, entries, settings) for tracks in recordings]
+    parts = [_Pairs(tracks, exits, entries, settings, looks[n] if looks else None)
+             for n, tracks in enumerate(recordings)]
     seconds = sum(part.seconds for part in parts)
     arriving = sum(np.bincount(part.b, minlength=shape[1]) for part in parts)
     apart = np.array([[a[0] != b[0] for b in entries] for a in exits], dtype=bool).reshape(shape)
@@ -131,15 +139,21 @@ def learn_roads(recordings: list[Tracks], settings: JointSettings) -> Roads:
     return Roads(list(exits), list(entries), share, delay, alone)
 
 
-def joint_pairs(tracks: Tracks, roads: Roads, settings: JointSettings) -> list[tuple[int, int]]:
-    """The best set of joins; each one must be more likely than ``settings.sure``."""
+def pair_chances(tracks: Tracks, roads: Roads, settings: JointSettings,
+                 looks: np.ndarray | None = None) -> np.ndarray:
+    """Track x track: the chance that the second is the first one's next appearance."""
     part = _Pairs(tracks, {p: n for n, p in enumerate(roads.exits)},
-                  {p: n for n, p in enumerate(roads.entries)}, settings)
-    if not len(part.i):
-        return []
-    chance = part.chances(roads.share, roads.delay, roads.alone, settings)
-    gain = np.zeros((len(part.out), len(part.into)))
-    gain[part.i, part.j] = np.maximum(chance - settings.sure, 0)
+                  {p: n for n, p in enumerate(roads.entries)}, settings, looks)
+    chance = np.zeros((len(tracks.keys), len(tracks.keys)))
+    if len(part.i):
+        chance[part.out[part.i], part.into[part.j]] = part.chances(
+            roads.share, roads.delay, roads.alone, settings)
+    return chance
+
+
+def joint_pairs(tracks: Tracks, roads: Roads, settings: JointSettings,
+                looks: np.ndarray | None = None) -> list[tuple[int, int]]:
+    """The best set of joins; each one must be more likely than ``settings.sure``."""
+    gain = np.maximum(pair_chances(tracks, roads, settings, looks) - settings.sure, 0)
     rows, cols = linear_sum_assignment(gain, maximize=True)
-    return [(int(part.out[r]), int(part.into[c])) for r, c in zip(rows, cols, strict=True)
-            if gain[r, c] > 0]
+    return [(int(r), int(c)) for r, c in zip(rows, cols, strict=True) if gain[r, c] > 0]
