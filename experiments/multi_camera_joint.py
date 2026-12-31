@@ -64,11 +64,14 @@ class _Pairs:
         self.bin = (delay[self.i, self.j] / settings.bin).astype(int)
         self.like = 1.0
         if looks is not None:
-            self.like = np.exp(np.clip(looks[self.out[self.i], self.into[self.j]], -50, 50))
+            self.see(looks)
         # A vehicle leaving late may arrive after the recording has ended.
         left = np.clip((tracks.last - tracks.end[self.out]) / settings.bin, 0, None)
         self.left = np.minimum(left.astype(int), round(settings.max_travel / settings.bin))
         self.seconds = tracks.last - tracks.first
+
+    def see(self, looks: np.ndarray) -> None:
+        self.like = np.exp(np.clip(looks[self.out[self.i], self.into[self.j]], -50, 50))
 
     def in_time(self, delay, settings: JointSettings) -> np.ndarray:
         """Departure x entry place: chance of arriving there before the recording ends."""
@@ -102,8 +105,12 @@ def _places(recordings: list[Tracks]) -> tuple[dict, dict]:
 
 
 def learn_roads(recordings: list[Tracks], settings: JointSettings,
-                looks: list[np.ndarray] | None = None) -> Roads:
-    """Learn the roads from several recordings of the same cameras."""
+                looks: list[np.ndarray] | None = None, relook=None) -> Roads:
+    """Learn the roads from several recordings of the same cameras.
+
+    ``relook`` may improve the looks as the roads become clearer. Every round it is given, per
+    recording, (earlier tracks, later tracks, chances) and returns new tables of looks.
+    """
     exits, entries = _places(recordings)
     bins = round(settings.max_travel / settings.bin)
     shape = (len(exits), len(entries))
@@ -118,12 +125,14 @@ def learn_roads(recordings: list[Tracks], settings: JointSettings,
     for round_ in range(settings.rounds):
         counts, explained = np.zeros((*shape, bins)), np.zeros(shape[1])
         could = np.zeros(shape)  # departures that had time to arrive
+        matches = []
         for part in parts:
             chance = part.chances(share, delay, alone, settings)
             a, b = part.a[part.i], part.b[part.j]
             np.add.at(could, part.a, part.in_time(delay, settings))
             np.add.at(counts, (a, b, part.bin), chance)
             explained += np.bincount(b, chance, shape[1])
+            matches.append((part.out[part.i], part.into[part.j], chance))
         total = counts.sum(axis=2)
         # The price of a road rises slowly, so that rivals are compared before any is dropped.
         # The last rounds ask no price, so that the roads that are left get their full share.
@@ -136,6 +145,9 @@ def learn_roads(recordings: list[Tracks], settings: JointSettings,
         share = kept / np.maximum(could, 1)
         share *= np.minimum(1, 0.98 / np.maximum(share.sum(axis=1, keepdims=True), 1e-9))
         alone = np.maximum(arriving - explained, 0.5) / seconds
+        if relook is not None:
+            for part, table in zip(parts, relook(matches), strict=True):
+                part.see(table)
     return Roads(list(exits), list(entries), share, delay, alone)
 
 
