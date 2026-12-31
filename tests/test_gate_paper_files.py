@@ -23,7 +23,7 @@ def test_every_number_in_the_paper_has_a_record():
     ("right", "wrong"),
     [
         ("23 to 4 and 169 to 112", "23 to 5 and 169 to 112"),  # one digit
-        ("192 of 1,575 crossings", "129 of 1,575 crossings"),  # digits swapped
+        ("gating caused 192 additional", "gating caused 129 additional"),  # digits swapped
         ("HOTA from 47.78 to 47.97", "HOTA from 47.97 to 47.78"),  # order swapped
     ],
 )

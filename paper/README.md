@@ -18,21 +18,22 @@ The manuscript is licensed under
 repository stays under the MIT license. The study's evidence and replay command
 are described in the [paper outline](../docs/COUNTING_PAPER_OUTLINE.md).
 
-# Gate paper — fourteenth draft
+# Gate paper — fifteenth draft
 
-*A Motion Gate Tuned for Pedestrians Loses Vehicles.* First draft
-2026-12-18, fourteenth 2026-12-29, not submitted anywhere. Plan and timeline:
+*When Pedestrian-Tuned Motion Gating Fails for Vehicles: A Controlled Study of
+Traffic Counting* (the title may still change). First draft 2026-12-18, fifteenth
+2026-12-31, not submitted anywhere. Plan and timeline:
 [gate paper outline](../docs/GATE_PAPER_OUTLINE.md).
 
-- `visiontrack-gate.tex` — seven IEEE two-column pages, with the last references on
-  an eighth (the fourteenth draft changes no result: one AI statement, in the
-  Acknowledgment, and sharper type and figures). arXiv has no page limit;
-  conference limits are usually six, so a conference version would need cuts.
-  Lines marked
-  `VERIFY` must be checked before posting, and `UPDATE` marks the GraphiCon
-  citation, which waits on its proceedings. Figures are read from
-  `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings
-  figure from the saved result files.
+- `visiontrack-gate.tex` — nine IEEE two-column pages, the ninth only references.
+  The fifteenth draft changes no result: it rewords the text, adds the gate's
+  formula and a third figure, and names where each test's rules were first frozen.
+  arXiv has no page limit; conference limits are usually six, so a conference
+  version would need cuts. Lines marked `VERIFY` must be checked before posting,
+  and `UPDATE` marks a citation that waits on a publisher. Figures are read from
+  `../docs/figures/`; `make_gate_figure.py` redraws the missed-crossings figure
+  and `make_gate_case_figure.py` the refused-crossing figure, both from the saved
+  result files.
 
 ```bash
 tectonic visiontrack-gate.tex

@@ -125,6 +125,8 @@ def record_claims() -> list[Claim]:
         *(_n(t[v]["fn"]) for t in (way, first, urban) for v in (on, off)),
     )
     sizes = [t["reference"]["n"] for t in tests.values()]
+    add("primary pooled reference and reduction", "gate test results",
+        _n(sum(sizes)), _n(sum(t[on]["fn"]-t[off]["fn"] for t in tests.values())))
     add("smallest and largest test", "gate test results", _n(min(sizes)), _n(max(sizes)))
     switches = {v: sum(s["id_switches"][v] for s in svmot.values()) for v in (on, off)}
     add("SVMOT ID switches", "svmot_gate_v1", _n(switches[on]), _n(switches[off]))
@@ -764,9 +766,15 @@ PAGES: list[tuple[str, str, tuple[str, ...], tuple[str, ...]]] = [
 # read by hand on 2026-12-27, and needs its words, so that a wrong result cannot
 # pass as a setting. A reworded sentence has to be updated here on purpose.
 SETTINGS = (
-    r"95% (?:range|chi-square)",
+    r"95% (?:range|chi-square|bootstrap confidence interval|confidence intervals)",
     r"exceeds 9\.4877, the 95% chi-square|same 9\.4877 limit|from 9\.4877 to 50 ",
     r"limit 7\.8147",
+    # Method constants from src/visiontrack/core/kalman.py and the named protocols.
+    r"d\^2=",
+    r"\$10\^\{-2\}\$ and \$10\^\{-5\}\$",
+    r"3\.9% of frame width",
+    r"three frames and 150 pixels",
+    r"the 5 FPS condition",
     r"13\.28 and 18\.47, the 99% and 99\.9% chi-square",
     r"and 50, the number used by",
     r"a 2020 AI City|A 2021 system",
